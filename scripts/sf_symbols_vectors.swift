@@ -207,6 +207,9 @@ func glyphByName(_ name: String, in f: CTFont? = nil) -> CGPath? {
     let g = CTFontGetGlyphWithName(f, name as CFString)
     return g == 0 ? nil : CTFontCreatePathForGlyph(f, g, nil)
 }
+// Symbols the shape match cannot tell apart (same outline, arrows pointing in vs out): code points checked by eye
+// against Apple's rendering on 2026-11-30.
+let fixedCodepoints: [String: UInt32] = ["arrow.up.right.and.arrow.down.left": 0x10211D, "arrow.down.left.and.arrow.up.right": 0x102127]
 for name in names {
     say("… \(name)")
     if let p = glyphByName(name) {   // exact: the font names the glyph after the symbol
@@ -222,6 +225,18 @@ for name in names {
         }
         report[name] = ["method": "glyph name", "weights": done] as [String: Any]
         say("    by glyph name\(done.isEmpty ? "" : " (+ " + done.joined(separator: ", ") + ")")")
+        continue
+    }
+    if let cp = fixedCodepoints[name], let p = glyphPath(cp) {
+        try! svg(p).write(to: outDir.appendingPathComponent("\(name).svg"), atomically: true, encoding: .utf8)
+        var done: [String] = []
+        for (wn, _, _) in weights {
+            if let wf = weightFonts[wn], let wp = glyphPath(cp, in: wf) {
+                try! svg(wp).write(to: outDir.appendingPathComponent("\(name)@\(wn).svg"), atomically: true, encoding: .utf8); done.append(wn)
+            }
+        }
+        report[name] = ["method": "fixed code point", "codepoint": String(format: "U+%06X", cp), "weights": done] as [String: Any]
+        say(String(format: "U+%06X  %@  fixed code point", cp, name))
         continue
     }
     guard let s = symbolSig(name) else { say("    MISSING (not an SF Symbol on this macOS?)"); continue }

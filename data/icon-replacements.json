@@ -81,9 +81,11 @@
   "american.football.fill",
   "arrow.2.squarepath",
   "arrow.clockwise",
+  "arrow.down.left.and.arrow.up.right",
   "arrow.down.right.and.arrow.up.left",
   "arrow.right.circle.fill",
   "arrow.up.left.and.arrow.down.right",
+  "arrow.up.right.and.arrow.down.left",
   "baseball.fill",
   "basketball.fill",
   "bell",
@@ -1447,9 +1449,9 @@
    "material": "open_in_full",
    "sf": "arrow.up.right.and.arrow.down.left",
    "shape_rank": 0.625,
-   "sf_weight": null,
-   "sf_match": "not exported",
-   "sf_score": null
+   "sf_weight": "light",
+   "sf_match": "differs",
+   "sf_score": 0.718
   },
   {
    "platform": "ios",
@@ -1459,9 +1461,9 @@
    "material": "close_fullscreen",
    "sf": "arrow.down.left.and.arrow.up.right",
    "shape_rank": 0.691,
-   "sf_weight": null,
-   "sf_match": "not exported",
-   "sf_score": null
+   "sf_weight": "light",
+   "sf_match": "differs",
+   "sf_score": 0.558
   },
   {
    "platform": "ios",
@@ -1519,9 +1521,9 @@
    "material": "open_in_full",
    "sf": "arrow.up.right.and.arrow.down.left",
    "shape_rank": 0.625,
-   "sf_weight": null,
-   "sf_match": "not exported",
-   "sf_score": null
+   "sf_weight": "light",
+   "sf_match": "differs",
+   "sf_score": 0.718
   },
   {
    "platform": "ios",
@@ -1531,9 +1533,9 @@
    "material": "close_fullscreen",
    "sf": "arrow.down.left.and.arrow.up.right",
    "shape_rank": 0.691,
-   "sf_weight": null,
-   "sf_match": "not exported",
-   "sf_score": null
+   "sf_weight": "light",
+   "sf_match": "differs",
+   "sf_score": 0.558
   },
   {
    "platform": "ios",

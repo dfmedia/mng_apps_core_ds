@@ -105,10 +105,10 @@ SF weight and match (iOS files): the SF Symbol weight closest to the shipped dra
 | android | `arrow_circle_right.png` | `continue` | `arrow_circle_right-fill` | `arrow.right.circle.fill` |  |  | 0.756 |
 | android | `ic_email.png` | `email` | `mail-fill` | `envelope.fill` |  |  | 0.773 |
 | ios | `embed-3d.png` | `embed-3d` | `deployed_code` | `cube` | thin | different 0.36 |  |
-| ios | `black_expand-paper.png` | `enews-expand-page` | `open_in_full` | `arrow.up.right.and.arrow.down.left` |  | not exported | 0.625 |
-| ios | `expand-paper.png` | `enews-expand-page` | `open_in_full` | `arrow.up.right.and.arrow.down.left` |  | not exported | 0.625 |
-| ios | `black_fit-to-screen.png` | `enews-fit-to-screen` | `close_fullscreen` | `arrow.down.left.and.arrow.up.right` |  | not exported | 0.691 |
-| ios | `fit-to-screen.png` | `enews-fit-to-screen` | `close_fullscreen` | `arrow.down.left.and.arrow.up.right` |  | not exported | 0.691 |
+| ios | `black_expand-paper.png` | `enews-expand-page` | `open_in_full` | `arrow.up.right.and.arrow.down.left` | light | differs 0.718 | 0.625 |
+| ios | `expand-paper.png` | `enews-expand-page` | `open_in_full` | `arrow.up.right.and.arrow.down.left` | light | differs 0.718 | 0.625 |
+| ios | `black_fit-to-screen.png` | `enews-fit-to-screen` | `close_fullscreen` | `arrow.down.left.and.arrow.up.right` | light | differs 0.558 | 0.691 |
+| ios | `fit-to-screen.png` | `enews-fit-to-screen` | `close_fullscreen` | `arrow.down.left.and.arrow.up.right` | light | differs 0.558 | 0.691 |
 | ios | `black_right-arrow.png` | `enews-next-page` | `arrow_forward_ios` | `chevron.right` | light | close 0.907 | 0.789 |
 | ios | `right-arrow.png` | `enews-next-page` | `arrow_forward_ios` | `chevron.right` | light | close 0.907 | 0.789 |
 | ios | `black_left-arrow.png` | `enews-previous-page` | `arrow_back_ios_new` | `chevron.left` | light | close 0.909 | 0.789 |
@@ -266,4 +266,4 @@ SF weight and match (iOS files): the SF Symbol weight closest to the shipped dra
 
 57 needed: `american.football.fill`, `arrow.2.squarepath`, `arrow.clockwise`, `arrow.down.left.and.arrow.up.right`, `arrow.down.right.and.arrow.up.left`, `arrow.right.circle.fill`, `arrow.up.left.and.arrow.down.right`, `arrow.up.right.and.arrow.down.left`, `baseball.fill`, `basketball.fill`, `bell`, `bell.fill`, `bookmark`, `bookmark.fill`, `checkmark`, `checkmark.circle`, `checkmark.circle.fill`, `checkmark.seal.fill`, `chevron.down`, `chevron.left`, `chevron.right`, `chevron.up`, `circle`, `cube`, `envelope.fill`, `exclamationmark.circle.fill`, `exclamationmark.triangle.fill`, `gearshape`, `gobackward.15`, `goforward.15`, `heart.fill`, `hockey.puck.fill`, `house`, `line.3.horizontal`, `magnifyingglass`, `minus.circle`, `pause.circle.fill`, `pause.fill`, `person.circle.fill`, `play.circle.fill`, `play.fill`, `plus.circle`, `puzzlepiece`, `smallcircle.filled.circle`, `soccerball.inverse`, `sportscourt.fill`, `square.and.arrow.up`, `star`, `star.fill`, `star.leadinghalf.filled`, `text.badge.minus`, `text.badge.plus`, `textformat.size`, `textformat.size.larger`, `textformat.size.smaller`, `xmark`, `xmark.circle.fill`.
 
-Exported: 55; missing: arrow.down.left.and.arrow.up.right, arrow.up.right.and.arrow.down.left
+All exported as true vectors by scripts/sf_symbols_vectors.swift on Karl's Mac (2026-11-25, macOS 15.5, from the SF Pro font), checked by eye against Apple's rendering. They are in assets/sf-symbols/vector/ (git-ignored while the repos are public).

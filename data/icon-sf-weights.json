@@ -8,9 +8,9 @@
  },
  "summary": {
   "close": 97,
-  "differs": 14,
+  "differs": 18,
   "different": 6,
-  "not exported": 4
+  "not exported": 0
  },
  "files": [
   {
@@ -417,32 +417,84 @@
    "folder": "ENewspaper",
    "name": "enews-expand-page",
    "sf": "arrow.up.right.and.arrow.down.left",
-   "weight": null,
-   "verdict": "not exported"
+   "weight": "light",
+   "score": 0.718,
+   "regular": 0.576,
+   "verdict": "differs",
+   "scores": {
+    "ultralight": 0.461,
+    "thin": 0.6,
+    "light": 0.718,
+    "regular": 0.576,
+    "medium": 0.5,
+    "semibold": 0.456,
+    "bold": 0.411,
+    "heavy": 0.361,
+    "black": 0.33
+   }
   },
   {
    "file": "expand-paper.png",
    "folder": "ENewspaper",
    "name": "enews-expand-page",
    "sf": "arrow.up.right.and.arrow.down.left",
-   "weight": null,
-   "verdict": "not exported"
+   "weight": "light",
+   "score": 0.718,
+   "regular": 0.576,
+   "verdict": "differs",
+   "scores": {
+    "ultralight": 0.461,
+    "thin": 0.6,
+    "light": 0.718,
+    "regular": 0.576,
+    "medium": 0.5,
+    "semibold": 0.456,
+    "bold": 0.411,
+    "heavy": 0.361,
+    "black": 0.33
+   }
   },
   {
    "file": "black_fit-to-screen.png",
    "folder": "ENewspaper",
    "name": "enews-fit-to-screen",
    "sf": "arrow.down.left.and.arrow.up.right",
-   "weight": null,
-   "verdict": "not exported"
+   "weight": "light",
+   "score": 0.558,
+   "regular": 0.487,
+   "verdict": "differs",
+   "scores": {
+    "ultralight": 0.358,
+    "thin": 0.455,
+    "light": 0.558,
+    "regular": 0.487,
+    "medium": 0.431,
+    "semibold": 0.401,
+    "bold": 0.37,
+    "heavy": 0.343,
+    "black": 0.335
+   }
   },
   {
    "file": "fit-to-screen.png",
    "folder": "ENewspaper",
    "name": "enews-fit-to-screen",
    "sf": "arrow.down.left.and.arrow.up.right",
-   "weight": null,
-   "verdict": "not exported"
+   "weight": "light",
+   "score": 0.558,
+   "regular": 0.487,
+   "verdict": "differs",
+   "scores": {
+    "ultralight": 0.358,
+    "thin": 0.455,
+    "light": 0.558,
+    "regular": 0.487,
+    "medium": 0.431,
+    "semibold": 0.401,
+    "bold": 0.37,
+    "heavy": 0.343,
+    "black": 0.335
+   }
   },
   {
    "file": "black_right-arrow.png",
