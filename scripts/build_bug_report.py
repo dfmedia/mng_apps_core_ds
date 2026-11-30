@@ -80,6 +80,8 @@ BUGS = {'iOS': [
   (L_, 'Brand colors that differ from iOS and the migration sheet', 'MC primary button uses Hartford blue #4fa8d1 (should be #539cc4); TEPTG uses green #3e8e75 (should be #32408f); SIT selected tab #149ce5 (should be #ffea00).',
    'Export vs iOS and the migration sheet.', 'Set the right brand color in those markets.', 'DSC-05, DSC-07, DSC-08'),
 ], 'Both apps': [
+  (L_, 'Icons are raster images from several sources', 'iOS mixes Font Awesome glyphs, PNG image sets (many copied once per market in a different color) and a few SF Symbols; Android mixes PNGs (copied per market) with a few vector drawables. Neither app has vector masters, so icons blur at some sizes and every color change means new images.',
+   'Both style guides (icon inventory: docs/ICON-SOURCES.md).', 'Use the design system icons: SF Symbols on iOS and Material Symbols on Android under the shared names (docs/ICON-REPLACEMENTS.md), Karl\'s vectors for the custom ones, tinted with the color tokens. Remove Font Awesome and the per-market PNG copies.', 'DEC-26, DEC-29'),
   (M, 'White text on the primary button fails contrast', f"White on the market action color is under 4.5:1 in {len(label_fail)} markets: {lst(label_fail)}.",
    'Export (both apps ship white on action).', 'Darken action in those markets (suggested values in the design system), or use black text.', 'CLR-04'),
   (M, 'Nav bar title, selected tab and section header fail contrast in some iOS markets', f"Nav title under 4.5:1 in {len(fails('nav'))} ({lst(fails('nav'))}); selected tab under 3:1 in {len(fails('tab'))}; header text under 4.5:1 in {len(fails('header'))}.",

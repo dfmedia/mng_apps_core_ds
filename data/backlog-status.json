@@ -23,7 +23,7 @@
    "figma": "todo",
    "tokens": "na",
    "code": "todo",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8)."
+   "note": ""
   },
   "component": {
    "figma": "todo",
@@ -448,6 +448,7 @@
   }
  },
  "next": [
-  "Icons: draw the Core glyphs to the DEC-17 names (no vector masters on either app), then the Icon component (PROGRESS 1.8)"
+  "Icons: build the Icon component in Figma from the chosen vectors (Material Symbols, SF Symbols, Karl's drawings; docs/ICON-REPLACEMENTS.md), then export the vectors to the platform repos",
+  "Market home-tab marks and logos: find or make vectors (about 75 marks, 27 logos)"
  ]
 }

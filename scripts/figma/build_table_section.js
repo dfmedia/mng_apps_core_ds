@@ -3,6 +3,7 @@
 //   python3 scripts/figma_system_colors.py <section-id>   (prints the JS for one section)
 // T = { name: 'NN · Title', title, intro, columns: [{name, w}], rows: [ [cell...] | {group: 'text'} ] }
 // cell: 'text' | {t: 'text', sw: '#rrggbb' | null, b: bold, v: 'Collection name::variable/name' | 'key:<library variable key>'} | {chip: 'Core' | 'Core alias' | 'Core, per-platform value' | 'iOS only' | 'Android only' | 'Differs' | 'Token'}
+//       | {svg: '<svg…>', scale?: n, t: 'label'}  a glyph drawn from SVG in a 28 px box (fit to 24, or scale), then the label
 //       | {clone: [sectionName, rowName, cellName, pageName?], alt: 'text'}  copies that cell from another section (this page, or pageName,
 //         which the emitter must load first), e.g. glyph previews; alt if missing
 //       v binds the swatch fill to that variable (DEC-12: linked to tokens); sw is only the fallback color shown before binding.
@@ -30,6 +31,14 @@ function cellNode(c, w) {
   const f = frame('cell', 'HORIZONTAL', 8); f.counterAxisAlignItems = 'CENTER';
   f.primaryAxisSizingMode = 'FIXED'; f.resize(w, 10); f.counterAxisSizingMode = 'AUTO';
   if (c && typeof c === 'object' && c.clone) { const src = cloneSource(c.clone); if (src) { f.appendChild(src.clone()); return f; } c = c.alt ?? '—'; }
+  if (c && typeof c === 'object' && c.svg !== undefined) {   // {svg, scale?, t}: a glyph drawn from SVG (24 px box), then a label
+    if (c.svg) { const n = figma.createNodeFromSvg(c.svg); const k = c.scale || Math.min(24 / n.width, 24 / n.height); n.rescale(k); n.name = 'glyph';
+      for (const v of n.findAll(x => 'fills' in x && x.type !== 'FRAME')) if (v.fills.length) v.fills = [solid('#000000')];
+      n.fills = []; const box = frame('glyph box'); box.primaryAxisSizingMode = box.counterAxisSizingMode = 'FIXED'; box.resize(28, 28);
+      box.primaryAxisAlignItems = box.counterAxisAlignItems = 'CENTER'; box.appendChild(n); f.appendChild(box); }
+    if (c.t) { const t = text(c.t, 12, 'Regular', '#1a1a1a', 18); f.appendChild(t); t.layoutGrow = 1; t.textAutoResize = 'HEIGHT'; }
+    return f;
+  }
   if (c && typeof c === 'object' && c.chip) {
     const [bg, fg] = CHIPS[c.chip] || CHIPS['Token']; const ch = frame('chip', 'HORIZONTAL'); ch.paddingLeft = ch.paddingRight = 8; ch.paddingTop = ch.paddingBottom = 3;
     ch.cornerRadius = 4; ch.fills = [solid(bg)]; ch.appendChild(text(c.chip, 11, 'SemiBold', fg)); f.appendChild(ch); return f;

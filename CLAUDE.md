@@ -140,7 +140,8 @@ python3 scripts/build_icon_replacements.py   # DEC-29: the Material / SF Symbol 
 python3 scripts/pick_sf_weights.py [--sheets DIR]   # DEC-29: the SF Symbol weight closest to each shipped iOS icon (data/icon-sf-weights.json); needs assets/sf-symbols/vector/ (Karl's export, git-ignored); then re-run build_icon_replacements.py
 python3 scripts/redraw_icons.py [--preview FILE]   # DEC-29: clean redraws on the Material grid for icons with no stock symbol → icons/redrawn/ (Core) and ../mng_apps_ios_ds/icons/redrawn/ (iOS only), data/icon-redraws.json; before build_icon_replacements.py
 python3 scripts/build_icon_names.py   # DEC-17: combined icon name list as shipped (data/icon-names.json, docs/ICON-NAMES.md); after icon_platform_map.py
-python3 scripts/figma_icon_names.py    # prints JS for Core Icons · System Comparison › 05 · Icon list (combined: names, what ships, reference glyphs copied from 02)
+python3 scripts/figma_icon_names.py    # prints JS for Core Icons · System Comparison › 05 · Icon list (names, what ships, the chosen SF / Material / Core vector, decision)
+python3 scripts/figma_icon_components.py core|ios|android "<page>"   # DEC-29: prints JS for the Icon/<name> components in that file (Core custom vectors, iOS SF Symbols, Android Material Symbols)
 python3 scripts/component_platform_map.py data/component-platform-map.json
 python3 scripts/resolve_brand_colors.py data/source/markets.json data/source/android-markets.json data/source/migration-sheet-brand-colors.json data/brand-color-resolution.json
 python3 scripts/apply_web_alignment.py data/brand-color-resolution.json data/source/cluster-audit-web-colors.json   # DEC-02, right after resolve

@@ -284,7 +284,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`search`: symbol (Material search; SF magnifyingglass)",
    "overall": "todo"
   },
   {
@@ -297,7 +297,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`settings`: symbol (Material settings; SF gearshape)",
    "overall": "todo"
   },
   {
@@ -310,7 +310,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`share`: symbol (Material ios_share, share; SF square.and.arrow.up)",
    "overall": "todo"
   },
   {
@@ -323,7 +323,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`save`: symbol (Material bookmark; SF bookmark)",
    "overall": "todo"
   },
   {
@@ -336,7 +336,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`saved`: symbol (Material bookmark, bookmark-fill, star, star-fill; SF bookmark, bookmark.fill, star, star.fill)",
    "overall": "todo"
   },
   {
@@ -349,7 +349,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`tab-home`: partly-redraw (Material home; SF house). Market home icons (mastheads) are marks, not symbols: redraw per market. home is the generic icon.",
    "overall": "todo"
   },
   {
@@ -362,7 +362,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`menu`: symbol (Material menu; SF line.3.horizontal)",
    "overall": "todo"
   },
   {
@@ -375,7 +375,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`tab-alerts`: symbol (Material notifications, notifications-fill; SF bell, bell.fill)",
    "overall": "todo"
   },
   {
@@ -388,7 +388,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`tab-for-you`: shipped. Use the shipped iOS (tab-foryou, YourNews-*) and Android (mc_tab_icon_for_you) icons (Karl, 2026-11-30). PNG only: no vector master exists.",
    "overall": "todo"
   },
   {
@@ -401,7 +401,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`tab-enewspaper`: shipped (vector tab-enewspaper.svg). Use the shipped iOS (tab-enews) and Android (mc_tab_icon_newspaper) icons: Patrick Carr's newspaper (Karl, 2026-11-30). Vector: Karl's own drawing (icons/drawn/tab-enewspaper.svg, Illustrator master tab-enewspaper.ai, 2026-11-30). iOS tab-newspaper is never shown (Apps team, 2026-11-19): not carried into the DS.",
    "overall": "todo"
   },
   {
@@ -414,7 +414,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`tab-games`: symbol (Material extension; SF puzzlepiece)",
    "overall": "todo"
   },
   {
@@ -427,7 +427,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`expand`: symbol (Material keyboard_arrow_up; SF chevron.up). Font Awesome chevronUp (iOS) and the Chevron - Up image, which is drawn pointing right, are replaced by SF chevron.up; Android icon_uparrow by Material keyboard_arrow_up (Karl, 2026-11-30, DSC-36).",
    "overall": "todo"
   },
   {
@@ -440,7 +440,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`collapse`: symbol (Material keyboard_arrow_down; SF chevron.down). Font Awesome chevronDown (iOS) is replaced by SF chevron.down; Android icon_downarrow by Material keyboard_arrow_down (Karl, 2026-11-30, DSC-36).",
    "overall": "todo"
   },
   {
@@ -453,7 +453,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`back`: symbol (Material chevron_left; SF chevron.left)",
    "overall": "todo"
   },
   {
@@ -466,7 +466,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`forward`: symbol (Material arrow_circle_right-fill, chevron_right; SF arrow.right.circle.fill, chevron.right)",
    "overall": "todo"
   },
   {
@@ -479,7 +479,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`close`: symbol (Material cancel-fill, close; SF xmark, xmark.circle.fill)",
    "overall": "todo"
   },
   {
@@ -492,7 +492,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`close-circle`: symbol (Material cancel-fill, close; SF xmark, xmark.circle.fill)",
    "overall": "todo"
   },
   {
@@ -505,7 +505,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`account`: symbol (Material account_circle; SF person.circle.fill)",
    "overall": "todo"
   },
   {
@@ -518,7 +518,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`warning`: symbol (Material warning-fill; SF exclamationmark.triangle.fill)",
    "overall": "todo"
   },
   {
@@ -531,7 +531,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`email`: symbol (Material mail-fill; SF envelope.fill)",
    "overall": "todo"
   },
   {
@@ -544,7 +544,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`refresh`: symbol (Material refresh; SF arrow.clockwise)",
    "overall": "todo"
   },
   {
@@ -557,7 +557,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`filter`: redraw (vector filter.svg). Redrawn: three sliders with round knobs (approved by Karl, 2026-11-25).",
    "overall": "todo"
   },
   {
@@ -570,7 +570,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`text-size-smaller`: symbol (Material text_decrease; SF textformat.size.smaller). iOS only (DEC-21): SF textformat.size.smaller (Karl: good). Android has no such icon: it uses text-size.",
    "overall": "todo"
   },
   {
@@ -583,7 +583,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`text-size-larger`: symbol (Material text_increase; SF textformat.size.larger). iOS only (DEC-21): SF textformat.size.larger (Karl: good). Android has no such icon: it uses text-size.",
    "overall": "todo"
   },
   {
@@ -596,7 +596,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`follow-topic`: symbol (Material add_circle, format_list_bulleted_add; SF plus.circle, text.badge.plus). iOS only. List: SF text.badge.plus; circle: SF plus.circle (Karl, 2026-11-30).",
    "overall": "todo"
   },
   {
@@ -609,7 +609,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`unfollow-topic`: symbol (Material do_not_disturb_on; SF minus.circle, text.badge.minus). iOS only. List: SF text.badge.minus, the pair of text.badge.plus; circle (Minus-CT): SF minus.circle (Karl, 2026-11-30).",
    "overall": "todo"
   },
   {
@@ -622,7 +622,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`checked`: symbol (Material check, check_circle, check_circle-fill, radio_button_checked; SF checkmark, checkmark.circle, checkmark.circle.fill, smallcircle.filled.circle)",
    "overall": "todo"
   },
   {
@@ -635,7 +635,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`unchecked`: symbol (Material radio_button_unchecked; SF circle)",
    "overall": "todo"
   },
   {
@@ -648,7 +648,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`continue`: symbol (Material arrow_circle_right-fill; SF arrow.right.circle.fill)",
    "overall": "todo"
   },
   {
@@ -661,7 +661,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`enews-expand-page`: symbol (Material open_in_full; SF arrow.up.left.and.arrow.down.right, arrow.up.right.and.arrow.down.left)",
    "overall": "todo"
   },
   {
@@ -674,7 +674,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`enews-fit-to-screen`: symbol (Material close_fullscreen; SF arrow.down.left.and.arrow.up.right, arrow.down.right.and.arrow.up.left)",
    "overall": "todo"
   },
   {
@@ -687,7 +687,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`enews-previous-page`: symbol (Material arrow_back_ios_new; SF chevron.left)",
    "overall": "todo"
   },
   {
@@ -700,7 +700,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`enews-next-page`: symbol (Material arrow_forward_ios; SF chevron.right)",
    "overall": "todo"
   },
   {
@@ -713,7 +713,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`play`: symbol (Material play_arrow-fill, play_circle-fill; SF play.circle.fill, play.fill)",
    "overall": "todo"
   },
   {
@@ -726,7 +726,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`pause`: symbol (Material pause-fill, pause_circle-fill; SF pause.circle.fill, pause.fill)",
    "overall": "todo"
   },
   {
@@ -739,7 +739,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`skip-back-15`: symbol (SF gobackward.15). iOS only: SF gobackward.15 (Material has 5, 10 and 30 only).",
    "overall": "todo"
   },
   {
@@ -752,7 +752,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`skip-forward-15`: symbol (SF goforward.15). iOS only: SF goforward.15 (Material has 5, 10 and 30 only).",
    "overall": "todo"
   },
   {
@@ -765,7 +765,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`skip-back-15`: symbol (SF gobackward.15). iOS only: SF gobackward.15 (Material has 5, 10 and 30 only).",
    "overall": "todo"
   },
   {
@@ -778,7 +778,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`skip-forward-15`: symbol (SF goforward.15). iOS only: SF goforward.15 (Material has 5, 10 and 30 only).",
    "overall": "todo"
   },
   {
@@ -790,8 +790,8 @@
    "figma": "todo",
    "tokens": "na",
    "code": "todo",
-   "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "blocked_by": "Apps team: where it shows (MISSING-ASSETS 1.4)",
+   "note": "`embed-3d`: open (Material deployed_code; SF cube). Shipped: a wireframe cube with \"VIEW IN 3D\" under it, in the PostKit (Washington Post SDK) image set; where it shows is asked (MISSING-ASSETS 1.4). Material deployed_code / SF cube is the cube alone.",
    "overall": "todo"
   },
   {
@@ -804,7 +804,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`tournament-sport`: symbol (SF soccerball.inverse · american.football.fill · baseball.fill · basketball.fill · hockey.puck.fill · sportscourt.fill). iOS only: SF Symbols as shipped.",
    "overall": "todo"
   },
   {
@@ -817,7 +817,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`rating-star-empty`: symbol (Material star; SF star)",
    "overall": "todo"
   },
   {
@@ -830,7 +830,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`rating-star-half`: symbol (Material star_half-fill; SF star.leadinghalf.filled)",
    "overall": "todo"
   },
   {
@@ -843,7 +843,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`rating-star-full`: symbol (Material star-fill; SF star.fill)",
    "overall": "todo"
   },
   {
@@ -856,7 +856,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`like`: symbol (Material favorite-fill; SF heart.fill)",
    "overall": "todo"
   },
   {
@@ -869,7 +869,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`repost`: symbol (Material repeat; SF arrow.2.squarepath). Karl: good (repeat / SF arrow.2.squarepath).",
    "overall": "todo"
   },
   {
@@ -882,7 +882,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`verified`: symbol (Material verified-fill; SF checkmark.seal.fill)",
    "overall": "todo"
   },
   {
@@ -895,7 +895,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`brand-apple`: brand mark, the brand's own artwork (DEC-26).",
    "overall": "todo"
   },
   {
@@ -908,7 +908,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`brand-google`: brand mark, the brand's own artwork (DEC-26).",
    "overall": "todo"
   },
   {
@@ -921,7 +921,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`brand-facebook`: brand mark, the brand's own artwork (DEC-26).",
    "overall": "todo"
   },
   {
@@ -934,7 +934,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`brand-x`: brand mark, the brand's own artwork (DEC-26).",
    "overall": "todo"
   },
   {
@@ -947,7 +947,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`brand-bluesky`: brand mark, the brand's own artwork (DEC-26).",
    "overall": "todo"
   },
   {
@@ -960,7 +960,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`brand-instagram`: brand mark, the brand's own artwork (DEC-26).",
    "overall": "todo"
   },
   {
@@ -973,7 +973,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`brand-youtube`: brand mark, the brand's own artwork (DEC-26).",
    "overall": "todo"
   },
   {
@@ -986,7 +986,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`brand-vimeo`: brand mark, the brand's own artwork (DEC-26).",
    "overall": "todo"
   },
   {
@@ -999,7 +999,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`brand-1password`: brand mark, the brand's own artwork (DEC-26).",
    "overall": "todo"
   },
   {
@@ -1012,7 +1012,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`brand-outbrain`: brand mark, the brand's own artwork (DEC-26).",
    "overall": "todo"
   },
   {
@@ -1025,7 +1025,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`exit-full-screen`: symbol (Material close_fullscreen; SF arrow.down.right.and.arrow.up.left)",
    "overall": "todo"
   },
   {
@@ -1038,7 +1038,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`player-error`: symbol (Material error-fill; SF exclamationmark.circle.fill)",
    "overall": "todo"
   },
   {
@@ -1051,7 +1051,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`enews-coach-arrow`: redraw (vector enews-coach-arrow.svg). Redrawn: a clean dotted curve with an arrowhead (approved by Karl, 2026-11-25; where it is used: MISSING-ASSETS 1.2).",
    "overall": "todo"
   },
   {
@@ -1064,7 +1064,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`text-size`: symbol (Material format_size; SF textformat.size). Android only. Material format_size (T T) replaces the shipped serif A A (Karl, 2026-11-25).",
    "overall": "todo"
   },
   {
@@ -1077,7 +1077,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`skip-back-10`: symbol (Material replay_10)",
    "overall": "todo"
   },
   {
@@ -1090,7 +1090,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`skip-forward-10`: symbol (Material forward_10)",
    "overall": "todo"
   },
   {
@@ -1102,8 +1102,8 @@
    "figma": "todo",
    "tokens": "na",
    "code": "todo",
-   "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "blocked_by": "Apps team: per-market notification icons (MISSING-ASSETS 1.3)",
+   "note": "`notification`: ask. Per-market notification icons: asked of the Apps team (MISSING-ASSETS 1.3).",
    "overall": "todo"
   },
   {
@@ -1116,7 +1116,7 @@
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "DEC-26 (2026-11-25): every icon a vector; no Font Awesome (the 7 iOS FA glyphs become SF Symbols, Karl picks); shipped PNGs traced and checked against the PNG; one set where both apps agree. Neither app has vector masters. Then the Icon component (PROGRESS 1.8).",
+   "note": "`saved`: symbol (Material bookmark, bookmark-fill, star, star-fill; SF bookmark, bookmark.fill, star, star.fill)",
    "overall": "todo"
   },
   {

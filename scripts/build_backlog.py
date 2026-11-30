@@ -12,12 +12,40 @@ ICON = S['statuses']; COLS = ['figma', 'tokens', 'code']
 OWNER = {'core': 'Core', 'core+variant': 'Core + variant', 'ios': 'iOS only', 'android': 'Android only'}
 WHERE = {'core': 'Core', 'core+variant': 'Core + iOS + Android', 'ios': 'iOS', 'android': 'Android'}
 
+# Icons (DEC-29, 2026-11-30): the vector source per icon name comes from data/icon-replacements.json (generated), so the
+# icon notes never go stale; only the Figma / code columns are kept by hand in data/backlog-status.json.
+import os, re
+_slug = lambda t: re.sub(r'[^a-z0-9]+', '-', t.lower()).strip('-')
+_names = {'icon/' + _slug(i['purpose']): i['name'] for i in json.load(open('data/icon-names.json'))['icons']}
+_rep = {r['name']: r for r in json.load(open('data/icon-replacements.json'))['names']} if os.path.exists('data/icon-replacements.json') else {}
+def icon_note(rid):
+    n = _names.get(rid)
+    if not n:
+        return None, ''
+    if n.startswith('brand-'):
+        return n, f'`{n}`: brand mark, the brand\'s own artwork (DEC-26).'
+    r = _rep.get(n)
+    if not r:
+        return n, f'`{n}`'
+    src = []
+    if r['material']: src.append('Material ' + ', '.join(r['material']))
+    if r['sf']: src.append('SF ' + ', '.join(r['sf']))
+    if r['redrawn']: src.append('vector ' + ', '.join(x.split('/')[-1] for x in r['redrawn']))
+    return n, f"`{n}`: {r['status']}" + (f" ({'; '.join(src)})" if src else '') + (f". {r['note']}" if r['note'] else '')
+BLOCKED = {'embed-3d': 'Apps team: where it shows (MISSING-ASSETS 1.4)', 'notification': 'Apps team: per-market notification icons (MISSING-ASSETS 1.3)',
+           'enews-coach-arrow': ''}
+
 rows = []
 for f in S['foundations']:
     rows.append({'id': f['id'], 'area': 'Foundations', 'group': f['group'], 'name': f['name'], 'owner': f['owner'],
                  **{c: f[c] for c in COLS}, 'blocked_by': f.get('blocked_by', ''), 'note': f.get('note', '')})
 for it in REG:
     st = {**S['defaults'][it['type']], **S['items'].get(it['id'], {})}
+    if it['type'] == 'icon':
+        n, note = icon_note(it['id'])
+        st['note'] = note + ((' ' + st['note']) if S['items'].get(it['id'], {}).get('note') else '')
+        if BLOCKED.get(n):
+            st['blocked_by'] = BLOCKED[n]
     area = {'color-role': 'Color roles', 'icon': 'Icons', 'component': 'Components', 'layout': 'Layout'}[it['type']]
     rows.append({'id': it['id'], 'area': area, 'group': it['group'], 'name': it['name'], 'owner': it['owner'],
                  **{c: st[c] for c in COLS}, 'blocked_by': st.get('blocked_by', ''), 'note': st.get('note', '') or it.get('note', '')})

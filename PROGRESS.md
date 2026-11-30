@@ -6,15 +6,15 @@ Legend: ✅ done · 🔄 in progress · ⏸ waiting on review/input · ⬜ not s
 
 Item-level to-do list (every element and component from the iOS and Android style guides, with Figma / tokens / code status): **docs/BACKLOG.md**.
 
-## Next session (handoff 2026-11-24, afternoon)
+## Next session (handoff 2026-11-30)
 
-**State:** every Apps team question is answered; docs/MISSING-ASSETS.md is empty and DEC-20 numbering is closed (old numbers stay valid as references to the ticket answers). Last answer: the Android savings label (DEC-25: Roboto Bold 14sp, text btn_blue with 5 market overrides, padding 15/5dp, radius 15). DEC-24: Android log-in link = `link`. Icons are unblocked (no vector masters; 62 to do). iOS style guide `1795119836-15a3`; Android style guide `1795544871-b15c` (still `1cfb069a6`). Gherkin pilot: docs/components/button.feature + BUTTON.md › Behavior.
+**State:** icons decided (DEC-26, DEC-29): every icon name has its vector source in docs/ICON-REPLACEMENTS.md: SF Symbols on iOS (exported on Karl's Mac to assets/sf-symbols/vector/, git-ignored, 9 weights; Karl chose Regular, Light for the eNewspaper menus), Material Symbols on Android (icons/material/ here and in mng_apps_android_ds), Core custom vectors (icons/drawn/ = Karl's drawings, e.g. tab-enewspaper; icons/redrawn/ = filter; iOS coach arrow in mng_apps_ios_ds icons/redrawn/). For You uses the shipped artwork (PNG only). Nothing is traced. docs/BACKLOG.md icon notes are generated from the replacement data.
 
-**Waiting on Karl:**
-- Approve the closing Jira comment on DREAMT-4719 (thank Rajal; everything closed) — drafted 2026-11-24, not posted.
-- Bug report (docs/BUG-REPORT.md, 18 items, now including the savings label contrast): ready to send.
+**Waiting on the Apps team:** MISSING-ASSETS 1.1 gif-play, 1.2 menu-line, 1.3 Android notification icons, 1.4 embed-3d (asked in #mobile-design 2026-11-25 and again 2026-11-30, answers to DREAMT-4719 because DREAMT-4718 is closed). Style guides last seen: iOS 1795618872-50d1, Android 1795620638-2f0e (both 2026-11-25).
 
-**Next:** icons under DEC-26 (vectors only, no Font Awesome, one set where the apps agree): (1) inventory every shipped glyph per app (PNG / vector drawable / FA / SF Symbol, per-market copies); (2) extend scripts/sf_symbols_vectors.swift with every SF Symbol needed (incl. fill and weight variants for the 7 FA replacements) and Karl runs it on his Mac; (3) Karl picks the 7 SF Symbols from the comparison; (4) trace PNGs, overlay-check; (5) Icon component (PROGRESS 1.8). Repos are public: Karl to decide on private/org-only before SF Symbols go in. Build the Android Alerts Enable and account bottom-sheet buttons in Figma (unblocked).
+**In progress:** Figma: 05 · Icon list rebuilt with the chosen vectors (scripts/figma_icon_names.py), Icon components in the three files (scripts/figma_icon_components.py core|ios|android "<page>"); needs the Desktop Bridge open in the three DS files.
+
+**Next with Karl:** review docs/BUG-REPORT.md (21 items, incl. the icon-set item) and send it; market home-tab marks (~75) and logos (~27): find out what vector logos exist before anyone redraws them.
 
 **Parked (Karl, 2026-10-26, not raised with the Apps team):** DSC-15 iOS breaking-news red `#ff0000` → `#cf000e`; DSC-19 TIVDB black banner text on iOS.
 
@@ -199,3 +199,4 @@ Item-level to-do list (every element and component from the iOS and Android styl
 - **2026-11-30** — eNewspaper tab vector: icons/redrawn/tab-enewspaper.svg, redrawn to the shipped geometry (overlap 0.95 with both PNGs). Sent to Karl for review.
 - **2026-11-30** — eNewspaper tab: Karl's Illustrator drawing is the vector (icons/drawn/tab-enewspaper.svg + .ai); my redraw removed.
 - **2026-11-30** — No answers yet to MISSING-ASSETS 1.1–1.4 (Jira: no comments since 11-24; DREAMT-4718 set to Done 11-27; style guides last updated 11-25, iOS 1795618872-50d1, Android 1795620638-2f0e). All four reposted as a new #mobile-design message, answers to DREAMT-4719 (iOS ticket closed).
+- **2026-11-30** — Backlog icon notes now generated from data/icon-replacements.json (scripts/build_backlog.py); next steps updated. Bug report: icon-set item added (21 items). Figma emitters: scripts/figma_icon_names.py rewritten (05 · Icon list shows the chosen SF / Material / Core vector per name; table builder gained an SVG glyph cell) and new scripts/figma_icon_components.py (Icon/<name> components: Core 6 custom, iOS 58 SF, Android 34 Material). Handoff refreshed.
