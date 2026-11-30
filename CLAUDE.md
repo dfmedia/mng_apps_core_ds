@@ -136,6 +136,7 @@ python3 scripts/extract_style_guide_assets.py   # DEC-26: measures every style-g
 python3 scripts/build_icon_sources.py   # DEC-26: icon and graphic inventory (kind, DEC-17 name, same-drawing groups, vector plan): data/icon-sources.json, docs/ICON-SOURCES.md; after build_icon_names.py
 python3 scripts/match_material_icons.py [--sheets DIR]   # DEC-29: ranks every Material Symbol against each shipped icon (data/icon-material-matches.json); sheets for picking by eye
 python3 scripts/build_icon_replacements.py   # DEC-29: the Material / SF Symbol for every icon name and shipped file (data/icon-replacements.json, docs/ICON-REPLACEMENTS.md); copies Material SVGs to icons/material/ and ../mng_apps_android_ds/icons/material/
+python3 scripts/pick_sf_weights.py [--sheets DIR]   # DEC-29: the SF Symbol weight closest to each shipped iOS icon (data/icon-sf-weights.json); needs assets/sf-symbols/vector/ (Karl's export, git-ignored); then re-run build_icon_replacements.py
 python3 scripts/redraw_icons.py [--preview FILE]   # DEC-29: clean redraws on the Material grid for icons with no stock symbol → icons/redrawn/ (Core) and ../mng_apps_ios_ds/icons/redrawn/ (iOS only), data/icon-redraws.json; before build_icon_replacements.py
 python3 scripts/build_icon_names.py   # DEC-17: combined icon name list as shipped (data/icon-names.json, docs/ICON-NAMES.md); after icon_platform_map.py
 python3 scripts/figma_icon_names.py    # prints JS for Core Icons · System Comparison › 05 · Icon list (combined: names, what ships, reference glyphs copied from 02)

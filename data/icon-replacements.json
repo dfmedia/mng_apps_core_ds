@@ -15,16 +15,18 @@
    "core": 30,
    "android": 3
   },
-  "sf_symbols": 55,
+  "sf_symbols": 57,
   "shipped_files": 188
  },
  "sf_symbols_needed": [
   "american.football.fill",
   "arrow.2.squarepath",
   "arrow.clockwise",
+  "arrow.down.left.and.arrow.up.right",
   "arrow.down.right.and.arrow.up.left",
   "arrow.right.circle.fill",
   "arrow.up.left.and.arrow.down.right",
+  "arrow.up.right.and.arrow.down.left",
   "baseball.fill",
   "basketball.fill",
   "bell",
@@ -201,9 +203,11 @@
    "name": "close-circle",
    "bucket": "Core",
    "material": [
-    "cancel-fill"
+    "cancel-fill",
+    "close"
    ],
    "sf": [
+    "xmark",
     "xmark.circle.fill"
    ],
    "status": "symbol",
@@ -286,7 +290,8 @@
     "open_in_full"
    ],
    "sf": [
-    "arrow.up.left.and.arrow.down.right"
+    "arrow.up.left.and.arrow.down.right",
+    "arrow.up.right.and.arrow.down.left"
    ],
    "status": "symbol",
    "note": "",
@@ -300,6 +305,7 @@
     "close_fullscreen"
    ],
    "sf": [
+    "arrow.down.left.and.arrow.up.right",
     "arrow.down.right.and.arrow.up.left"
    ],
    "status": "symbol",
@@ -579,11 +585,13 @@
    "name": "saved",
    "bucket": "Core",
    "material": [
+    "bookmark",
     "bookmark-fill",
     "star",
     "star-fill"
    ],
    "sf": [
+    "bookmark",
     "bookmark.fill",
     "star",
     "star.fill"
@@ -1318,7 +1326,10 @@
    "name": "tab-alerts",
    "material": "notifications",
    "sf": "bell",
-   "shape_rank": 0.415
+   "shape_rank": 0.415,
+   "sf_weight": "thin",
+   "sf_match": "differs",
+   "sf_score": 0.616
   },
   {
    "platform": "ios",
@@ -1327,7 +1338,10 @@
    "name": "warning",
    "material": "warning-fill",
    "sf": "exclamationmark.triangle.fill",
-   "shape_rank": 0.716
+   "shape_rank": 0.716,
+   "sf_weight": "thin",
+   "sf_match": "close",
+   "sf_score": 0.87
   },
   {
    "platform": "ios",
@@ -1336,7 +1350,10 @@
    "name": "checked",
    "material": "check_circle-fill",
    "sf": "checkmark.circle.fill",
-   "shape_rank": 0.943
+   "shape_rank": 0.943,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.979
   },
   {
    "platform": "ios",
@@ -1345,7 +1362,10 @@
    "name": "checked",
    "material": "check_circle-fill",
    "sf": "checkmark.circle.fill",
-   "shape_rank": 0.943
+   "shape_rank": 0.943,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.979
   },
   {
    "platform": "ios",
@@ -1354,7 +1374,10 @@
    "name": "checked",
    "material": "check_circle-fill",
    "sf": "checkmark.circle.fill",
-   "shape_rank": 0.943
+   "shape_rank": 0.943,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.979
   },
   {
    "platform": "ios",
@@ -1363,7 +1386,10 @@
    "name": "checked",
    "material": "check_circle-fill",
    "sf": "checkmark.circle.fill",
-   "shape_rank": 0.943
+   "shape_rank": 0.943,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.979
   },
   {
    "platform": "ios",
@@ -1372,7 +1398,10 @@
    "name": "checked",
    "material": "check_circle-fill",
    "sf": "checkmark.circle.fill",
-   "shape_rank": 0.943
+   "shape_rank": 0.943,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.979
   },
   {
    "platform": "ios",
@@ -1381,7 +1410,10 @@
    "name": "checked",
    "material": "check_circle-fill",
    "sf": "checkmark.circle.fill",
-   "shape_rank": 0.943
+   "shape_rank": 0.943,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.979
   },
   {
    "platform": "ios",
@@ -1390,7 +1422,10 @@
    "name": "checked",
    "material": "check_circle-fill",
    "sf": "checkmark.circle.fill",
-   "shape_rank": 0.943
+   "shape_rank": 0.943,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.979
   },
   {
    "platform": "ios",
@@ -1399,7 +1434,10 @@
    "name": "checked",
    "material": "check_circle-fill",
    "sf": "checkmark.circle.fill",
-   "shape_rank": 0.943
+   "shape_rank": 0.943,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.979
   },
   {
    "platform": "ios",
@@ -1407,8 +1445,11 @@
    "file": "black_expand-paper.png",
    "name": "enews-expand-page",
    "material": "open_in_full",
-   "sf": "arrow.up.left.and.arrow.down.right",
-   "shape_rank": 0.625
+   "sf": "arrow.up.right.and.arrow.down.left",
+   "shape_rank": 0.625,
+   "sf_weight": null,
+   "sf_match": "not exported",
+   "sf_score": null
   },
   {
    "platform": "ios",
@@ -1416,8 +1457,11 @@
    "file": "black_fit-to-screen.png",
    "name": "enews-fit-to-screen",
    "material": "close_fullscreen",
-   "sf": "arrow.down.right.and.arrow.up.left",
-   "shape_rank": 0.691
+   "sf": "arrow.down.left.and.arrow.up.right",
+   "shape_rank": 0.691,
+   "sf_weight": null,
+   "sf_match": "not exported",
+   "sf_score": null
   },
   {
    "platform": "ios",
@@ -1426,7 +1470,10 @@
    "name": "enews-previous-page",
    "material": "arrow_back_ios_new",
    "sf": "chevron.left",
-   "shape_rank": 0.789
+   "shape_rank": 0.789,
+   "sf_weight": "light",
+   "sf_match": "close",
+   "sf_score": 0.909
   },
   {
    "platform": "ios",
@@ -1435,7 +1482,10 @@
    "name": "menu",
    "material": "menu",
    "sf": "line.3.horizontal",
-   "shape_rank": 0.452
+   "shape_rank": 0.452,
+   "sf_weight": "light",
+   "sf_match": "different",
+   "sf_score": 0.301
   },
   {
    "platform": "ios",
@@ -1444,7 +1494,10 @@
    "name": "enews-next-page",
    "material": "arrow_forward_ios",
    "sf": "chevron.right",
-   "shape_rank": 0.789
+   "shape_rank": 0.789,
+   "sf_weight": "light",
+   "sf_match": "close",
+   "sf_score": 0.907
   },
   {
    "platform": "ios",
@@ -1453,7 +1506,10 @@
    "name": "search",
    "material": "search",
    "sf": "magnifyingglass",
-   "shape_rank": 0.385
+   "shape_rank": 0.385,
+   "sf_weight": "light",
+   "sf_match": "close",
+   "sf_score": 0.819
   },
   {
    "platform": "ios",
@@ -1461,8 +1517,11 @@
    "file": "expand-paper.png",
    "name": "enews-expand-page",
    "material": "open_in_full",
-   "sf": "arrow.up.left.and.arrow.down.right",
-   "shape_rank": 0.625
+   "sf": "arrow.up.right.and.arrow.down.left",
+   "shape_rank": 0.625,
+   "sf_weight": null,
+   "sf_match": "not exported",
+   "sf_score": null
   },
   {
    "platform": "ios",
@@ -1470,8 +1529,11 @@
    "file": "fit-to-screen.png",
    "name": "enews-fit-to-screen",
    "material": "close_fullscreen",
-   "sf": "arrow.down.right.and.arrow.up.left",
-   "shape_rank": 0.691
+   "sf": "arrow.down.left.and.arrow.up.right",
+   "shape_rank": 0.691,
+   "sf_weight": null,
+   "sf_match": "not exported",
+   "sf_score": null
   },
   {
    "platform": "ios",
@@ -1480,7 +1542,10 @@
    "name": "enews-previous-page",
    "material": "arrow_back_ios_new",
    "sf": "chevron.left",
-   "shape_rank": 0.789
+   "shape_rank": 0.789,
+   "sf_weight": "light",
+   "sf_match": "close",
+   "sf_score": 0.909
   },
   {
    "platform": "ios",
@@ -1489,7 +1554,10 @@
    "name": "menu",
    "material": "menu",
    "sf": "line.3.horizontal",
-   "shape_rank": 0.452
+   "shape_rank": 0.452,
+   "sf_weight": "light",
+   "sf_match": "different",
+   "sf_score": 0.301
   },
   {
    "platform": "ios",
@@ -1498,7 +1566,10 @@
    "name": "close",
    "material": "close",
    "sf": "xmark",
-   "shape_rank": 0.044
+   "shape_rank": 0.044,
+   "sf_weight": "ultralight",
+   "sf_match": "different",
+   "sf_score": 0.108
   },
   {
    "platform": "ios",
@@ -1507,7 +1578,10 @@
    "name": "enews-next-page",
    "material": "arrow_forward_ios",
    "sf": "chevron.right",
-   "shape_rank": 0.789
+   "shape_rank": 0.789,
+   "sf_weight": "light",
+   "sf_match": "close",
+   "sf_score": 0.907
   },
   {
    "platform": "ios",
@@ -1516,7 +1590,10 @@
    "name": "search",
    "material": "search",
    "sf": "magnifyingglass",
-   "shape_rank": 0.385
+   "shape_rank": 0.385,
+   "sf_weight": "light",
+   "sf_match": "close",
+   "sf_score": 0.819
   },
   {
    "platform": "ios",
@@ -1525,7 +1602,10 @@
    "name": "close",
    "material": "close",
    "sf": "xmark",
-   "shape_rank": 0.565
+   "shape_rank": 0.565,
+   "sf_weight": "heavy",
+   "sf_match": "close",
+   "sf_score": 0.955
   },
   {
    "platform": "ios",
@@ -1534,7 +1614,10 @@
    "name": "follow-topic",
    "material": "format_list_bulleted_add",
    "sf": "text.badge.plus",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "light",
+   "sf_match": "differs",
+   "sf_score": 0.643
   },
   {
    "platform": "ios",
@@ -1543,7 +1626,10 @@
    "name": "unfollow-topic",
    "material": null,
    "sf": "text.badge.minus",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "light",
+   "sf_match": "differs",
+   "sf_score": 0.662
   },
   {
    "platform": "ios",
@@ -1552,7 +1638,10 @@
    "name": "collapse",
    "material": "keyboard_arrow_down",
    "sf": "chevron.down",
-   "shape_rank": 0.733
+   "shape_rank": 0.733,
+   "sf_weight": "bold",
+   "sf_match": "close",
+   "sf_score": 0.917
   },
   {
    "platform": "ios",
@@ -1561,7 +1650,10 @@
    "name": "expand",
    "material": "keyboard_arrow_up",
    "sf": "chevron.up",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "black",
+   "sf_match": "different",
+   "sf_score": 0.231
   },
   {
    "platform": "ios",
@@ -1570,7 +1662,10 @@
    "name": "close",
    "material": "close",
    "sf": "xmark",
-   "shape_rank": 0.376
+   "shape_rank": 0.376,
+   "sf_weight": "black",
+   "sf_match": "close",
+   "sf_score": 0.774
   },
   {
    "platform": "ios",
@@ -1579,7 +1674,10 @@
    "name": "follow-topic",
    "material": "format_list_bulleted_add",
    "sf": "text.badge.plus",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "light",
+   "sf_match": "differs",
+   "sf_score": 0.651
   },
   {
    "platform": "ios",
@@ -1588,7 +1686,10 @@
    "name": "checked",
    "material": "check",
    "sf": "checkmark",
-   "shape_rank": 0.39
+   "shape_rank": 0.39,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.906
   },
   {
    "platform": "ios",
@@ -1606,7 +1707,10 @@
    "name": "unfollow-topic",
    "material": "do_not_disturb_on",
    "sf": "minus.circle",
-   "shape_rank": 0.849
+   "shape_rank": 0.849,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.921
   },
   {
    "platform": "ios",
@@ -1615,7 +1719,10 @@
    "name": "follow-topic",
    "material": "add_circle",
    "sf": "plus.circle",
-   "shape_rank": 0.842
+   "shape_rank": 0.842,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.918
   },
   {
    "platform": "ios",
@@ -1624,7 +1731,10 @@
    "name": "text-size-larger",
    "material": "text_increase",
    "sf": "textformat.size.larger",
-   "shape_rank": 0.154
+   "shape_rank": 0.154,
+   "sf_weight": "light",
+   "sf_match": "close",
+   "sf_score": 0.806
   },
   {
    "platform": "ios",
@@ -1633,7 +1743,10 @@
    "name": "text-size-smaller",
    "material": "text_decrease",
    "sf": "textformat.size.smaller",
-   "shape_rank": 0.147
+   "shape_rank": 0.147,
+   "sf_weight": "light",
+   "sf_match": "close",
+   "sf_score": 0.768
   },
   {
    "platform": "ios",
@@ -1642,7 +1755,10 @@
    "name": "unfollow-topic",
    "material": null,
    "sf": "text.badge.minus",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "light",
+   "sf_match": "differs",
+   "sf_score": 0.669
   },
   {
    "platform": "ios",
@@ -1651,7 +1767,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "ultralight",
+   "sf_match": "close",
+   "sf_score": 0.941
   },
   {
    "platform": "ios",
@@ -1660,7 +1779,10 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": 0.253
+   "shape_rank": 0.253,
+   "sf_weight": "thin",
+   "sf_match": "close",
+   "sf_score": 0.817
   },
   {
    "platform": "ios",
@@ -1669,7 +1791,10 @@
    "name": "search",
    "material": "search",
    "sf": "magnifyingglass",
-   "shape_rank": 0.404
+   "shape_rank": 0.404,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.891
   },
   {
    "platform": "ios",
@@ -1678,7 +1803,10 @@
    "name": "search",
    "material": "search",
    "sf": "magnifyingglass",
-   "shape_rank": 0.447
+   "shape_rank": 0.447,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.84
   },
   {
    "platform": "ios",
@@ -1687,7 +1815,10 @@
    "name": "search",
    "material": "search",
    "sf": "magnifyingglass",
-   "shape_rank": 0.447
+   "shape_rank": 0.447,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.84
   },
   {
    "platform": "ios",
@@ -1696,7 +1827,10 @@
    "name": "settings",
    "material": "settings",
    "sf": "gearshape",
-   "shape_rank": 0.36
+   "shape_rank": 0.36,
+   "sf_weight": "thin",
+   "sf_match": "close",
+   "sf_score": 0.778
   },
   {
    "platform": "ios",
@@ -1705,7 +1839,10 @@
    "name": "settings",
    "material": "settings",
    "sf": "gearshape",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "thin",
+   "sf_match": "differs",
+   "sf_score": 0.734
   },
   {
    "platform": "ios",
@@ -1714,7 +1851,10 @@
    "name": "settings",
    "material": "settings",
    "sf": "gearshape",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "thin",
+   "sf_match": "differs",
+   "sf_score": 0.734
   },
   {
    "platform": "ios",
@@ -1723,7 +1863,10 @@
    "name": "share",
    "material": "ios_share",
    "sf": "square.and.arrow.up",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.755
   },
   {
    "platform": "ios",
@@ -1732,7 +1875,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "semibold",
+   "sf_match": "close",
+   "sf_score": 0.975
   },
   {
    "platform": "ios",
@@ -1741,7 +1887,10 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": 0.388
+   "shape_rank": 0.388,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.874
   },
   {
    "platform": "ios",
@@ -1750,7 +1899,10 @@
    "name": "collapse",
    "material": "keyboard_arrow_down",
    "sf": "chevron.down",
-   "shape_rank": 0.868
+   "shape_rank": 0.868,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.958
   },
   {
    "platform": "ios",
@@ -1759,25 +1911,34 @@
    "name": "skip-forward-15",
    "material": null,
    "sf": "goforward.15",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "black",
+   "sf_match": "differs",
+   "sf_score": 0.512
   },
   {
    "platform": "ios",
    "folder": "PostKit",
    "file": "button-miniplayer-close.png",
    "name": "close-circle",
-   "material": "cancel-fill",
-   "sf": "xmark.circle.fill",
-   "shape_rank": 0.073
+   "material": "close",
+   "sf": "xmark",
+   "shape_rank": null,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.963
   },
   {
    "platform": "ios",
    "folder": "PostKit",
    "file": "button-miniplayer-close-dark.png",
    "name": "close-circle",
-   "material": "cancel-fill",
-   "sf": "xmark.circle.fill",
-   "shape_rank": 0.073
+   "material": "close",
+   "sf": "xmark",
+   "shape_rank": null,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.963
   },
   {
    "platform": "ios",
@@ -1786,7 +1947,10 @@
    "name": "pause",
    "material": "pause-fill",
    "sf": "pause.fill",
-   "shape_rank": 0.082
+   "shape_rank": 0.082,
+   "sf_weight": "heavy",
+   "sf_match": "close",
+   "sf_score": 0.801
   },
   {
    "platform": "ios",
@@ -1795,7 +1959,10 @@
    "name": "pause",
    "material": "pause-fill",
    "sf": "pause.fill",
-   "shape_rank": 0.082
+   "shape_rank": 0.082,
+   "sf_weight": "heavy",
+   "sf_match": "close",
+   "sf_score": 0.801
   },
   {
    "platform": "ios",
@@ -1804,7 +1971,10 @@
    "name": "play",
    "material": "play_arrow-fill",
    "sf": "play.fill",
-   "shape_rank": 0.262
+   "shape_rank": 0.262,
+   "sf_weight": "ultralight",
+   "sf_match": "close",
+   "sf_score": 0.928
   },
   {
    "platform": "ios",
@@ -1813,7 +1983,10 @@
    "name": "play",
    "material": "play_arrow-fill",
    "sf": "play.fill",
-   "shape_rank": 0.262
+   "shape_rank": 0.262,
+   "sf_weight": "ultralight",
+   "sf_match": "close",
+   "sf_score": 0.928
   },
   {
    "platform": "ios",
@@ -1822,16 +1995,22 @@
    "name": "pause",
    "material": "pause_circle-fill",
    "sf": "pause.circle.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "ultralight",
+   "sf_match": "close",
+   "sf_score": 0.952
   },
   {
    "platform": "ios",
    "folder": "PostKit",
    "file": "button-pause-dark.png",
    "name": "pause",
-   "material": "pause-fill",
-   "sf": "pause.fill",
-   "shape_rank": 0.532
+   "material": "pause_circle-fill",
+   "sf": "pause.circle.fill",
+   "shape_rank": null,
+   "sf_weight": "ultralight",
+   "sf_match": "close",
+   "sf_score": 0.952
   },
   {
    "platform": "ios",
@@ -1840,7 +2019,10 @@
    "name": "pause",
    "material": "pause_circle-fill",
    "sf": "pause.circle.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "ultralight",
+   "sf_match": "close",
+   "sf_score": 0.947
   },
   {
    "platform": "ios",
@@ -1849,7 +2031,10 @@
    "name": "pause",
    "material": "pause_circle-fill",
    "sf": "pause.circle.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "ultralight",
+   "sf_match": "close",
+   "sf_score": 0.944
   },
   {
    "platform": "ios",
@@ -1858,16 +2043,22 @@
    "name": "play",
    "material": "play_circle-fill",
    "sf": "play.circle.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "ultralight",
+   "sf_match": "close",
+   "sf_score": 0.962
   },
   {
    "platform": "ios",
    "folder": "PostKit",
    "file": "button-play-dark.png",
    "name": "play",
-   "material": "play_arrow-fill",
-   "sf": "play.fill",
-   "shape_rank": 0.473
+   "material": "play_circle-fill",
+   "sf": "play.circle.fill",
+   "shape_rank": null,
+   "sf_weight": "ultralight",
+   "sf_match": "close",
+   "sf_score": 0.962
   },
   {
    "platform": "ios",
@@ -1876,7 +2067,10 @@
    "name": "play",
    "material": "play_circle-fill",
    "sf": "play.circle.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "ultralight",
+   "sf_match": "close",
+   "sf_score": 0.964
   },
   {
    "platform": "ios",
@@ -1885,16 +2079,22 @@
    "name": "play",
    "material": "play_circle-fill",
    "sf": "play.circle.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "ultralight",
+   "sf_match": "close",
+   "sf_score": 0.961
   },
   {
    "platform": "ios",
    "folder": "PostKit",
    "file": "button-play-small-dark.png",
    "name": "play",
-   "material": "play_arrow-fill",
-   "sf": "play.fill",
-   "shape_rank": 0.473
+   "material": "play_circle-fill",
+   "sf": "play.circle.fill",
+   "shape_rank": null,
+   "sf_weight": "ultralight",
+   "sf_match": "close",
+   "sf_score": 0.961
   },
   {
    "platform": "ios",
@@ -1903,7 +2103,10 @@
    "name": "skip-back-15",
    "material": null,
    "sf": "gobackward.15",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "black",
+   "sf_match": "differs",
+   "sf_score": 0.528
   },
   {
    "platform": "ios",
@@ -1912,7 +2115,10 @@
    "name": "embed-3d",
    "material": "deployed_code",
    "sf": "cube",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "thin",
+   "sf_match": "different",
+   "sf_score": 0.36
   },
   {
    "platform": "ios",
@@ -1921,7 +2127,10 @@
    "name": "play",
    "material": "play_circle-fill",
    "sf": "play.circle.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "black",
+   "sf_match": "differs",
+   "sf_score": 0.586
   },
   {
    "platform": "ios",
@@ -1930,7 +2139,10 @@
    "name": "player-error",
    "material": "error-fill",
    "sf": "exclamationmark.circle.fill",
-   "shape_rank": 0.961
+   "shape_rank": 0.961,
+   "sf_weight": "heavy",
+   "sf_match": "close",
+   "sf_score": 0.975
   },
   {
    "platform": "ios",
@@ -1939,7 +2151,10 @@
    "name": "player-error",
    "material": "error-fill",
    "sf": "exclamationmark.circle.fill",
-   "shape_rank": 0.961
+   "shape_rank": 0.961,
+   "sf_weight": "heavy",
+   "sf_match": "close",
+   "sf_score": 0.975
   },
   {
    "platform": "ios",
@@ -1948,7 +2163,10 @@
    "name": "rating-star-empty",
    "material": "star",
    "sf": "star",
-   "shape_rank": 0.884
+   "shape_rank": 0.884,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.855
   },
   {
    "platform": "ios",
@@ -1957,7 +2175,10 @@
    "name": "rating-star-full",
    "material": "star-fill",
    "sf": "star.fill",
-   "shape_rank": 0.944
+   "shape_rank": 0.944,
+   "sf_weight": "light",
+   "sf_match": "close",
+   "sf_score": 0.929
   },
   {
    "platform": "ios",
@@ -1966,7 +2187,10 @@
    "name": "rating-star-half",
    "material": "star_half-fill",
    "sf": "star.leadinghalf.filled",
-   "shape_rank": 0.921
+   "shape_rank": 0.921,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.888
   },
   {
    "platform": "ios",
@@ -1975,7 +2199,10 @@
    "name": "like",
    "material": "favorite-fill",
    "sf": "heart.fill",
-   "shape_rank": 0.908
+   "shape_rank": 0.908,
+   "sf_weight": "ultralight",
+   "sf_match": "close",
+   "sf_score": 0.86
   },
   {
    "platform": "ios",
@@ -1984,7 +2211,10 @@
    "name": "repost",
    "material": "repeat",
    "sf": "arrow.2.squarepath",
-   "shape_rank": 0.223
+   "shape_rank": 0.223,
+   "sf_weight": "black",
+   "sf_match": "differs",
+   "sf_score": 0.655
   },
   {
    "platform": "ios",
@@ -1993,7 +2223,10 @@
    "name": "verified",
    "material": "verified-fill",
    "sf": "checkmark.seal.fill",
-   "shape_rank": 0.795
+   "shape_rank": 0.795,
+   "sf_weight": "black",
+   "sf_match": "close",
+   "sf_score": 0.925
   },
   {
    "platform": "ios",
@@ -2002,7 +2235,10 @@
    "name": "exit-full-screen",
    "material": "close_fullscreen",
    "sf": "arrow.down.right.and.arrow.up.left",
-   "shape_rank": 0.011
+   "shape_rank": 0.011,
+   "sf_weight": "light",
+   "sf_match": "close",
+   "sf_score": 0.809
   },
   {
    "platform": "ios",
@@ -2011,7 +2247,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.98
   },
   {
    "platform": "ios",
@@ -2020,7 +2259,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.98
   },
   {
    "platform": "ios",
@@ -2029,7 +2271,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.98
   },
   {
    "platform": "ios",
@@ -2038,7 +2283,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.98
   },
   {
    "platform": "ios",
@@ -2047,7 +2295,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.98
   },
   {
    "platform": "ios",
@@ -2056,7 +2307,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.98
   },
   {
    "platform": "ios",
@@ -2065,7 +2319,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.98
   },
   {
    "platform": "ios",
@@ -2074,7 +2331,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.98
   },
   {
    "platform": "ios",
@@ -2083,7 +2343,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.98
   },
   {
    "platform": "ios",
@@ -2092,7 +2355,10 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": 0.346
+   "shape_rank": 0.346,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.916
   },
   {
    "platform": "ios",
@@ -2101,7 +2367,10 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": 0.346
+   "shape_rank": 0.346,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.916
   },
   {
    "platform": "ios",
@@ -2110,7 +2379,10 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": 0.346
+   "shape_rank": 0.346,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.916
   },
   {
    "platform": "ios",
@@ -2119,7 +2391,10 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": 0.346
+   "shape_rank": 0.346,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.916
   },
   {
    "platform": "ios",
@@ -2128,7 +2403,10 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": 0.346
+   "shape_rank": 0.346,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.916
   },
   {
    "platform": "ios",
@@ -2137,7 +2415,10 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": 0.346
+   "shape_rank": 0.346,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.916
   },
   {
    "platform": "ios",
@@ -2146,7 +2427,10 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": 0.346
+   "shape_rank": 0.346,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.916
   },
   {
    "platform": "ios",
@@ -2155,7 +2439,10 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": 0.346
+   "shape_rank": 0.346,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.916
   },
   {
    "platform": "ios",
@@ -2164,7 +2451,10 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": 0.346
+   "shape_rank": 0.346,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.916
   },
   {
    "platform": "ios",
@@ -2173,7 +2463,10 @@
    "name": "collapse",
    "material": "keyboard_arrow_down",
    "sf": "chevron.down",
-   "shape_rank": 0.78
+   "shape_rank": 0.78,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.851
   },
   {
    "platform": "ios",
@@ -2182,7 +2475,10 @@
    "name": "expand",
    "material": "keyboard_arrow_up",
    "sf": "chevron.up",
-   "shape_rank": 0.829
+   "shape_rank": 0.829,
+   "sf_weight": "medium",
+   "sf_match": "close",
+   "sf_score": 0.855
   },
   {
    "platform": "ios",
@@ -2209,7 +2505,10 @@
    "name": "tab-alerts",
    "material": "notifications",
    "sf": "bell",
-   "shape_rank": 0.546
+   "shape_rank": 0.546,
+   "sf_weight": "regular",
+   "sf_match": "differs",
+   "sf_score": 0.667
   },
   {
    "platform": "ios",
@@ -2236,7 +2535,10 @@
    "name": "tab-games",
    "material": "extension",
    "sf": "puzzlepiece",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "regular",
+   "sf_match": "different",
+   "sf_score": 0.343
   },
   {
    "platform": "ios",
@@ -2252,9 +2554,12 @@
    "folder": "Tab Bar",
    "file": "tab-saved.png",
    "name": "saved",
-   "material": "bookmark-fill",
-   "sf": "bookmark.fill",
-   "shape_rank": null
+   "material": "bookmark",
+   "sf": "bookmark",
+   "shape_rank": null,
+   "sf_weight": "regular",
+   "sf_match": "differs",
+   "sf_score": 0.404
   },
   {
    "platform": "ios",
@@ -2263,7 +2568,10 @@
    "name": "menu",
    "material": "menu",
    "sf": "line.3.horizontal",
-   "shape_rank": 0.547
+   "shape_rank": 0.547,
+   "sf_weight": "black",
+   "sf_match": "differs",
+   "sf_score": 0.586
   },
   {
    "platform": "ios",
@@ -2371,7 +2679,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "semibold",
+   "sf_match": "close",
+   "sf_score": 0.981
   },
   {
    "platform": "ios",
@@ -2380,7 +2691,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "semibold",
+   "sf_match": "close",
+   "sf_score": 0.981
   },
   {
    "platform": "ios",
@@ -2389,7 +2703,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "semibold",
+   "sf_match": "close",
+   "sf_score": 0.981
   },
   {
    "platform": "ios",
@@ -2398,7 +2715,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "semibold",
+   "sf_match": "close",
+   "sf_score": 0.981
   },
   {
    "platform": "ios",
@@ -2407,7 +2727,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "semibold",
+   "sf_match": "close",
+   "sf_score": 0.981
   },
   {
    "platform": "ios",
@@ -2416,7 +2739,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "semibold",
+   "sf_match": "close",
+   "sf_score": 0.981
   },
   {
    "platform": "ios",
@@ -2425,7 +2751,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "semibold",
+   "sf_match": "close",
+   "sf_score": 0.981
   },
   {
    "platform": "ios",
@@ -2434,7 +2763,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "semibold",
+   "sf_match": "close",
+   "sf_score": 0.981
   },
   {
    "platform": "ios",
@@ -2443,7 +2775,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "semibold",
+   "sf_match": "close",
+   "sf_score": 0.981
   },
   {
    "platform": "ios",
@@ -2452,7 +2787,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "semibold",
+   "sf_match": "close",
+   "sf_score": 0.981
   },
   {
    "platform": "ios",
@@ -2461,7 +2799,10 @@
    "name": "saved",
    "material": "bookmark-fill",
    "sf": "bookmark.fill",
-   "shape_rank": null
+   "shape_rank": null,
+   "sf_weight": "semibold",
+   "sf_match": "close",
+   "sf_score": 0.981
   },
   {
    "platform": "ios",
@@ -2470,7 +2811,10 @@
    "name": "unchecked",
    "material": "radio_button_unchecked",
    "sf": "circle",
-   "shape_rank": 0.898
+   "shape_rank": 0.898,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.922
   },
   {
    "platform": "ios",
@@ -2479,7 +2823,10 @@
    "name": "unchecked",
    "material": "radio_button_unchecked",
    "sf": "circle",
-   "shape_rank": 0.898
+   "shape_rank": 0.898,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.922
   },
   {
    "platform": "ios",
@@ -2488,7 +2835,10 @@
    "name": "unchecked",
    "material": "radio_button_unchecked",
    "sf": "circle",
-   "shape_rank": 0.898
+   "shape_rank": 0.898,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.922
   },
   {
    "platform": "ios",
@@ -2497,7 +2847,10 @@
    "name": "unchecked",
    "material": "radio_button_unchecked",
    "sf": "circle",
-   "shape_rank": 0.898
+   "shape_rank": 0.898,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.922
   },
   {
    "platform": "ios",
@@ -2506,7 +2859,10 @@
    "name": "unchecked",
    "material": "radio_button_unchecked",
    "sf": "circle",
-   "shape_rank": 0.898
+   "shape_rank": 0.898,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.922
   },
   {
    "platform": "ios",
@@ -2515,7 +2871,10 @@
    "name": "unchecked",
    "material": "radio_button_unchecked",
    "sf": "circle",
-   "shape_rank": 0.898
+   "shape_rank": 0.898,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.922
   },
   {
    "platform": "ios",
@@ -2524,7 +2883,10 @@
    "name": "unchecked",
    "material": "radio_button_unchecked",
    "sf": "circle",
-   "shape_rank": 0.898
+   "shape_rank": 0.898,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.922
   },
   {
    "platform": "ios",
@@ -2533,7 +2895,10 @@
    "name": "unchecked",
    "material": "radio_button_unchecked",
    "sf": "circle",
-   "shape_rank": 0.898
+   "shape_rank": 0.898,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.922
   },
   {
    "platform": "ios",
@@ -2542,7 +2907,10 @@
    "name": "unchecked",
    "material": "radio_button_unchecked",
    "sf": "circle",
-   "shape_rank": 0.898
+   "shape_rank": 0.898,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.922
   },
   {
    "platform": "ios",
@@ -2551,7 +2919,10 @@
    "name": "checked",
    "material": "check_circle",
    "sf": "checkmark.circle",
-   "shape_rank": 0.781
+   "shape_rank": 0.781,
+   "sf_weight": "regular",
+   "sf_match": "close",
+   "sf_score": 0.934
   }
  ]
 }

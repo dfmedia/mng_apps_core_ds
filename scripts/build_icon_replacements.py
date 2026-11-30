@@ -42,6 +42,9 @@ BY_FILE = {
     'Plus-CT.png': 'add_circle', 'Minus-CT.png': 'do_not_disturb_on', 'liveblog_arrow.png': 'arrow_circle_right-fill',
     'btn_play_large.png': 'play_circle-fill', 'ic_play_btn.png': 'play_circle-fill', 'embed-play.png': 'play_circle-fill',
     'button-play.png': 'play_circle-fill', 'button-play-medium.png': 'play_circle-fill', 'button-play-small.png': 'play_circle-fill',
+    'button-play-dark.png': 'play_circle-fill', 'button-play-small-dark.png': 'play_circle-fill', 'button-pause-dark.png': 'pause_circle-fill',
+    'tab-saved.png': 'bookmark',
+    'button-miniplayer-close.png': 'close', 'button-miniplayer-close-dark.png': 'close',   # an X, no circle   # 2026-11-30: these draw a circle / an outline (seen on the SF weight sheet)
     'button-pause.png': 'pause_circle-fill', 'button-pause-medium.png': 'pause_circle-fill', 'button-pause-small.png': 'pause_circle-fill',
     'mc_tab_icon_alerts.png': 'notifications-fill', 'card_star_default.png': 'star', 'star_on_card_saved_state.png': 'star-fill',
     'nav-share.png': 'ios_share', 'tab-newspaper.png': None, 'mc_tab_icon_latestnews.png': None,
@@ -65,7 +68,10 @@ SF = {
     'text_increase': 'textformat.size.larger', 'text_decrease': 'textformat.size.smaller', 'verified-fill': 'checkmark.seal.fill',
     'warning-fill': 'exclamationmark.triangle.fill', 'account_circle': 'person.circle.fill',
 }
-SF_BY_FILE = {'UnFollowTopic.png': 'text.badge.minus', 'BTN_UnFollowTopic.png': 'text.badge.minus'}   # iOS pair of text.badge.plus
+SF_BY_FILE = {'UnFollowTopic.png': 'text.badge.minus', 'BTN_UnFollowTopic.png': 'text.badge.minus',   # iOS pair of text.badge.plus
+              # 2026-11-30: the eNewspaper arrows run along the other diagonal (bottom-left to top-right)
+              'expand-paper.png': 'arrow.up.right.and.arrow.down.left', 'black_expand-paper.png': 'arrow.up.right.and.arrow.down.left',
+              'fit-to-screen.png': 'arrow.down.left.and.arrow.up.right', 'black_fit-to-screen.png': 'arrow.down.left.and.arrow.up.right'}
 SF_BY_NAME = {'skip-back-15': 'gobackward.15', 'skip-forward-15': 'goforward.15',
               'tournament-sport': 'soccerball.inverse · american.football.fill · baseball.fill · basketball.fill · hockey.puck.fill · sportscourt.fill'}
 # Karl's review of the picks (2026-11-25)
@@ -114,6 +120,8 @@ def main():
     for i in json.load(open(os.path.join(ROOT, 'data', 'icon-names.json')))['icons']:   # a name shared by purposes: Core wins
         b = bucket.get(i['name'])
         bucket[i['name']] = i['bucket'] if b is None or not b.startswith('Core') and i['bucket'].startswith('Core') else b
+    _wp = os.path.join(ROOT, 'data', 'icon-sf-weights.json')   # scripts/pick_sf_weights.py (run after this script, then this again)
+    sfw = {r['file']: r for r in (json.load(open(_wp))['files'] if os.path.exists(_wp) else [])}
     # per shipped file
     files = []
     for r in src:
@@ -125,8 +133,11 @@ def main():
         if m and mat:
             score = next((t['score'] for t in m['top'] if t['symbol'] == mat), m['reference_score'] if m['reference'] == mat else None)
         files.append(OrderedDict(platform=r['platform'], folder=r['folder'], file=r['file'], name=r['name'],
-                                 material=mat, sf=SF.get(mat) if mat else SF_BY_FILE.get(r['file']) or SF_BY_NAME.get(r['name']),
+                                 material=mat, sf=SF_BY_FILE.get(r['file']) or (SF.get(mat) if mat else SF_BY_NAME.get(r['name'])),
                                  shape_rank=score))
+        w = sfw.get(r['file']) if r['platform'] == 'ios' else None
+        if w and w.get('sf') == files[-1]['sf']:
+            files[-1]['sf_weight'] = w.get('weight'); files[-1]['sf_match'] = w.get('verdict'); files[-1]['sf_score'] = w.get('score')
     _rp = os.path.join(ROOT, 'data', 'icon-redraws.json')
     redraws = defaultdict(list)
     for r in (json.load(open(_rp))['redraws'] if os.path.exists(_rp) else []):
@@ -197,10 +208,15 @@ def write_md(out):
                  f"{', '.join('`'+m+'`' for m in r['sf']) or '—'} | {STATUS[r['status']]} | {', '.join('`'+x+'`' for x in r['redrawn']) or '—'} | {r['note'] or '—'} |")
     L += ['', '## By shipped file', '', 'Which symbol replaces each shipped file. Shape rank: how close the Material Symbol is to the shipped '
           'drawing (soft IoU of the ink, 0–1; blank where the pick was not in the top 5, e.g. a white glyph on a colored circle).', '',
-          '| Platform | File | Name | Material | SF | Shape rank |', '|---|---|---|---|---|---|']
+          'SF weight and match (iOS files): the SF Symbol weight closest to the shipped drawing and how close it is '
+          '(scripts/pick_sf_weights.py: close = matches once the weight is right; differs = same idea, different style; '
+          'different = a different drawing, Karl decides).', '',
+          '| Platform | File | Name | Material | SF | SF weight | SF match | Shape rank |', '|---|---|---|---|---|---|---|---|']
     for f in sorted(out['files'], key=lambda f: (f['name'], f['platform'], f['file'])):
         L.append(f"| {f['platform']} | `{f['file']}` | `{f['name']}` | {('`'+f['material']+'`') if f['material'] else '—'} | "
-                 f"{('`'+f['sf']+'`') if f['sf'] else '—'} | {f['shape_rank'] if f['shape_rank'] is not None else ''} |")
+                 f"{('`'+f['sf']+'`') if f['sf'] else '—'} | {f.get('sf_weight') or ''} | "
+                 f"{(f.get('sf_match') or '') + (' ' + str(f['sf_score']) if f.get('sf_score') is not None else '')} | "
+                 f"{f['shape_rank'] if f['shape_rank'] is not None else ''} |")
     ex = out['sf_symbols_exported']
     L += ['', '## SF Symbols', '', f"{len(out['sf_symbols_needed'])} needed: " + ', '.join(f'`{x}`' for x in out['sf_symbols_needed']) + '.', '',
           ('All exported as true vectors by scripts/sf_symbols_vectors.swift on Karl\'s Mac (2026-11-25, macOS 15.5, from the SF Pro font), '

@@ -28,7 +28,9 @@ let names = ["magnifyingglass", "gearshape", "square.and.arrow.up", "bookmark", 
              // DEC-26: filled candidates for the Font Awesome replacements, and the tournament-loading symbols iOS ships
              "house.fill", "bell.fill", "soccerball.inverse", "american.football.fill", "baseball.fill", "basketball.fill", "hockey.puck.fill", "sportscourt.fill",
              // DEC-29: every SF Symbol docs/ICON-REPLACEMENTS.md picks (data/icon-replacements.json sf_symbols_needed)
-             "book", "checkmark", "checkmark.circle", "exclamationmark.circle.fill", "heart.fill", "pause.circle.fill", "play.circle.fill", "puzzlepiece", "slider.horizontal.3", "smallcircle.filled.circle", "text.badge.minus", "text.badge.plus", "textformat.size"]
+             "book", "checkmark", "checkmark.circle", "exclamationmark.circle.fill", "heart.fill", "pause.circle.fill", "play.circle.fill", "puzzlepiece", "slider.horizontal.3", "smallcircle.filled.circle", "text.badge.minus", "text.badge.plus", "textformat.size",
+             // 2026-11-30: the eNewspaper expand / fit arrows run along the other diagonal
+             "arrow.up.right.and.arrow.down.left", "arrow.down.left.and.arrow.up.right"]
 
 // Every symbol is exported in all 9 SF weights (Regular is <name>.svg), 2026-11-30.
 let weighted = Set(names)
