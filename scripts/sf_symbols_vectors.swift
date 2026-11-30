@@ -14,7 +14,8 @@
 //   matched by shape against every symbol glyph.
 // Everything printed is also written to assets/sf-symbols/vector/_log.txt.
 // Output: assets/sf-symbols/vector/<name>.svg   (Regular weight, 40 pt, black fill)
-//         assets/sf-symbols/vector/<name>@<weight>.svg   (Medium … Heavy, for the WEIGHTED symbols only)
+//         assets/sf-symbols/vector/<name>@<weight>.svg   (every symbol in the 8 other weights, Ultralight … Black: 2026-11-30,
+//                                                         so the weight closest to the shipped icon can be picked)
 //         assets/sf-symbols/vector/_codepoints.json  (name → code point + match score)
 // DEC-26 (2026-11-25): the list covers every SF Symbol iOS ships plus the candidates that replace the 7 Font Awesome
 // glyphs (with filled versions and heavier weights, so Karl can pick the closest). The output folder is git-ignored
@@ -29,9 +30,10 @@ let names = ["magnifyingglass", "gearshape", "square.and.arrow.up", "bookmark", 
              // DEC-29: every SF Symbol docs/ICON-REPLACEMENTS.md picks (data/icon-replacements.json sf_symbols_needed)
              "book", "checkmark", "checkmark.circle", "exclamationmark.circle.fill", "heart.fill", "pause.circle.fill", "play.circle.fill", "puzzlepiece", "slider.horizontal.3", "smallcircle.filled.circle", "text.badge.minus", "text.badge.plus", "textformat.size"]
 
-// The 7 Font Awesome replacements (DEC-26): also exported at heavier weights, because Font Awesome is solid and heavy.
-let weighted = ["magnifyingglass", "bookmark", "bookmark.fill", "house", "house.fill", "line.3.horizontal", "bell", "bell.fill", "chevron.up", "chevron.down"]
-let weights: [(String, NSFont.Weight)] = [("medium", .medium), ("semibold", .semibold), ("bold", .bold), ("heavy", .heavy)]
+// Every symbol is exported in all 9 SF weights (Regular is <name>.svg), 2026-11-30.
+let weighted = Set(names)
+let weights: [(String, NSFont.Weight, Double)] = [("ultralight", .ultraLight, 100), ("thin", .thin, 200), ("light", .light, 300),
+    ("medium", .medium, 500), ("semibold", .semibold, 600), ("bold", .bold, 700), ("heavy", .heavy, 800), ("black", .black, 900)]
 
 let scriptURL = URL(fileURLWithPath: CommandLine.arguments[0], relativeTo: URL(fileURLWithPath: FileManager.default.currentDirectoryPath)).standardizedFileURL
 let repoRoot = scriptURL.deletingLastPathComponent().deletingLastPathComponent()
@@ -143,6 +145,29 @@ func score(_ a: Sig, _ b: Sig) -> Float {
 }
 
 // Index every private-use glyph in the system font.
+// The symbol font at each weight: the font family with a weight trait, else its 'wght' variation axis.
+// Checked: a weight only counts if its glyph outline differs from Regular's.
+let wghtTag = NSNumber(value: 0x77676874)
+func probe(_ f: CTFont) -> CGPath? { glyphPath(0x100000, in: f) ?? glyphPath(0x100001, in: f) }
+let regularProbe = probe(font)
+var weightFonts: [String: CTFont] = [:]
+let family = CTFontCopyFamilyName(font) as String
+for (wn, w, css) in weights {
+    var picked: CTFont? = nil
+    let d1 = NSFontDescriptor(fontAttributes: [.family: family, .traits: [NSFontDescriptor.TraitKey.weight: w.rawValue]])
+    if let f = NSFont(descriptor: d1, size: fontSize), hasSymbolGlyph(f as CTFont),
+       let p = probe(f as CTFont), let r = regularProbe, !p.boundingBoxOfPath.equalTo(r.boundingBoxOfPath) || p != r {
+        picked = f as CTFont
+    }
+    if picked == nil {
+        let d2 = CTFontDescriptorCreateCopyWithVariation(CTFontCopyFontDescriptor(font), wghtTag as CFNumber, CGFloat(css))
+        let f = CTFontCreateWithFontDescriptor(d2, fontSize, nil)
+        if hasSymbolGlyph(f), let p = probe(f), let r = regularProbe, p != r { picked = f }
+    }
+    if let f = picked { weightFonts[wn] = f; say("Weight \(wn): \(CTFontCopyFullName(f) as String)") }
+    else { say("Weight \(wn): not available in \(family)") }
+}
+
 var candidates: [(cp: UInt32, path: CGPath, sig: Sig)] = []
 if glyphFontFound {
     say("Method A: indexing symbol glyphs…")
@@ -186,8 +211,8 @@ for name in names {
         try! svg(p).write(to: outDir.appendingPathComponent("\(name).svg"), atomically: true, encoding: .utf8)
         var done: [String] = []
         if weighted.contains(name) {
-            for (wn, w) in weights {
-                let wf = NSFont.systemFont(ofSize: fontSize, weight: w) as CTFont
+            for (wn, _, _) in weights {
+                guard let wf = weightFonts[wn] else { continue }
                 if let wp = glyphByName(name, in: wf) {
                     try! svg(wp).write(to: outDir.appendingPathComponent("\(name)@\(wn).svg"), atomically: true, encoding: .utf8); done.append(wn)
                 }
@@ -210,13 +235,13 @@ for name in names {
     let cpHex = String(format: "U+%06X", c.cp)
     var done: [String] = []
     if weighted.contains(name) {   // same code point, heavier system-font weights (the SF Symbols app font has one weight only)
-        for (wn, w) in weights {
-            let wf = NSFont.systemFont(ofSize: fontSize, weight: w) as CTFont
-            if hasSymbolGlyph(wf), let p = glyphPath(c.cp, in: wf) {
+        for (wn, _, _) in weights {
+            guard let wf = weightFonts[wn] else { continue }
+            if let p = glyphPath(c.cp, in: wf) {
                 try! svg(p).write(to: outDir.appendingPathComponent("\(name)@\(wn).svg"), atomically: true, encoding: .utf8); done.append(wn)
             }
         }
-        if done.isEmpty { say("  (no weights for \(name): the system font has no symbol glyphs)") }
+        if done.isEmpty { say("  (no other weights for \(name))") }
     }
     report[name] = ["method": "shape match", "codepoint": cpHex, "score": best.0, "runnerUp": second, "weights": done] as [String: Any]
     let flag = best.0 > 0.08 || second - best.0 < 0.01 ? "  <-- CHECK" : ""
