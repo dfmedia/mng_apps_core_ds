@@ -52,7 +52,7 @@ Brand marks (`brand-*`) are not here: they stay the brands' own artwork (DEC-26)
 | `skip-forward-10` | Android only | `forward_10` | — | Stock symbol | — | — |
 | `skip-forward-15` | iOS only | — | `goforward.15` | Stock symbol | — | iOS only: SF goforward.15 (Material has 5, 10 and 30 only). |
 | `tab-alerts` | Core | `notifications`, `notifications-fill` | `bell`, `bell.fill` | Stock symbol | — | — |
-| `tab-enewspaper` | Core | — | — | Shipped artwork, per platform | — | Use the shipped iOS (tab-enews) and Android (mc_tab_icon_newspaper) icons: Patrick Carr's newspaper (Karl, 2026-11-30). PNG only: no vector master exists. iOS tab-newspaper is never shown (Apps team, 2026-11-19): not carried into the DS. |
+| `tab-enewspaper` | Core | — | — | Shipped artwork, per platform | `mng_apps_core_ds/icons/redrawn/tab-enewspaper.svg` | Use the shipped iOS (tab-enews) and Android (mc_tab_icon_newspaper) icons: Patrick Carr's newspaper (Karl, 2026-11-30). Vector: redrawn to the shipped geometry (icons/redrawn/tab-enewspaper.svg, coverage overlap 0.95 with both PNGs). iOS tab-newspaper is never shown (Apps team, 2026-11-19): not carried into the DS. |
 | `tab-for-you` | Core | — | — | Shipped artwork, per platform | — | Use the shipped iOS (tab-foryou, YourNews-*) and Android (mc_tab_icon_for_you) icons (Karl, 2026-11-30). PNG only: no vector master exists. |
 | `tab-games` | Core | `extension` | `puzzlepiece` | Stock symbol | — | — |
 | `tab-home` | Core | `home` | `house` | Stock symbol for some files, redraw for others | — | Market home icons (mastheads) are marks, not symbols: redraw per market. home is the generic icon. |

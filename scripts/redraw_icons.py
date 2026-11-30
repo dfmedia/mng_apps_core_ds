@@ -73,6 +73,19 @@ def newspaper():
     return (f'<path d="{strip}"/>'
             f'<path fill-rule="evenodd" d="{page}{block_out}{block_in}{lines}{long_line}"/>')
 
+# ---- tab-enewspaper, v2 (2026-11-30): Patrick Carr's newspaper redrawn to the shipped geometry, measured on the Android
+# mc_tab_icon_newspaper (150 x 116; iOS tab-enews is the same drawing at 95 x 74). Not traced: rectangles, rounded
+# corners and straight lines placed on the measured edges. viewBox = the shipped canvas, so it drops in at the same size.
+def newspaper_v2():
+    page = 'M43 14.5H127Q128 14.5 128 15.5V91.5Q128 107.5 112 107.5H39.5Q42 107.5 42 103.5V15.5Q42 14.5 43 14.5Z'
+    strip = 'M23 42H36.5Q37.5 42 37.5 43V99.75A7.75 7.75 0 0 1 22 99.75V43Q22 42 23 42Z'
+    def rrect(x, y, w, h, r):
+        return (f'M{x + r} {y}H{x + w - r}Q{x + w} {y} {x + w} {y + r}V{y + h - r}Q{x + w} {y + h} {x + w - r} {y + h}'
+                f'H{x + r}Q{x} {y + h} {x} {y + h - r}V{y + r}Q{x} {y} {x + r} {y}Z')
+    holes = (rrect(54.5, 36.5, 32.5, 33, 3.75) + rrect(94.5, 36.5, 20, 5, 2.5) + rrect(94.5, 51, 20, 5, 2.5)
+             + rrect(94.5, 65, 20, 5, 2.5) + rrect(54.5, 79.5, 60, 5, 2.5))
+    return f'<path d="{strip}"/><path fill-rule="evenodd" d="{page}{holes}"/>'
+
 # ---- enews-coach-arrow: dotted curve with an arrowhead (illustration, 294 x 333 as shipped, #004E87)
 def coach_arrow():
     curve = 'M18 325C40 232 118 200 168 166S246 110 258 52'
@@ -85,9 +98,10 @@ def coach_arrow():
 ICONS = [
     # name, owner, file, body, filled-outline?, viewBox, size, shipped PNG for the preview
     ('filter', 'core', 'filter.svg', filter_icon, True, VB, (24, 24), 'android/Toolbar/ic_filter.png'),
+    ('tab-enewspaper', 'core', 'tab-enewspaper.svg', newspaper_v2, False, 'viewBox="0 0 150 116"', (150, 116), 'android/Bottom nav/mc_tab_icon_newspaper.png'),
     ('enews-coach-arrow', 'ios', 'enews-coach-arrow.svg', coach_arrow, False, 'viewBox="0 0 294 333"', (294, 333), 'ios/ENewspaper/menu-line.png'),
 ]
-KARL_DRAWS = ['tab-for-you', 'tab-enewspaper', 'unfollow-topic (list version)']
+KARL_DRAWS = []   # 2026-11-30: For You uses the shipped artwork; unfollow uses SF text.badge.minus; the newspaper is redrawn here (v2)
 
 def main():
     rows = []
@@ -128,7 +142,7 @@ def preview(rows, out):
             tiles.append(rs(os.path.join(MATERIAL_PKG, neighbour + '.svg'), T - 10, T - 10))
         for j, t in enumerate(tiles):
             t = t.copy(); t.thumbnail((T - 10, T - 10), Image.LANCZOS)
-            bg = Image.new('RGBA', (T, T), (225, 225, 225, 255) if j == 0 else (255, 255, 255, 255))
+            bg = Image.new('RGBA', (T, T), (90, 90, 90, 255) if j == 0 else (255, 255, 255, 255))
             bg.alpha_composite(t, ((T - t.width) // 2, (T - t.height) // 2))
             sheet.paste(bg.convert('RGB'), (10 + j * (T + 10), y + 18))
     sheet.save(out)

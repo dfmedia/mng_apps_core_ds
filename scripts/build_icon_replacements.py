@@ -86,7 +86,8 @@ REDRAW = {   # no good stock symbol: redraw cleanly in vector (the shipped PNG i
 }
 SHIPPED = {   # Karl, 2026-11-30: the DS uses the shipped artwork itself, per platform (no stock symbol, no redraw)
     'tab-for-you': 'Use the shipped iOS (tab-foryou, YourNews-*) and Android (mc_tab_icon_for_you) icons (Karl, 2026-11-30). PNG only: no vector master exists.',
-    'tab-enewspaper': "Use the shipped iOS (tab-enews) and Android (mc_tab_icon_newspaper) icons: Patrick Carr's newspaper (Karl, 2026-11-30). PNG only: no vector master exists. "
+    'tab-enewspaper': "Use the shipped iOS (tab-enews) and Android (mc_tab_icon_newspaper) icons: Patrick Carr's newspaper (Karl, 2026-11-30). "
+                      'Vector: redrawn to the shipped geometry (icons/redrawn/tab-enewspaper.svg, coverage overlap 0.95 with both PNGs). '
                       'iOS tab-newspaper is never shown (Apps team, 2026-11-19): not carried into the DS.',
 }
 CONFIRMED = {   # Karl: good
