@@ -69,7 +69,7 @@ Brand marks (`brand-*`) are not here: they stay the brands' own artwork (DEC-26)
 
 Which symbol replaces each shipped file. Shape rank: how close the Material Symbol is to the shipped drawing (soft IoU of the ink, 0–1; blank where the pick was not in the top 5, e.g. a white glyph on a colored circle).
 
-SF weight and match (iOS files): the SF Symbol weight closest to the shipped drawing and how close it is (scripts/pick_sf_weights.py: close = matches once the weight is right; differs = same idea, different style; different = a different drawing, Karl decides).
+SF weight (iOS files): Karl's choice (2026-11-30): Regular everywhere, the closest weight for the two eNewspaper menus, embed-3d and Chevron - Up pending. SF match: how close the closest weight is to the shipped drawing (scripts/pick_sf_weights.py: close = matches once the weight is right; differs = same idea, different style; different = a different drawing, Karl decides).
 
 | Platform | File | Name | Material | SF | SF weight | SF match | Shape rank |
 |---|---|---|---|---|---|---|---|
@@ -77,14 +77,14 @@ SF weight and match (iOS files): the SF Symbol weight closest to the shipped dra
 | android | `ic_check.png` | `checked` | `check_circle` | `checkmark.circle` |  |  | 0.787 |
 | android | `ic_topic_selected.png` | `checked` | `check` | `checkmark` |  |  | 0.381 |
 | android | `radio_button_on.png` | `checked` | `radio_button_checked` | `smallcircle.filled.circle` |  |  | 0.805 |
-| ios | `Checked.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | medium | close 0.979 | 0.943 |
-| ios | `Checkmark-BS.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | medium | close 0.979 | 0.943 |
-| ios | `Checkmark-Hart.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | medium | close 0.979 | 0.943 |
-| ios | `Checkmark-MC.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | medium | close 0.979 | 0.943 |
-| ios | `Checkmark-NYDN.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | medium | close 0.979 | 0.943 |
-| ios | `Checkmark-OS.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | medium | close 0.979 | 0.943 |
-| ios | `Checkmark-SS.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | medium | close 0.979 | 0.943 |
-| ios | `Checkmark-VP.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | medium | close 0.979 | 0.943 |
+| ios | `Checked.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 | 0.943 |
+| ios | `Checkmark-BS.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 | 0.943 |
+| ios | `Checkmark-Hart.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 | 0.943 |
+| ios | `Checkmark-MC.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 | 0.943 |
+| ios | `Checkmark-NYDN.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 | 0.943 |
+| ios | `Checkmark-OS.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 | 0.943 |
+| ios | `Checkmark-SS.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 | 0.943 |
+| ios | `Checkmark-VP.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 | 0.943 |
 | ios | `GreyCheckmark.png` | `checked` | `check` | `checkmark` | regular | close 0.906 | 0.39 |
 | ios | `WhiteCheckmark.png` | `checked` | `check_circle` | `checkmark.circle` | regular | close 0.934 | 0.781 |
 | android | `close_player_button.png` | `close` | `close` | `xmark` |  |  | 0.667 |
@@ -92,73 +92,73 @@ SF weight and match (iOS files): the SF Symbol weight closest to the shipped dra
 | android | `ic_close_white_36dp.png` | `close` | `close` | `xmark` |  |  | 0.772 |
 | android | `ic_persistent_player_close.svg` | `close` | `close` | `xmark` |  |  | 0.775 |
 | android | `xbutton.png` | `close` | `close` | `xmark` |  |  | 0.376 |
-| ios | `BannerCloseLight.png` | `close` | `close` | `xmark` | heavy | close 0.955 | 0.565 |
-| ios | `CloseButton.png` | `close` | `close` | `xmark` | black | close 0.774 | 0.376 |
-| ios | `overlay-close.png` | `close` | `close` | `xmark` | ultralight | different 0.108 | 0.044 |
+| ios | `BannerCloseLight.png` | `close` | `close` | `xmark` | regular | close 0.955 | 0.565 |
+| ios | `CloseButton.png` | `close` | `close` | `xmark` | regular | close 0.774 | 0.376 |
+| ios | `overlay-close.png` | `close` | `close` | `xmark` | regular | different 0.108 | 0.044 |
 | android | `ic_clear_search.svg` | `close-circle` | `cancel-fill` | `xmark.circle.fill` |  |  |  |
 | ios | `button-miniplayer-close-dark.png` | `close-circle` | `close` | `xmark` | regular | close 0.963 |  |
 | ios | `button-miniplayer-close.png` | `close-circle` | `close` | `xmark` | regular | close 0.963 |  |
 | android | `icon_downarrow.png` | `collapse` | `keyboard_arrow_down` | `chevron.down` |  |  | 0.796 |
-| ios | `Chevron---Down.png` | `collapse` | `keyboard_arrow_down` | `chevron.down` | bold | close 0.917 | 0.733 |
-| ios | `button-downarrow.png` | `collapse` | `keyboard_arrow_down` | `chevron.down` | medium | close 0.958 | 0.868 |
-| ios | `chevron_down.png` | `collapse` | `keyboard_arrow_down` | `chevron.down` | medium | close 0.851 | 0.78 |
+| ios | `Chevron---Down.png` | `collapse` | `keyboard_arrow_down` | `chevron.down` | regular | close 0.917 | 0.733 |
+| ios | `button-downarrow.png` | `collapse` | `keyboard_arrow_down` | `chevron.down` | regular | close 0.958 | 0.868 |
+| ios | `chevron_down.png` | `collapse` | `keyboard_arrow_down` | `chevron.down` | regular | close 0.851 | 0.78 |
 | android | `arrow_circle_right.png` | `continue` | `arrow_circle_right-fill` | `arrow.right.circle.fill` |  |  | 0.756 |
 | android | `ic_email.png` | `email` | `mail-fill` | `envelope.fill` |  |  | 0.773 |
-| ios | `embed-3d.png` | `embed-3d` | `deployed_code` | `cube` | thin | different 0.36 |  |
-| ios | `black_expand-paper.png` | `enews-expand-page` | `open_in_full` | `arrow.up.right.and.arrow.down.left` | light | differs 0.718 | 0.625 |
-| ios | `expand-paper.png` | `enews-expand-page` | `open_in_full` | `arrow.up.right.and.arrow.down.left` | light | differs 0.718 | 0.625 |
-| ios | `black_fit-to-screen.png` | `enews-fit-to-screen` | `close_fullscreen` | `arrow.down.left.and.arrow.up.right` | light | differs 0.558 | 0.691 |
-| ios | `fit-to-screen.png` | `enews-fit-to-screen` | `close_fullscreen` | `arrow.down.left.and.arrow.up.right` | light | differs 0.558 | 0.691 |
-| ios | `black_right-arrow.png` | `enews-next-page` | `arrow_forward_ios` | `chevron.right` | light | close 0.907 | 0.789 |
-| ios | `right-arrow.png` | `enews-next-page` | `arrow_forward_ios` | `chevron.right` | light | close 0.907 | 0.789 |
-| ios | `black_left-arrow.png` | `enews-previous-page` | `arrow_back_ios_new` | `chevron.left` | light | close 0.909 | 0.789 |
-| ios | `left-arrow.png` | `enews-previous-page` | `arrow_back_ios_new` | `chevron.left` | light | close 0.909 | 0.789 |
-| ios | `video-fullscreen-close.png` | `exit-full-screen` | `close_fullscreen` | `arrow.down.right.and.arrow.up.left` | light | close 0.809 | 0.011 |
+| ios | `embed-3d.png` | `embed-3d` | `deployed_code` | `cube` | pending | different 0.36 |  |
+| ios | `black_expand-paper.png` | `enews-expand-page` | `open_in_full` | `arrow.up.right.and.arrow.down.left` | regular | differs 0.718 | 0.625 |
+| ios | `expand-paper.png` | `enews-expand-page` | `open_in_full` | `arrow.up.right.and.arrow.down.left` | regular | differs 0.718 | 0.625 |
+| ios | `black_fit-to-screen.png` | `enews-fit-to-screen` | `close_fullscreen` | `arrow.down.left.and.arrow.up.right` | regular | differs 0.558 | 0.691 |
+| ios | `fit-to-screen.png` | `enews-fit-to-screen` | `close_fullscreen` | `arrow.down.left.and.arrow.up.right` | regular | differs 0.558 | 0.691 |
+| ios | `black_right-arrow.png` | `enews-next-page` | `arrow_forward_ios` | `chevron.right` | regular | close 0.907 | 0.789 |
+| ios | `right-arrow.png` | `enews-next-page` | `arrow_forward_ios` | `chevron.right` | regular | close 0.907 | 0.789 |
+| ios | `black_left-arrow.png` | `enews-previous-page` | `arrow_back_ios_new` | `chevron.left` | regular | close 0.909 | 0.789 |
+| ios | `left-arrow.png` | `enews-previous-page` | `arrow_back_ios_new` | `chevron.left` | regular | close 0.909 | 0.789 |
+| ios | `video-fullscreen-close.png` | `exit-full-screen` | `close_fullscreen` | `arrow.down.right.and.arrow.up.left` | regular | close 0.809 | 0.011 |
 | android | `icon_uparrow.png` | `expand` | `keyboard_arrow_up` | `chevron.up` |  |  | 0.788 |
-| ios | `Chevron---Up.png` | `expand` | `keyboard_arrow_up` | `chevron.up` | black | different 0.231 |  |
-| ios | `chevron_up.png` | `expand` | `keyboard_arrow_up` | `chevron.up` | medium | close 0.855 | 0.829 |
+| ios | `Chevron---Up.png` | `expand` | `keyboard_arrow_up` | `chevron.up` | pending | different 0.231 |  |
+| ios | `chevron_up.png` | `expand` | `keyboard_arrow_up` | `chevron.up` | regular | close 0.855 | 0.829 |
 | android | `ic_filter.png` | `filter` | — | — |  |  |  |
 | ios | `icon_filter.png` | `filter` | — | — |  |  |  |
 | android | `ic_follow_topic.png` | `follow-topic` | `format_list_bulleted_add` | `text.badge.plus` |  |  |  |
-| ios | `BTN_FollowTopic.png` | `follow-topic` | `format_list_bulleted_add` | `text.badge.plus` | light | differs 0.643 |  |
-| ios | `FollowTopic.png` | `follow-topic` | `format_list_bulleted_add` | `text.badge.plus` | light | differs 0.651 |  |
+| ios | `BTN_FollowTopic.png` | `follow-topic` | `format_list_bulleted_add` | `text.badge.plus` | regular | differs 0.643 |  |
+| ios | `FollowTopic.png` | `follow-topic` | `format_list_bulleted_add` | `text.badge.plus` | regular | differs 0.651 |  |
 | ios | `Plus-CT.png` | `follow-topic` | `add_circle` | `plus.circle` | regular | close 0.918 | 0.842 |
 | android | `game_open_arrow.svg` | `forward` | `chevron_right` | `chevron.right` |  |  | 0.941 |
 | android | `ic_arrow.png` | `forward` | `chevron_right` | `chevron.right` |  |  | 0.866 |
 | android | `liveblog_arrow.png` | `forward` | `arrow_circle_right-fill` | `arrow.right.circle.fill` |  |  |  |
 | android | `web_view_navigation_forward.svg` | `forward` | `chevron_right` | `chevron.right` |  |  | 0.937 |
-| ios | `tweet-favorite.png` | `like` | `favorite-fill` | `heart.fill` | ultralight | close 0.86 | 0.908 |
+| ios | `tweet-favorite.png` | `like` | `favorite-fill` | `heart.fill` | regular | close 0.86 | 0.908 |
 | android | `mc_tab_icon_sections.png` | `menu` | `menu` | `line.3.horizontal` |  |  | 0.427 |
 | ios | `black_menu.png` | `menu` | `menu` | `line.3.horizontal` | light | different 0.301 | 0.452 |
 | ios | `menu.png` | `menu` | `menu` | `line.3.horizontal` | light | different 0.301 | 0.452 |
-| ios | `tab-sections.png` | `menu` | `menu` | `line.3.horizontal` | black | differs 0.586 | 0.547 |
+| ios | `tab-sections.png` | `menu` | `menu` | `line.3.horizontal` | regular | differs 0.586 | 0.547 |
 | android | `ic_persistent_player_pause.svg` | `pause` | `pause-fill` | `pause.fill` |  |  | 0.899 |
 | android | `pause_player_button.png` | `pause` | `pause-fill` | `pause.fill` |  |  | 0.892 |
-| ios | `button-miniplayer-pause-dark.png` | `pause` | `pause-fill` | `pause.fill` | heavy | close 0.801 | 0.082 |
-| ios | `button-miniplayer-pause.png` | `pause` | `pause-fill` | `pause.fill` | heavy | close 0.801 | 0.082 |
-| ios | `button-pause-dark.png` | `pause` | `pause_circle-fill` | `pause.circle.fill` | ultralight | close 0.952 |  |
-| ios | `button-pause-medium.png` | `pause` | `pause_circle-fill` | `pause.circle.fill` | ultralight | close 0.947 |  |
-| ios | `button-pause-small.png` | `pause` | `pause_circle-fill` | `pause.circle.fill` | ultralight | close 0.944 |  |
-| ios | `button-pause.png` | `pause` | `pause_circle-fill` | `pause.circle.fill` | ultralight | close 0.952 |  |
+| ios | `button-miniplayer-pause-dark.png` | `pause` | `pause-fill` | `pause.fill` | regular | close 0.801 | 0.082 |
+| ios | `button-miniplayer-pause.png` | `pause` | `pause-fill` | `pause.fill` | regular | close 0.801 | 0.082 |
+| ios | `button-pause-dark.png` | `pause` | `pause_circle-fill` | `pause.circle.fill` | regular | close 0.952 |  |
+| ios | `button-pause-medium.png` | `pause` | `pause_circle-fill` | `pause.circle.fill` | regular | close 0.947 |  |
+| ios | `button-pause-small.png` | `pause` | `pause_circle-fill` | `pause.circle.fill` | regular | close 0.944 |  |
+| ios | `button-pause.png` | `pause` | `pause_circle-fill` | `pause.circle.fill` | regular | close 0.952 |  |
 | android | `btn_play_large.png` | `play` | `play_circle-fill` | `play.circle.fill` |  |  |  |
 | android | `ic_persistent_player_play.svg` | `play` | `play_arrow-fill` | `play.fill` |  |  | 0.973 |
 | android | `ic_play_btn.png` | `play` | `play_circle-fill` | `play.circle.fill` |  |  |  |
 | android | `play_player_button.png` | `play` | `play_arrow-fill` | `play.fill` |  |  | 0.864 |
-| ios | `button-miniplayer-play-dark.png` | `play` | `play_arrow-fill` | `play.fill` | ultralight | close 0.928 | 0.262 |
-| ios | `button-miniplayer-play.png` | `play` | `play_arrow-fill` | `play.fill` | ultralight | close 0.928 | 0.262 |
-| ios | `button-play-dark.png` | `play` | `play_circle-fill` | `play.circle.fill` | ultralight | close 0.962 |  |
-| ios | `button-play-medium.png` | `play` | `play_circle-fill` | `play.circle.fill` | ultralight | close 0.964 |  |
-| ios | `button-play-small-dark.png` | `play` | `play_circle-fill` | `play.circle.fill` | ultralight | close 0.961 |  |
-| ios | `button-play-small.png` | `play` | `play_circle-fill` | `play.circle.fill` | ultralight | close 0.961 |  |
-| ios | `button-play.png` | `play` | `play_circle-fill` | `play.circle.fill` | ultralight | close 0.962 |  |
-| ios | `embed-play.png` | `play` | `play_circle-fill` | `play.circle.fill` | black | differs 0.586 |  |
-| ios | `player-error-image.png` | `player-error` | `error-fill` | `exclamationmark.circle.fill` | heavy | close 0.975 | 0.961 |
-| ios | `player-offline-image.png` | `player-error` | `error-fill` | `exclamationmark.circle.fill` | heavy | close 0.975 | 0.961 |
-| ios | `rating-star-empty.png` | `rating-star-empty` | `star` | `star` | medium | close 0.855 | 0.884 |
-| ios | `rating-star-full.png` | `rating-star-full` | `star-fill` | `star.fill` | light | close 0.929 | 0.944 |
-| ios | `rating-star-half.png` | `rating-star-half` | `star_half-fill` | `star.leadinghalf.filled` | medium | close 0.888 | 0.921 |
+| ios | `button-miniplayer-play-dark.png` | `play` | `play_arrow-fill` | `play.fill` | regular | close 0.928 | 0.262 |
+| ios | `button-miniplayer-play.png` | `play` | `play_arrow-fill` | `play.fill` | regular | close 0.928 | 0.262 |
+| ios | `button-play-dark.png` | `play` | `play_circle-fill` | `play.circle.fill` | regular | close 0.962 |  |
+| ios | `button-play-medium.png` | `play` | `play_circle-fill` | `play.circle.fill` | regular | close 0.964 |  |
+| ios | `button-play-small-dark.png` | `play` | `play_circle-fill` | `play.circle.fill` | regular | close 0.961 |  |
+| ios | `button-play-small.png` | `play` | `play_circle-fill` | `play.circle.fill` | regular | close 0.961 |  |
+| ios | `button-play.png` | `play` | `play_circle-fill` | `play.circle.fill` | regular | close 0.962 |  |
+| ios | `embed-play.png` | `play` | `play_circle-fill` | `play.circle.fill` | regular | differs 0.586 |  |
+| ios | `player-error-image.png` | `player-error` | `error-fill` | `exclamationmark.circle.fill` | regular | close 0.975 | 0.961 |
+| ios | `player-offline-image.png` | `player-error` | `error-fill` | `exclamationmark.circle.fill` | regular | close 0.975 | 0.961 |
+| ios | `rating-star-empty.png` | `rating-star-empty` | `star` | `star` | regular | close 0.855 | 0.884 |
+| ios | `rating-star-full.png` | `rating-star-full` | `star-fill` | `star.fill` | regular | close 0.929 | 0.944 |
+| ios | `rating-star-half.png` | `rating-star-half` | `star_half-fill` | `star.leadinghalf.filled` | regular | close 0.888 | 0.921 |
 | android | `ic_wc_refresh.svg` | `refresh` | `refresh` | `arrow.clockwise` |  |  | 0.73 |
-| ios | `tweet-retweet.png` | `repost` | `repeat` | `arrow.2.squarepath` | black | differs 0.655 | 0.223 |
+| ios | `tweet-retweet.png` | `repost` | `repeat` | `arrow.2.squarepath` | regular | differs 0.655 | 0.223 |
 | android | `ic_bookmark_outline.png` | `save` | `bookmark` | `bookmark` |  |  | 0.759 |
 | android | `ic_btn_unsave.png` | `save` | `bookmark` | `bookmark` |  |  | 0.349 |
 | ios | `Saved-Unfilled-BS.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 | 0.346 |
@@ -171,52 +171,52 @@ SF weight and match (iOS files): the SF Symbol weight closest to the shipped dra
 | ios | `Saved-Unfilled-SS.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 | 0.346 |
 | ios | `Saved-Unfilled-VP.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 | 0.346 |
 | ios | `Unsaved-Article.png` | `save` | `bookmark` | `bookmark` | regular | close 0.874 | 0.388 |
-| ios | `nav-save-unfilled.png` | `save` | `bookmark` | `bookmark` | thin | close 0.817 | 0.253 |
+| ios | `nav-save-unfilled.png` | `save` | `bookmark` | `bookmark` | regular | close 0.817 | 0.253 |
 | android | `card_star_default.png` | `saved` | `star` | `star` |  |  | 0.76 |
 | android | `ic_bookmark.png` | `saved` | `bookmark-fill` | `bookmark.fill` |  |  | 0.995 |
 | android | `ic_btn_save.png` | `saved` | `bookmark-fill` | `bookmark.fill` |  |  |  |
 | android | `mc_tab_icon_saved.png` | `saved` | `bookmark-fill` | `bookmark.fill` |  |  | 0.878 |
 | android | `star_on_card_saved_state.png` | `saved` | `star-fill` | `star.fill` |  |  | 0.9 |
-| ios | `Saved---BS.png` | `saved` | `bookmark-fill` | `bookmark.fill` | semibold | close 0.981 |  |
-| ios | `Saved---Hart.png` | `saved` | `bookmark-fill` | `bookmark.fill` | semibold | close 0.981 |  |
-| ios | `Saved---MC.png` | `saved` | `bookmark-fill` | `bookmark.fill` | semibold | close 0.981 |  |
-| ios | `Saved---SS.png` | `saved` | `bookmark-fill` | `bookmark.fill` | semibold | close 0.981 |  |
-| ios | `Saved---White.png` | `saved` | `bookmark-fill` | `bookmark.fill` | semibold | close 0.981 |  |
-| ios | `Saved--Black.png` | `saved` | `bookmark-fill` | `bookmark.fill` | semibold | close 0.981 |  |
-| ios | `Saved--DP.png` | `saved` | `bookmark-fill` | `bookmark.fill` | semibold | close 0.981 |  |
-| ios | `Saved--NYDN.png` | `saved` | `bookmark-fill` | `bookmark.fill` | semibold | close 0.981 |  |
-| ios | `Saved--OS.png` | `saved` | `bookmark-fill` | `bookmark.fill` | semibold | close 0.981 |  |
-| ios | `Saved--VP.png` | `saved` | `bookmark-fill` | `bookmark.fill` | semibold | close 0.981 |  |
-| ios | `Saved-Article.png` | `saved` | `bookmark-fill` | `bookmark.fill` | semibold | close 0.975 |  |
-| ios | `Saved-CT---Selected.png` | `saved` | `bookmark-fill` | `bookmark.fill` | semibold | close 0.981 |  |
-| ios | `Saved-Filled-BS.png` | `saved` | `bookmark-fill` | `bookmark.fill` | medium | close 0.98 |  |
-| ios | `Saved-Filled-CT.png` | `saved` | `bookmark-fill` | `bookmark.fill` | medium | close 0.98 |  |
-| ios | `Saved-Filled-DP.png` | `saved` | `bookmark-fill` | `bookmark.fill` | medium | close 0.98 |  |
-| ios | `Saved-Filled-Hartford.png` | `saved` | `bookmark-fill` | `bookmark.fill` | medium | close 0.98 |  |
-| ios | `Saved-Filled-MC.png` | `saved` | `bookmark-fill` | `bookmark.fill` | medium | close 0.98 |  |
-| ios | `Saved-Filled-NYDN.png` | `saved` | `bookmark-fill` | `bookmark.fill` | medium | close 0.98 |  |
-| ios | `Saved-Filled-Orlando.png` | `saved` | `bookmark-fill` | `bookmark.fill` | medium | close 0.98 |  |
-| ios | `Saved-Filled-SS.png` | `saved` | `bookmark-fill` | `bookmark.fill` | medium | close 0.98 |  |
-| ios | `Saved-Filled-VP.png` | `saved` | `bookmark-fill` | `bookmark.fill` | medium | close 0.98 |  |
-| ios | `nav-save-filled.png` | `saved` | `bookmark-fill` | `bookmark.fill` | ultralight | close 0.941 |  |
+| ios | `Saved---BS.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.981 |  |
+| ios | `Saved---Hart.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.981 |  |
+| ios | `Saved---MC.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.981 |  |
+| ios | `Saved---SS.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.981 |  |
+| ios | `Saved---White.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.981 |  |
+| ios | `Saved--Black.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.981 |  |
+| ios | `Saved--DP.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.981 |  |
+| ios | `Saved--NYDN.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.981 |  |
+| ios | `Saved--OS.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.981 |  |
+| ios | `Saved--VP.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.981 |  |
+| ios | `Saved-Article.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.975 |  |
+| ios | `Saved-CT---Selected.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.981 |  |
+| ios | `Saved-Filled-BS.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.98 |  |
+| ios | `Saved-Filled-CT.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.98 |  |
+| ios | `Saved-Filled-DP.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.98 |  |
+| ios | `Saved-Filled-Hartford.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.98 |  |
+| ios | `Saved-Filled-MC.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.98 |  |
+| ios | `Saved-Filled-NYDN.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.98 |  |
+| ios | `Saved-Filled-Orlando.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.98 |  |
+| ios | `Saved-Filled-SS.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.98 |  |
+| ios | `Saved-Filled-VP.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.98 |  |
+| ios | `nav-save-filled.png` | `saved` | `bookmark-fill` | `bookmark.fill` | regular | close 0.941 |  |
 | ios | `tab-saved.png` | `saved` | `bookmark` | `bookmark` | regular | differs 0.404 |  |
 | android | `mc_ic_search.png` | `search` | `search` | `magnifyingglass` |  |  | 0.403 |
-| ios | `black_search.png` | `search` | `search` | `magnifyingglass` | light | close 0.819 | 0.385 |
+| ios | `black_search.png` | `search` | `search` | `magnifyingglass` | regular | close 0.819 | 0.385 |
 | ios | `nav-search---black.png` | `search` | `search` | `magnifyingglass` | regular | close 0.84 | 0.447 |
 | ios | `nav-search---white.png` | `search` | `search` | `magnifyingglass` | regular | close 0.84 | 0.447 |
 | ios | `nav-search.png` | `search` | `search` | `magnifyingglass` | regular | close 0.891 | 0.404 |
-| ios | `search.png` | `search` | `search` | `magnifyingglass` | light | close 0.819 | 0.385 |
+| ios | `search.png` | `search` | `search` | `magnifyingglass` | regular | close 0.819 | 0.385 |
 | android | `mc_ic_settings.png` | `settings` | `settings` | `gearshape` |  |  |  |
-| ios | `nav-settings---black.png` | `settings` | `settings` | `gearshape` | thin | differs 0.734 |  |
-| ios | `nav-settings---white.png` | `settings` | `settings` | `gearshape` | thin | differs 0.734 |  |
-| ios | `nav-settings.png` | `settings` | `settings` | `gearshape` | thin | close 0.778 | 0.36 |
+| ios | `nav-settings---black.png` | `settings` | `settings` | `gearshape` | regular | differs 0.734 |  |
+| ios | `nav-settings---white.png` | `settings` | `settings` | `gearshape` | regular | differs 0.734 |  |
+| ios | `nav-settings.png` | `settings` | `settings` | `gearshape` | regular | close 0.778 | 0.36 |
 | android | `ic_share.png` | `share` | `share` | `square.and.arrow.up` |  |  | 0.801 |
-| ios | `nav-share.png` | `share` | `ios_share` | `square.and.arrow.up` | medium | close 0.755 |  |
-| ios | `button-rewind.png` | `skip-back-15` | — | `gobackward.15` | black | differs 0.528 |  |
-| ios | `button-fastforward.png` | `skip-forward-15` | — | `goforward.15` | black | differs 0.512 |  |
+| ios | `nav-share.png` | `share` | `ios_share` | `square.and.arrow.up` | regular | close 0.755 |  |
+| ios | `button-rewind.png` | `skip-back-15` | — | `gobackward.15` | regular | differs 0.528 |  |
+| ios | `button-fastforward.png` | `skip-forward-15` | — | `goforward.15` | regular | differs 0.512 |  |
 | android | `mc_alert_bell.png` | `tab-alerts` | `notifications` | `bell` |  |  | 0.38 |
 | android | `mc_tab_icon_alerts.png` | `tab-alerts` | `notifications-fill` | `bell.fill` |  |  | 0.93 |
-| ios | `bell.png` | `tab-alerts` | `notifications` | `bell` | thin | differs 0.616 | 0.415 |
+| ios | `bell.png` | `tab-alerts` | `notifications` | `bell` | regular | differs 0.616 | 0.415 |
 | ios | `tab-alerts.png` | `tab-alerts` | `notifications` | `bell` | regular | differs 0.667 | 0.546 |
 | android | `ic_newspaper.png` | `tab-enewspaper` | — | — |  |  |  |
 | android | `mc_tab_icon_newspaper.png` | `tab-enewspaper` | — | — |  |  |  |
@@ -243,8 +243,8 @@ SF weight and match (iOS files): the SF Symbol weight closest to the shipped dra
 | android | `mc_tab_icon_latestnews.png` | `tab-home` | — | — |  |  |  |
 | android | `ic_font_size.png` | `text-size` | `format_size` | `textformat.size` |  |  |  |
 | android | `ic_textsize_change.png` | `text-size` | `format_size` | `textformat.size` |  |  |  |
-| ios | `textsizelarge.png` | `text-size-larger` | `text_increase` | `textformat.size.larger` | light | close 0.806 | 0.154 |
-| ios | `textsizesmall.png` | `text-size-smaller` | `text_decrease` | `textformat.size.smaller` | light | close 0.768 | 0.147 |
+| ios | `textsizelarge.png` | `text-size-larger` | `text_increase` | `textformat.size.larger` | regular | close 0.806 | 0.154 |
+| ios | `textsizesmall.png` | `text-size-smaller` | `text_decrease` | `textformat.size.smaller` | regular | close 0.768 | 0.147 |
 | android | `radio_button_off.png` | `unchecked` | `radio_button_unchecked` | `circle` |  |  | 0.727 |
 | ios | `Uncheck-BS.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 | 0.898 |
 | ios | `Uncheck-Grey.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 | 0.898 |
@@ -256,11 +256,11 @@ SF weight and match (iOS files): the SF Symbol weight closest to the shipped dra
 | ios | `Uncheck-VP.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 | 0.898 |
 | ios | `Unchecked.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 | 0.898 |
 | android | `ic_unfollow_topic.png` | `unfollow-topic` | — | — |  |  |  |
-| ios | `BTN_UnFollowTopic.png` | `unfollow-topic` | — | `text.badge.minus` | light | differs 0.662 |  |
+| ios | `BTN_UnFollowTopic.png` | `unfollow-topic` | — | `text.badge.minus` | regular | differs 0.662 |  |
 | ios | `Minus-CT.png` | `unfollow-topic` | `do_not_disturb_on` | `minus.circle` | regular | close 0.921 | 0.849 |
-| ios | `UnFollowTopic.png` | `unfollow-topic` | — | `text.badge.minus` | light | differs 0.669 |  |
-| ios | `tweet-verified.png` | `verified` | `verified-fill` | `checkmark.seal.fill` | black | close 0.925 | 0.795 |
-| ios | `exclamation-icon.png` | `warning` | `warning-fill` | `exclamationmark.triangle.fill` | thin | close 0.87 | 0.716 |
+| ios | `UnFollowTopic.png` | `unfollow-topic` | — | `text.badge.minus` | regular | differs 0.669 |  |
+| ios | `tweet-verified.png` | `verified` | `verified-fill` | `checkmark.seal.fill` | regular | close 0.925 | 0.795 |
+| ios | `exclamation-icon.png` | `warning` | `warning-fill` | `exclamationmark.triangle.fill` | regular | close 0.87 | 0.716 |
 
 ## SF Symbols
 

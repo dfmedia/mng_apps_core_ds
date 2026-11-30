@@ -21,6 +21,11 @@ SG = os.path.join(ROOT, 'downloads', 'style-guides')
 SF = os.path.join(ROOT, 'assets', 'sf-symbols', 'vector')
 WEIGHTS = ['ultralight', 'thin', 'light', 'regular', 'medium', 'semibold', 'bold', 'heavy', 'black']
 N, FIT, BLUR = 48, 40, 2   # 2 px blur: thin-line icons (menu) are scored on shape, not on exact line position
+# Karl's call (2026-11-30): Regular weight for every icon, except the two eNewspaper menus, which take the closest weight.
+# embed-3d and Chevron - Up wait until Karl sees them in context.
+CLOSEST = {'black_menu.png', 'menu.png'}
+PENDING = {'embed-3d.png': 'Karl decides once he sees it in context (MISSING-ASSETS 1.4)',
+           'Chevron---Up.png': 'Karl decides once he sees it in context: the PNG is drawn pointing right'}
 CLOSE, DIFFERS = 0.75, 0.4   # verdict thresholds (soft IoU), set by eye on the 2026-11-30 sheets
 
 def norm(alpha):
@@ -99,6 +104,10 @@ def main():
         rows.append(dict(file=f['file'], folder=a['folder'], name=f['name'], sf=f['sf'], weight=best, score=sc,
                          regular=scores.get('regular'), verdict='close' if sc >= CLOSE else 'differs' if sc >= DIFFERS else 'different',
                          scores=scores))
+        r = rows[-1]
+        r['chosen'] = None if f['file'] in PENDING else (r['weight'] if f['file'] in CLOSEST else 'regular')
+        if f['file'] in PENDING:
+            r['pending'] = PENDING[f['file']]
     rows.sort(key=lambda r: (r['name'], r['file']))
     summary = {v: sum(r['verdict'] == v for r in rows) for v in ('close', 'differs', 'different', 'not exported')}
     json.dump({'generated_by': 'scripts/pick_sf_weights.py', 'decision': 'DEC-29',

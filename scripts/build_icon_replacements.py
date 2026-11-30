@@ -137,7 +137,7 @@ def main():
                                  shape_rank=score))
         w = sfw.get(r['file']) if r['platform'] == 'ios' else None
         if w and w.get('sf') == files[-1]['sf']:
-            files[-1]['sf_weight'] = w.get('weight'); files[-1]['sf_match'] = w.get('verdict'); files[-1]['sf_score'] = w.get('score')
+            files[-1]['sf_weight'] = w.get('chosen') or ('pending' if w.get('pending') else w.get('weight')); files[-1]['sf_match'] = w.get('verdict'); files[-1]['sf_score'] = w.get('score')
     _rp = os.path.join(ROOT, 'data', 'icon-redraws.json')
     redraws = defaultdict(list)
     for r in (json.load(open(_rp))['redraws'] if os.path.exists(_rp) else []):
@@ -208,7 +208,8 @@ def write_md(out):
                  f"{', '.join('`'+m+'`' for m in r['sf']) or '—'} | {STATUS[r['status']]} | {', '.join('`'+x+'`' for x in r['redrawn']) or '—'} | {r['note'] or '—'} |")
     L += ['', '## By shipped file', '', 'Which symbol replaces each shipped file. Shape rank: how close the Material Symbol is to the shipped '
           'drawing (soft IoU of the ink, 0–1; blank where the pick was not in the top 5, e.g. a white glyph on a colored circle).', '',
-          'SF weight and match (iOS files): the SF Symbol weight closest to the shipped drawing and how close it is '
+          'SF weight (iOS files): Karl\'s choice (2026-11-30): Regular everywhere, the closest weight for the two eNewspaper menus, '
+          'embed-3d and Chevron - Up pending. SF match: how close the closest weight is to the shipped drawing '
           '(scripts/pick_sf_weights.py: close = matches once the weight is right; differs = same idea, different style; '
           'different = a different drawing, Karl decides).', '',
           '| Platform | File | Name | Material | SF | SF weight | SF match | Shape rank |', '|---|---|---|---|---|---|---|---|']
