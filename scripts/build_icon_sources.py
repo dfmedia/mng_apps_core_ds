@@ -124,6 +124,7 @@ NOTES = {
     'overlay-close.png': 'An X with the word "Close" baked into the image (text in a PNG).',
     'player-error-image.png': 'Exclamation in a dark circle. Same drawing as player-offline-image: one icon, player-error, for both (DEC-28): Material error-fill / SF exclamationmark.circle.fill (DEC-29).',
     'player-offline-image.png': 'Same drawing as player-error-image: uses player-error (DEC-28).',
+    'Chevron---Up.png': 'Named Up but drawn pointing right. Replaced by SF chevron.up, which points up (Karl, 2026-11-30, DSC-36).',
     'tab-digital.png': 'A phone outline; not listed in ICON-NAMES (no tab uses it per the Apps team tab list).',
     'tab-home.png': 'The Chicago Tribune "C" (white): CT\'s market home icon, not the generic home.',
     'ic_amazon.png': 'Never shown on either app (Apps team, 2026-11-23): not carried into the DS.',
@@ -238,7 +239,7 @@ def main():
             format=a['format'], size=(a.get('viewBox') if a['format'] == 'svg' else f"{a['width']}x{a['height']}"),
             colours=col,
             ink=[i['hex'] for i in a.get('ink', []) if i['share'] >= 0.05] or a.get('fills', []),
-            shape=None, vector=vector_plan(a, k, col),
+            shape=None, vector='shipped-png' if n in ('tab-for-you', 'tab-enewspaper') and a['format'] == 'png' else vector_plan(a, k, col),
             note=f,
             origin='Washington Post PostKit (in TroncKit)' if WAPO.match(a['file']) else None,
             sha256=a['sha256'])
@@ -309,6 +310,7 @@ VECTOR_TEXT = {
     'redraw': 'No stock symbol (market marks, logos, simple artwork): redraw cleanly in vector, using the PNG only as a guide',
     'review': 'Photo-like or many colours: tracing will not match; Karl decides (keep raster or redraw)',
     'keep-raster': 'Photo: stays a raster image (not an icon)',
+    'shipped-png': 'The DS uses the shipped artwork as is, per platform (Karl, 2026-11-30: For You and eNewspaper tabs)',
     'component': 'Rebuild as the Button component (text + icon), not an image',
     'drop': 'Not carried into the DS (never shown, or to be deleted from the app)'}
 

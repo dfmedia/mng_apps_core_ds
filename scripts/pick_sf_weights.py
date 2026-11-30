@@ -22,10 +22,10 @@ SF = os.path.join(ROOT, 'assets', 'sf-symbols', 'vector')
 WEIGHTS = ['ultralight', 'thin', 'light', 'regular', 'medium', 'semibold', 'bold', 'heavy', 'black']
 N, FIT, BLUR = 48, 40, 2   # 2 px blur: thin-line icons (menu) are scored on shape, not on exact line position
 # Karl's call (2026-11-30): Regular weight for every icon, except the two eNewspaper menus, which take the closest weight.
-# embed-3d and Chevron - Up wait until Karl sees them in context.
+# embed-3d waits until Karl sees it in context.
 CLOSEST = {'black_menu.png', 'menu.png'}
-PENDING = {'embed-3d.png': 'Karl decides once he sees it in context (MISSING-ASSETS 1.4)',
-           'Chevron---Up.png': 'Karl decides once he sees it in context: the PNG is drawn pointing right'}
+PENDING = {'embed-3d.png': 'Karl decides once he sees it in context (MISSING-ASSETS 1.4)'}
+# Chevron - Up (drawn pointing right) takes SF chevron.up, Regular, like every other chevron (Karl, 2026-11-30, DSC-36).
 CLOSE, DIFFERS = 0.75, 0.4   # verdict thresholds (soft IoU), set by eye on the 2026-11-30 sheets
 
 def norm(alpha):

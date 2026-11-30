@@ -71,6 +71,7 @@ All brand colors are now decided; the values are in `docs/BRAND-COLORS.md` (hex 
 | DSC-30 | Saved in special sections: Android uses a star, iOS a bookmark | Keep both for now: platform-specific glyphs, one icon name (Karl, DEC-17) | — | PLAT-09 | ACCEPTED AS PLATFORM DIFFERENCE 2026-11-10 |
 | DSC-31 | Text size: iOS smaller/larger glyphs, Android one glyph | One Core glyph + iOS variant (DEC-17) | — | PLAT-08 | DECIDED 2026-11-10 |
 | DSC-35 | Audio skip buttons: iOS skips 15 s (SF `gobackward.15` / `goforward.15`), Android 10 s (Media3 `skip_back_10` / `skip_forward_10`, `SEEK_INCREMENT_MS = 10_000`). The shared icon names `skip-back-15` / `skip-forward-15` say 15 s, so they don't describe Android | One skip interval on both apps (15 or 10 s: product decision). Names stay as they are (Karl, 2026-11-19: don't rename). Icons are now per platform: `skip-back-15` / `skip-forward-15` iOS only, `skip-back-10` / `skip-forward-10` Android only (DEC-21) | ? | Apps team: DREAMT-4718 (iOS 1.5, 2026-11-18), DREAMT-4719 (Android 1.10, 2026-11-19). docs/ICON-NAMES.md | OPEN |
+| DSC-36 | Expand / collapse chevrons: iOS draws Font Awesome `chevronUp` / `chevronDown` (all markets) and also ships a "Chevron - Up" image that is drawn pointing right; Android ships `icon_uparrow` / `icon_downarrow` images | Platform symbols that point the right way: iOS SF `chevron.up` / `chevron.down` (Regular), Android Material `keyboard_arrow_up` / `keyboard_arrow_down` (Karl, 2026-11-30) | both | iOS style guide (Font Awesome list, General image set); Android style guide (Close and arrows); docs/ICON-REPLACEMENTS.md | DECIDED 2026-11-30 |
 
 Production bugs (things that look wrong in one app, matching or not) are collected for the Apps team in docs/BUG-REPORT.md (generated).
 
@@ -93,3 +94,4 @@ Production bugs (things that look wrong in one app, matching or not) are collect
 - **2026-10-21** — DEC-02 applied: 27 brand colors moved to the Cluster Audit web color (DSC-18). 28 brands still have an open color (16 bar/button, 12 selected tab only).
 
 - **2026-10-21** — Started. Brand colors checked against the migration sheet: 47 of 77 markets fully resolved, 30 have at least one open role.
+- **2026-11-30** — DSC-36 logged (Karl): Font Awesome chevrons (iOS) and the "Chevron - Up" image drawn pointing right are replaced by SF chevron.up / chevron.down; Android chevrons by Material keyboard_arrow_up / keyboard_arrow_down.

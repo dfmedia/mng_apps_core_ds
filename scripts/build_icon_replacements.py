@@ -81,16 +81,19 @@ OPEN = {   # still to decide
 }
 REDRAW = {   # no good stock symbol: redraw cleanly in vector (the shipped PNG is only a guide)
     'filter': 'Redrawn: three sliders with round knobs (approved by Karl, 2026-11-25).',
-    'tab-enewspaper': "Karl redraws (Illustrator): Patrick Carr's newspaper icon (NewspaperFinal.png = shipped iOS tab-enews and Android mc_tab_icon_newspaper, same drawing); no vector exists. "
-                      'iOS tab-newspaper is never shown (Apps team, 2026-11-19): not carried into the DS.',
-    'tab-for-you': 'Karl redraws (Illustrator): person beside a list; no stock symbol matches and no master exists (Apps team, 2026-11-18).',
-    'unfollow-topic': 'iOS only. List version: SF text.badge.minus (exported 2026-11-25) is the shipped drawing (minus in a circle beside the list), '
-                      'so iOS may need no redraw: Karl to confirm. Circle version (Minus-CT): do_not_disturb_on / SF minus.circle (Karl: good).',
     'enews-coach-arrow': 'Redrawn: a clean dotted curve with an arrowhead (approved by Karl, 2026-11-25; where it is used: MISSING-ASSETS 1.2).',
     'tab-home': 'Market home icons (mastheads) are marks, not symbols: redraw per market. home is the generic icon.',
 }
+SHIPPED = {   # Karl, 2026-11-30: the DS uses the shipped artwork itself, per platform (no stock symbol, no redraw)
+    'tab-for-you': 'Use the shipped iOS (tab-foryou, YourNews-*) and Android (mc_tab_icon_for_you) icons (Karl, 2026-11-30). PNG only: no vector master exists.',
+    'tab-enewspaper': "Use the shipped iOS (tab-enews) and Android (mc_tab_icon_newspaper) icons: Patrick Carr's newspaper (Karl, 2026-11-30). PNG only: no vector master exists. "
+                      'iOS tab-newspaper is never shown (Apps team, 2026-11-19): not carried into the DS.',
+}
 CONFIRMED = {   # Karl: good
-    'follow-topic': 'Karl: good (list: format_list_bulleted_add / SF text.badge.plus; circle: add_circle / SF plus.circle).',
+    'follow-topic': 'iOS only. List: SF text.badge.plus; circle: SF plus.circle (Karl, 2026-11-30).',
+    'unfollow-topic': 'iOS only. List: SF text.badge.minus, the pair of text.badge.plus; circle (Minus-CT): SF minus.circle (Karl, 2026-11-30).',
+    'expand': 'Font Awesome chevronUp (iOS) and the Chevron - Up image, which is drawn pointing right, are replaced by SF chevron.up; Android icon_uparrow by Material keyboard_arrow_up (Karl, 2026-11-30, DSC-36).',
+    'collapse': 'Font Awesome chevronDown (iOS) is replaced by SF chevron.down; Android icon_downarrow by Material keyboard_arrow_down (Karl, 2026-11-30, DSC-36).',
     'repost': 'Karl: good (repeat / SF arrow.2.squarepath).',
     'text-size': 'Android only. Material format_size (T T) replaces the shipped serif A A (Karl, 2026-11-25).',
     'text-size-larger': 'iOS only (DEC-21): SF textformat.size.larger (Karl: good). Android has no such icon: it uses text-size.',
@@ -148,10 +151,10 @@ def main():
         fs = [f for f in files if f['name'] == n]
         mats = sorted({f['material'] for f in fs if f['material']} | ({MATERIAL[n]} if MATERIAL[n] else set()))
         sfs = sorted({f['sf'] for f in fs if f['sf']} | ({SF.get(MATERIAL[n]) or SF_BY_NAME.get(n)} - {None}))
-        status = 'open' if n in OPEN else 'partly-redraw' if n in REDRAW and (MATERIAL[n] or any(f['material'] for f in fs)) else 'redraw' if n in REDRAW \
+        status = 'shipped' if n in SHIPPED else 'open' if n in OPEN else 'partly-redraw' if n in REDRAW and (MATERIAL[n] or any(f['material'] for f in fs)) else 'redraw' if n in REDRAW \
             else 'ask' if n == 'notification' else 'symbol'
         rows.append(OrderedDict(name=n, bucket=bucket.get(n), material=mats, sf=sfs, status=status,
-                                note=OPEN.get(n) or REDRAW.get(n) or CONFIRMED.get(n) or OTHER.get(n) or '', redrawn=redraws.get(n, []), shipped_files=len(fs)))
+                                note=SHIPPED.get(n) or OPEN.get(n) or REDRAW.get(n) or CONFIRMED.get(n) or OTHER.get(n) or '', redrawn=redraws.get(n, []), shipped_files=len(fs)))
     # copy Material SVGs: Core and core-variant names -> this repo; Android only -> Android repo; iOS only -> none (SF on iOS)
     dest = {'core': os.path.join(ROOT, 'icons', 'material'), 'android': os.path.join(ROOT, '..', 'mng_apps_android_ds', 'icons', 'material')}
     want = defaultdict(set)
@@ -188,7 +191,7 @@ def main():
     write_md(out)
     print(json.dumps(out['summary']))
 
-STATUS = {'symbol': 'Stock symbol', 'partly-redraw': 'Stock symbol for some files, redraw for others', 'redraw': 'Redraw', 'open': 'Open: Karl to decide', 'ask': 'Asked of the Apps team'}
+STATUS = {'symbol': 'Stock symbol', 'shipped': 'Shipped artwork, per platform', 'partly-redraw': 'Stock symbol for some files, redraw for others', 'redraw': 'Redraw', 'open': 'Open: Karl to decide', 'ask': 'Asked of the Apps team'}
 
 def write_md(out):
     s = out['summary']
@@ -209,7 +212,7 @@ def write_md(out):
     L += ['', '## By shipped file', '', 'Which symbol replaces each shipped file. Shape rank: how close the Material Symbol is to the shipped '
           'drawing (soft IoU of the ink, 0–1; blank where the pick was not in the top 5, e.g. a white glyph on a colored circle).', '',
           'SF weight (iOS files): Karl\'s choice (2026-11-30): Regular everywhere, the closest weight for the two eNewspaper menus, '
-          'embed-3d and Chevron - Up pending. SF match: how close the closest weight is to the shipped drawing '
+          'embed-3d pending. SF match: how close the closest weight is to the shipped drawing '
           '(scripts/pick_sf_weights.py: close = matches once the weight is right; differs = same idea, different style; '
           'different = a different drawing, Karl decides).', '',
           '| Platform | File | Name | Material | SF | SF weight | SF match | Shape rank |', '|---|---|---|---|---|---|---|---|']
