@@ -98,7 +98,7 @@ def coach_arrow():
 ICONS = [
     # name, owner, file, body, filled-outline?, viewBox, size, shipped PNG for the preview
     ('filter', 'core', 'filter.svg', filter_icon, True, VB, (24, 24), 'android/Toolbar/ic_filter.png'),
-    ('tab-enewspaper', 'core', 'tab-enewspaper.svg', newspaper_v2, False, 'viewBox="0 0 150 116"', (150, 116), 'android/Bottom nav/mc_tab_icon_newspaper.png'),
+    # tab-enewspaper: Karl drew it in Illustrator (icons/drawn/, 2026-11-30); newspaper_v2 above is kept for reference only.
     ('enews-coach-arrow', 'ios', 'enews-coach-arrow.svg', coach_arrow, False, 'viewBox="0 0 294 333"', (294, 333), 'ios/ENewspaper/menu-line.png'),
 ]
 KARL_DRAWS = []   # 2026-11-30: For You uses the shipped artwork; unfollow uses SF text.badge.minus; the newspaper is redrawn here (v2)

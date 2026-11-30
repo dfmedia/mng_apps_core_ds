@@ -197,3 +197,4 @@ Item-level to-do list (every element and component from the iOS and Android styl
 - **2026-11-30** — Karl chose SF weights: Regular everywhere, closest for the 2 eNewspaper menus; embed-3d and Chevron - Up pending context. Unfollow-topic and redraw comparison sheet sent.
 - **2026-11-30** — Karl's icon calls: follow/unfollow → SF text.badge.plus/minus; For You and eNewspaper tabs → shipped artwork per platform; chevrons → SF chevron.up/down and Material keyboard_arrow_up/down (DSC-36 in DISCREPANCIES, bug report entry); embed-3d waits for 1.4. ICON-REPLACEMENTS: 45 symbols, 2 shipped, 1 partly redraw (tab-home market marks), 2 redrawn, 1 open, 1 asked.
 - **2026-11-30** — eNewspaper tab vector: icons/redrawn/tab-enewspaper.svg, redrawn to the shipped geometry (overlap 0.95 with both PNGs). Sent to Karl for review.
+- **2026-11-30** — eNewspaper tab: Karl's Illustrator drawing is the vector (icons/drawn/tab-enewspaper.svg + .ai); my redraw removed.
