@@ -434,6 +434,30 @@
        "unit": "px"
       }
      }
+    },
+    "radius": {
+     "$value": "8px",
+     "$type": "dimension",
+     "$description": "Manage App Subscription and Cancel buttons corner radius",
+     "$extensions": {
+      "mng": {
+       "source": "Apps team answer (DREAMT-4718, 2026-11-18)",
+       "platform": "ios",
+       "unit": "px"
+      }
+     }
+    },
+    "border-width": {
+     "$value": "1px",
+     "$type": "dimension",
+     "$description": "Cancel button black outline (white fill)",
+     "$extensions": {
+      "mng": {
+       "source": "Apps team answer (DREAMT-4718, 2026-11-18)",
+       "platform": "ios",
+       "unit": "px"
+      }
+     }
     }
    },
    "newsletters-button": {
@@ -484,6 +508,18 @@
       "mng": {
        "source": "space-newsletters-icon-gap",
        "usage": "Gap between icon and label in Newsletters buttons.",
+       "platform": "ios",
+       "unit": "px"
+      }
+     }
+    },
+    "border-width": {
+     "$value": "1px",
+     "$type": "dimension",
+     "$description": "Newsletters / Apple / Google sign-in outline",
+     "$extensions": {
+      "mng": {
+       "source": "Apps team answer (DREAMT-4718, 2026-11-18)",
        "platform": "ios",
        "unit": "px"
       }

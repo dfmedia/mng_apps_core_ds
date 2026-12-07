@@ -163,6 +163,18 @@
        "unit": "px"
       }
      }
+    },
+    "padding": {
+     "$value": "15px",
+     "$type": "dimension",
+     "$description": "What's New Continue padding (about 50dp tall)",
+     "$extensions": {
+      "mng": {
+       "source": "Apps team answer (DREAMT-4719, 2026-11-19)",
+       "platform": "android",
+       "unit": "px"
+      }
+     }
     }
    },
    "continue": {
@@ -420,6 +432,18 @@
        "unit": "px"
       }
      }
+    },
+    "padding-horizontal": {
+     "$value": "12px",
+     "$type": "dimension",
+     "$description": "Section tab side padding (scrollable TabLayout)",
+     "$extensions": {
+      "mng": {
+       "source": "Android style guide 1796671285-cfd0, 4-layout.md (data/source/android-guide-1796671285/)",
+       "platform": "android",
+       "unit": "px"
+      }
+     }
     }
    },
    "bottom-nav": {
@@ -459,6 +483,102 @@
       "mng": {
        "source": "size-widget-min-height",
        "usage": "Home-screen widget minHeight.",
+       "platform": "android",
+       "unit": "px"
+      }
+     }
+    },
+    "radius": {
+     "$value": "16px",
+     "$type": "dimension",
+     "$description": "Widget card corner radius",
+     "$extensions": {
+      "mng": {
+       "source": "Apps team answer (widget layout) and Android style guide 1796671285-cfd0, 4-layout.md (data/source/android-guide-1796671285/)",
+       "platform": "android",
+       "unit": "px"
+      }
+     }
+    },
+    "padding": {
+     "$value": "16px",
+     "$type": "dimension",
+     "$description": "Widget card padding",
+     "$extensions": {
+      "mng": {
+       "source": "Apps team answer (widget layout)",
+       "platform": "android",
+       "unit": "px"
+      }
+     }
+    },
+    "logo-width": {
+     "$value": "145px",
+     "$type": "dimension",
+     "$description": "Widget logo width (145 x 25)",
+     "$extensions": {
+      "mng": {
+       "source": "Apps team answer (widget layout)",
+       "platform": "android",
+       "unit": "px"
+      }
+     }
+    },
+    "logo-height": {
+     "$value": "25px",
+     "$type": "dimension",
+     "$description": "Widget logo height (145 x 25)",
+     "$extensions": {
+      "mng": {
+       "source": "Apps team answer (widget layout)",
+       "platform": "android",
+       "unit": "px"
+      }
+     }
+    },
+    "thumbnail-width": {
+     "$value": "66px",
+     "$type": "dimension",
+     "$description": "Widget lead-row thumbnail width",
+     "$extensions": {
+      "mng": {
+       "source": "Apps team answer (widget layout)",
+       "platform": "android",
+       "unit": "px"
+      }
+     }
+    },
+    "thumbnail-radius": {
+     "$value": "7px",
+     "$type": "dimension",
+     "$description": "Widget thumbnail corner radius",
+     "$extensions": {
+      "mng": {
+       "source": "Apps team answer (widget layout)",
+       "platform": "android",
+       "unit": "px"
+      }
+     }
+    },
+    "divider1": {
+     "$value": "2px",
+     "$type": "dimension",
+     "$description": "Widget divider under the logo (widget_divider1)",
+     "$extensions": {
+      "mng": {
+       "source": "Apps team answer (widget layout)",
+       "platform": "android",
+       "unit": "px"
+      }
+     }
+    },
+    "divider2-gap": {
+     "$value": "12px",
+     "$type": "dimension",
+     "$description": "Space above the second widget divider (the divider itself is 2 raw px, not dp, so it is not a dp token)",
+     "$extensions": {
+      "mng": {
+       "source": "Apps team answer (widget layout)",
        "platform": "android",
        "unit": "px"
       }
@@ -541,6 +661,96 @@
      "$extensions": {
       "mng": {
        "source": "paywall subscription option (5-controls.md)",
+       "platform": "android",
+       "unit": "px"
+      }
+     }
+    }
+   },
+   "breaking-news-banner": {
+    "padding": {
+     "$value": "10px",
+     "$type": "dimension",
+     "$description": "Breaking-news banner padding (section-front list item)",
+     "$extensions": {
+      "mng": {
+       "source": "Android style guide 1796671285-cfd0, 4-layout.md (data/source/android-guide-1796671285/)",
+       "platform": "android",
+       "unit": "px"
+      }
+     }
+    },
+    "padding-horizontal-tablet": {
+     "$value": "24px",
+     "$type": "dimension",
+     "$description": "Breaking-news banner side padding at sw600dp",
+     "$extensions": {
+      "mng": {
+       "source": "Android style guide 1796671285-cfd0, 4-layout.md (data/source/android-guide-1796671285/)",
+       "platform": "android",
+       "unit": "px"
+      }
+     }
+    },
+    "text-end-margin": {
+     "$value": "60px",
+     "$type": "dimension",
+     "$description": "Breaking-news text right margin (room for the 40dp close button)",
+     "$extensions": {
+      "mng": {
+       "source": "Android style guide 1796671285-cfd0, 4-layout.md (data/source/android-guide-1796671285/)",
+       "platform": "android",
+       "unit": "px"
+      }
+     }
+    },
+    "divider": {
+     "$value": "2px",
+     "$type": "dimension",
+     "$description": "White line under the breaking-news banner",
+     "$extensions": {
+      "mng": {
+       "source": "Android style guide 1796671285-cfd0, 4-layout.md (data/source/android-guide-1796671285/)",
+       "platform": "android",
+       "unit": "px"
+      }
+     }
+    }
+   },
+   "segmented-control": {
+    "radius": {
+     "$value": "24px",
+     "$type": "dimension",
+     "$description": "Segmented control track radius (MaterialButtonToggleGroup)",
+     "$extensions": {
+      "mng": {
+       "source": "Apps team answer (DREAMT-4719, 2026-11-19)",
+       "platform": "android",
+       "unit": "px"
+      }
+     }
+    }
+   },
+   "loading": {
+    "section-front-spinner": {
+     "$value": "55px",
+     "$type": "dimension",
+     "$description": "Section-front loading spinner size",
+     "$extensions": {
+      "mng": {
+       "source": "Apps team answer (DREAMT-4719, 2026-11-19)",
+       "platform": "android",
+       "unit": "px"
+      }
+     }
+    },
+    "top-bar-progress": {
+     "$value": "2px",
+     "$type": "dimension",
+     "$description": "Section-front top progress bar height",
+     "$extensions": {
+      "mng": {
+       "source": "Apps team answer (DREAMT-4719, 2026-11-19)",
        "platform": "android",
        "unit": "px"
       }

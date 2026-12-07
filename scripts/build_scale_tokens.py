@@ -139,6 +139,36 @@ for k, v, d in [('padding-horizontal', SAVP['pill']['padding_horizontal'], 'Savi
 put(andr, 'component.android.subscription-option.inset', {'$value': '14px', '$type': 'dimension',
     '$description': 'Subscription option inner padding (controls notes: 14dp padding)', '$extensions': {'mng': {'source': 'paywall subscription option (5-controls.md)', 'platform': 'android', 'unit': 'px'}}})
 
+# App shell and control metrics completed 2026-12-07 (backlog: tokens partial). Values as shipped; sources named per token.
+A19 = json.load(open('data/source/apps-team-answers/2026-11-19-DREAMT-4719-android.json'))
+I18 = json.load(open('data/source/apps-team-answers/2026-11-18-DREAMT-4718-ios.json'))['controls']
+GUIDE_A = 'Android style guide 1796671285-cfd0, 4-layout.md (data/source/android-guide-1796671285/)'
+dim = lambda v, d, src, plat: {'$value': f'{v:g}px', '$type': 'dimension', '$description': d, '$extensions': {'mng': {'source': src, 'platform': plat, 'unit': 'px'}}}
+loading = {x['where']: x for x in A19['loading']}
+for path, v, d, src in [
+  ('component.android.section-tabs.padding-horizontal', 12, 'Section tab side padding (scrollable TabLayout)', GUIDE_A),
+  ('component.android.breaking-news-banner.padding', 10, 'Breaking-news banner padding (section-front list item)', GUIDE_A),
+  ('component.android.breaking-news-banner.padding-horizontal-tablet', 24, 'Breaking-news banner side padding at sw600dp', GUIDE_A),
+  ('component.android.breaking-news-banner.text-end-margin', 60, 'Breaking-news text right margin (room for the 40dp close button)', GUIDE_A),
+  ('component.android.breaking-news-banner.divider', 2, 'White line under the breaking-news banner', GUIDE_A),
+  ('component.android.segmented-control.radius', A19['segmented']['track_radius'], 'Segmented control track radius (MaterialButtonToggleGroup)', 'Apps team answer (DREAMT-4719, 2026-11-19)'),
+  ('component.android.whats-new-continue.padding', A19['whats_new']['padding'], "What's New Continue padding (about 50dp tall)", 'Apps team answer (DREAMT-4719, 2026-11-19)'),
+  ('component.android.loading.section-front-spinner', float(loading['Section-front spinner']['size'].replace('dp', '')), 'Section-front loading spinner size', 'Apps team answer (DREAMT-4719, 2026-11-19)'),
+  ('component.android.loading.top-bar-progress', float(loading['Section-front top bar']['size'].replace('dp', '')), 'Section-front top progress bar height', 'Apps team answer (DREAMT-4719, 2026-11-19)'),
+  ('component.android.widget.radius', 16, 'Widget card corner radius', 'Apps team answer (widget layout) and ' + GUIDE_A),
+  ('component.android.widget.padding', 16, 'Widget card padding', 'Apps team answer (widget layout)'),
+  ('component.android.widget.logo-width', 145, 'Widget logo width (145 x 25)', 'Apps team answer (widget layout)'),
+  ('component.android.widget.logo-height', 25, 'Widget logo height (145 x 25)', 'Apps team answer (widget layout)'),
+  ('component.android.widget.thumbnail-width', 66, 'Widget lead-row thumbnail width', 'Apps team answer (widget layout)'),
+  ('component.android.widget.thumbnail-radius', 7, 'Widget thumbnail corner radius', 'Apps team answer (widget layout)'),
+  ('component.android.widget.divider1', 2, 'Widget divider under the logo (widget_divider1)', 'Apps team answer (widget layout)'),
+  ('component.android.widget.divider2-gap', 12, 'Space above the second widget divider (the divider itself is 2 raw px, not dp, so it is not a dp token)', 'Apps team answer (widget layout)')]:
+    put(andr, path, dim(v, d, src, 'android'))
+for path, v, d in [('component.ios.modal-button.radius', I18['manage_subscription_modal']['radius'], 'Manage App Subscription and Cancel buttons corner radius'),
+                   ('component.ios.modal-button.border-width', 1, 'Cancel button black outline (white fill)'),
+                   ('component.ios.newsletters-button.border-width', I18['social_signin']['outline'], 'Newsletters / Apple / Google sign-in outline')]:
+    put(ios, path, dim(v, d, 'Apps team answer (DREAMT-4718, 2026-11-18)', 'ios'))
+
 # iOS shadows as shipped (f79fe3339 export, `shadow` group; Apps team 5.1): no shared scale, one token per place it is used.
 import re
 SH = json.load(open('data/source/ios-tokens.json'))['shadow']
