@@ -101,7 +101,7 @@ CONFIRMED = {   # Karl: good
     'text-size-smaller': 'iOS only (DEC-21): SF textformat.size.smaller (Karl: good). Android has no such icon: it uses text-size.',
 }
 OTHER = {
-    'notification': 'Per-market notification icons: asked of the Apps team (MISSING-ASSETS 1.3).',
+    'notification': 'Per-market notification icons: the Apps team sent the shipped PNGs and SVGs traced from them (Android guide, 2026-12-07; data/source/android-notification-icons.json). The traces are references only (DEC-29); how to get clean vectors is open. PSN, SIT, SS, TIVDB and TSS ship full-color PNGs and SDUT has none (bug report).',
     'skip-back-15': 'iOS only: SF gobackward.15 (Material has 5, 10 and 30 only).',
     'skip-forward-15': 'iOS only: SF goforward.15 (Material has 5, 10 and 30 only).',
     'tournament-sport': 'iOS only: SF Symbols as shipped.',
@@ -157,7 +157,7 @@ def main():
         mats = sorted({f['material'] for f in fs if f['material']} | ({MATERIAL[n]} if MATERIAL[n] else set()))
         sfs = sorted({f['sf'] for f in fs if f['sf']} | ({SF.get(MATERIAL[n]) or SF_BY_NAME.get(n)} - {None}))
         status = 'shipped' if n in SHIPPED else 'open' if n in OPEN else 'partly-redraw' if n in REDRAW and (MATERIAL[n] or any(f['material'] for f in fs)) else 'redraw' if n in REDRAW \
-            else 'ask' if n == 'notification' else 'symbol'
+            else 'decide' if n == 'notification' else 'symbol'
         rows.append(OrderedDict(name=n, bucket=bucket.get(n), material=mats, sf=sfs, status=status,
                                 note=SHIPPED.get(n) or OPEN.get(n) or REDRAW.get(n) or CONFIRMED.get(n) or OTHER.get(n) or '', redrawn=redraws.get(n, []), shipped_files=len(fs)))
     # copy Material SVGs: Core and core-variant names -> this repo; Android only -> Android repo; iOS only -> none (SF on iOS)
@@ -196,7 +196,7 @@ def main():
     write_md(out)
     print(json.dumps(out['summary']))
 
-STATUS = {'symbol': 'Stock symbol', 'shipped': 'Shipped artwork, per platform', 'partly-redraw': 'Stock symbol for some files, redraw for others', 'redraw': 'Redraw', 'open': 'Open: Karl to decide', 'ask': 'Asked of the Apps team'}
+STATUS = {'symbol': 'Stock symbol', 'shipped': 'Shipped artwork, per platform', 'partly-redraw': 'Stock symbol for some files, redraw for others', 'redraw': 'Redraw', 'open': 'Open: Karl to decide', 'ask': 'Asked of the Apps team', 'decide': 'Shipped PNGs received; vector source to decide (DEC-29)'}
 
 def write_md(out):
     s = out['summary']

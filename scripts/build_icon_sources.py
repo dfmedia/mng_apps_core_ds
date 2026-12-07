@@ -141,7 +141,7 @@ NO_FILE_SVG = {
     'skip-forward-15': ('iOS', 'SF goforward.15 (main player); PostKit player ships button-fastforward', SF),
     'skip-back-10': ('Android', 'Media3 skip_back_10', 'Material Symbols replay_10: mng_apps_android_ds/icons/material/replay_10.svg'),
     'skip-forward-10': ('Android', 'Media3 skip_forward_10', 'Material Symbols forward_10: mng_apps_android_ds/icons/material/forward_10.svg'),
-    'notification': ('Android', 'per-market monochrome notification icons', 'Not in either style guide: asked of the Apps team (1.3)'),
+    'notification': ('Android', 'per-market monochrome notification icons', 'Android guide, 2026-12-07: 77 shipped PNGs plus SVGs traced from them (references only, DEC-29); data/source/android-notification-icons.json'),
 }
 
 # Origin notes for graphics that come from the Washington Post PostKit SDK inside TroncKit.

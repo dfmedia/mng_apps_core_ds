@@ -41,6 +41,7 @@ SAVF = sorted(((m['code'], h6(m['values'][_bi]), ratio(h6(m['values'][_bi]), '#f
 tsar15 = next(e['android15'] for e in SH['role_exceptions'] if e['code'] == 'tsar' and e.get('android15'))
 
 S, M, L_ = 'High', 'Medium', 'Low'
+NOTI = json.load(open('data/source/android-notification-icons.json'))['facts']
 BUGS = {'iOS': [
   (S, 'Manage App Subscription button is white on white', f"In the {len(white_nav)} markets with a white nav bar ({lst(white_nav)}) the button is filled with the nav bar color and has white text, so it can't be read.",
    'Apps team answer (code, not checked on a device).', 'Use a fill that gives white text 4.5:1 in every market (for example the market action color), or dark text on white.', 'DSC-34'),
@@ -79,6 +80,10 @@ BUGS = {'iOS': [
    'Apps team answer.', 'Rename to OpenSansCondensed-Bold.ttf. (MC also has two unused strings pointing to OpenSans-Semibold.ttf; delete them.)', 'TYPE-06'),
   (L_, 'Brand colors that differ from iOS and the migration sheet', 'MC primary button uses Hartford blue #4fa8d1 (should be #539cc4); TEPTG uses green #3e8e75 (should be #32408f); SIT selected tab #149ce5 (should be #ffea00).',
    'Export vs iOS and the migration sheet.', 'Set the right brand color in those markets.', 'DSC-05, DSC-07, DSC-08'),
+  (S, 'Notification icon is a white square in 5 markets', f"{lst(NOTI['fullColorOpaque']['markets'])} ship a full-color, fully opaque notification_icon PNG. Android draws the status-bar and notification-header icon from the alpha channel only, so the mark shows as a solid white square.",
+   'Android style guide (Notification icon by market, 2026-12-07; Apps team, DREAMT-4753).', 'Ship a white-on-transparent mark for these markets (vector drawable), like the other markets.', 'DREAMT-4753'),
+  (S, 'SDUT has no notification icon', 'SDUT has no notification_icon, so pushes fall back to the full-color launcher icon (@mipmap/ic_launcher), which shows as a solid white shape in the status bar.',
+   'Android style guide (Notification icon by market, 2026-12-07; Apps team, DREAMT-4753).', 'Add a white-on-transparent SDUT notification icon (vector drawable).', 'DREAMT-4753'),
 ], 'Both apps': [
   (L_, 'Icons are raster images from several sources', 'iOS mixes Font Awesome glyphs, PNG image sets (many copied once per market in a different color) and a few SF Symbols; Android mixes PNGs (copied per market) with a few vector drawables. Neither app has vector masters, so icons blur at some sizes and every color change means new images.',
    'Both style guides (icon inventory: docs/ICON-SOURCES.md).', 'Use the design system icons: SF Symbols on iOS and Material Symbols on Android under the shared names (docs/ICON-REPLACEMENTS.md), Karl\'s vectors for the custom ones, tinted with the color tokens. Remove Font Awesome and the per-market PNG copies.', 'DEC-26, DEC-29'),

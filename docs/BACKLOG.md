@@ -166,7 +166,7 @@ Built = done everywhere except the code is not used in an app yet. Generated cod
 | Text size larger | iOS | ⬜ to do | — n/a | ⬜ to do | `text-size-larger`: symbol (Material text_increase; SF textformat.size.larger). iOS only (DEC-21): SF textformat.size.larger (Karl: good). Android has no such icon: it uses text-size. |
 | Exit full screen | iOS | ⬜ to do | — n/a | ⬜ to do | `exit-full-screen`: symbol (Material close_fullscreen; SF arrow.down.right.and.arrow.up.left) |
 | Text size | Android | ⬜ to do | — n/a | ⬜ to do | `text-size`: symbol (Material format_size; SF textformat.size). Android only. Material format_size (T T) replaces the shipped serif A A (Karl, 2026-11-25). |
-| Notification small icon | Android | ⬜ to do | — n/a | ⬜ to do | ⛔ Apps team: per-market notification icons (MISSING-ASSETS 1.3) · `notification`: ask. Per-market notification icons: asked of the Apps team (MISSING-ASSETS 1.3). |
+| Notification small icon | Android | ⬜ to do | — n/a | ⬜ to do | `notification`: decide. Per-market notification icons: the Apps team sent the shipped PNGs and SVGs traced from them (Android guide, 2026-12-07; data/source/android-notification-icons.json). The traces are references only (DEC-29); how to get clean vectors is open. PSN, SIT, SS, TIVDB and TSS ship full-color PNGs and SDUT has none (bug report). |
 
 ### Icons · Topics & selection
 

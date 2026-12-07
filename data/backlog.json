@@ -1102,8 +1102,8 @@
    "figma": "todo",
    "tokens": "na",
    "code": "todo",
-   "blocked_by": "Apps team: per-market notification icons (MISSING-ASSETS 1.3)",
-   "note": "`notification`: ask. Per-market notification icons: asked of the Apps team (MISSING-ASSETS 1.3).",
+   "blocked_by": "",
+   "note": "`notification`: decide. Per-market notification icons: the Apps team sent the shipped PNGs and SVGs traced from them (Android guide, 2026-12-07; data/source/android-notification-icons.json). The traces are references only (DEC-29); how to get clean vectors is open. PSN, SIT, SS, TIVDB and TSS ship full-color PNGs and SDUT has none (bug report).",
    "overall": "todo"
   },
   {

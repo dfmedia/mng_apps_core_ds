@@ -1,0 +1,830 @@
+{
+ "source": "MNG Android Style Guide artifact (5MyLP13QSt52WGRgXW35ZJ), version 1796671285-cfd0, 2026-12-07 (Rajal Patel, DREAMT-4753). Asset groups 'Notification icon by market' and 'Notification icon vectors'.",
+ "answers": "MISSING-ASSETS 1.3 (Android notification small icons); answered 2026-12-07 and removed, number not reused (DEC-20 exception)",
+ "facts": {
+  "resource": "notification_icon in each lat-app/src/<flavor>/res, highest density (xxxhdpi; most 72 px, some 45-99 px); white ink on transparent; NotificationService.getSmallIcon() loads it for every push.",
+  "vectorMasters": "none in the repo; the SVGs are traced from the PNGs (one white even-odd path on the PNG canvas) and the guide calls them references for redrawing, not final masters",
+  "sharedIcon": [
+   "PAC",
+   "SGVT",
+   "TDP",
+   "TPD"
+  ],
+  "noIcon": {
+   "SDUT": "no notification_icon; falls back to the full-color launcher icon (@mipmap/ic_launcher), which shows as a solid white shape"
+  },
+  "fullColorOpaque": {
+   "markets": [
+    "PSN",
+    "SIT",
+    "SS",
+    "TIVDB",
+    "TSS"
+   ],
+   "effect": "full-color, fully opaque PNG; Android uses only the alpha channel, so it shows as a solid white square. The traced SVGs show the visible mark instead (white letters for PSN, SIT, TIVDB; S and arc for SS; black letters for TSS)."
+  },
+  "lowCutoff": {
+   "TOD": "traced with a lower cutoff so the hairline stroke of its D survives"
+  },
+  "extraMarket": {
+   "TDH": "the guide includes TDH (Daily Herald), which is not in data/source/android-markets.json (android-tribpub 1cfb069a6)"
+  }
+ },
+ "markets": {
+  "BS": {
+   "png": {
+    "blob": "faff850bf03972569bc9af9f2b6538ea",
+    "bytes": 3330
+   },
+   "svg": {
+    "blob": "ab0ffcf5ab1d1421d5fe09f6a9822b40",
+    "bytes": 2089
+   }
+  },
+  "CT": {
+   "png": {
+    "blob": "766574e7243e2f80670fffdf1a0f9e4c",
+    "bytes": 3305
+   },
+   "svg": {
+    "blob": "6a780a24915b5b39f4742194078ef5ea",
+    "bytes": 2305
+   }
+  },
+  "DP": {
+   "png": {
+    "blob": "4cb380553675127057c606fadf66f286",
+    "bytes": 2783
+   },
+   "svg": {
+    "blob": "58aa78aadb85cc91ce9c182a1d1aa716",
+    "bytes": 2051
+   }
+  },
+  "HC": {
+   "png": {
+    "blob": "b1b0ffa955589dd5c47220c15a9248a2",
+    "bytes": 4713
+   },
+   "svg": {
+    "blob": "cca2127d58dcb97dded4c6060f151c86",
+    "bytes": 4004
+   }
+  },
+  "MC": {
+   "png": {
+    "blob": "58a7385bd1b7c3c085e75c60e1ef4f3b",
+    "bytes": 5255
+   },
+   "svg": {
+    "blob": "2a9b4052fff7b54e61b0888131f05743",
+    "bytes": 4104
+   }
+  },
+  "NYDN": {
+   "png": {
+    "blob": "6d70845dfcd4b375a42e62f66696e3d5",
+    "bytes": 9503
+   },
+   "svg": {
+    "blob": "f1ba5b888171ca56468ae8c7eb6f8540",
+    "bytes": 4182
+   }
+  },
+  "OCR": {
+   "png": {
+    "blob": "a4a8ecc7aed41577f4076e26ccafa82a",
+    "bytes": 6198
+   },
+   "svg": {
+    "blob": "60580a313bab6dd98666f057d022b005",
+    "bytes": 6213
+   }
+  },
+  "OS": {
+   "png": {
+    "blob": "dc64ad159e1dc86d8b806161579e1ee8",
+    "bytes": 3911
+   },
+   "svg": {
+    "blob": "cd4c5e3c11e8260fae2a8ba6d6e31313",
+    "bytes": 2758
+   }
+  },
+  "PAC": {
+   "png": {
+    "blob": "4a525611451a4b2d56edae5d9fa1b98c",
+    "bytes": 2181
+   },
+   "svg": {
+    "blob": "603ad9ed3116f05b238154bd6d16b608",
+    "bytes": 2107
+   },
+   "sharedWith": [
+    "SGVT",
+    "TDP",
+    "TPD"
+   ]
+  },
+  "PSN": {
+   "png": {
+    "blob": "b8fe0018bed8b8135823cdbcf0decbb1",
+    "bytes": 7357
+   },
+   "svg": {
+    "blob": "14c54eadc31580d9450ca53b8dfebbd1",
+    "bytes": 3403
+   },
+   "issue": "full-color opaque PNG: white square on device"
+  },
+  "SGVT": {
+   "png": {
+    "blob": "934855a0f988a89fdcb5c390aad60afb",
+    "bytes": 2181
+   },
+   "svg": {
+    "blob": "814d144cceb93cc78b6ea54289852a06",
+    "bytes": 2107
+   },
+   "sharedWith": [
+    "PAC",
+    "TDP",
+    "TPD"
+   ]
+  },
+  "SIT": {
+   "png": {
+    "blob": "2e50e697bedf18ed054137bb682a85df",
+    "bytes": 7570
+   },
+   "svg": {
+    "blob": "ebb9f28fd68848c19a51d3a5525c5ecc",
+    "bytes": 4156
+   },
+   "issue": "full-color opaque PNG: white square on device"
+  },
+  "SS": {
+   "png": {
+    "blob": "ec9682c598dc105ad498b1e55f50f8a7",
+    "bytes": 1948
+   },
+   "svg": {
+    "blob": "26788fc60f3d8c66804b657f92bdd920",
+    "bytes": 2513
+   },
+   "issue": "full-color opaque PNG: white square on device"
+  },
+  "TB": {
+   "png": {
+    "blob": "334f9e645b7d2054b524c501b9aa7582",
+    "bytes": 4722
+   },
+   "svg": {
+    "blob": "39c6a4b3738faabf772e4d9920edac1a",
+    "bytes": 3722
+   }
+  },
+  "TBAN": {
+   "png": {
+    "blob": "9622e59466787a2f583582f98ce0e900",
+    "bytes": 1325
+   },
+   "svg": {
+    "blob": "663a3da9447cbda43c348be5bf493170",
+    "bytes": 5313
+   }
+  },
+  "TBCP": {
+   "png": {
+    "blob": "de7b451f5b27126bc70eeb61ce814f30",
+    "bytes": 3391
+   },
+   "svg": {
+    "blob": "f51e6391b3b15d2bbdaff66e1078f331",
+    "bytes": 4813
+   }
+  },
+  "TBE": {
+   "png": {
+    "blob": "8e103483a8c59e3b57a01ff133b29266",
+    "bytes": 2895
+   },
+   "svg": {
+    "blob": "78a05cc628ab44f7821c1f643f60e316",
+    "bytes": 5293
+   }
+  },
+  "TBH": {
+   "png": {
+    "blob": "cebd27d296dd596bdfec4a94d8726ad6",
+    "bytes": 3643
+   },
+   "svg": {
+    "blob": "4d2098468bd7480f03532d8461902b36",
+    "bytes": 6953
+   }
+  },
+  "TBHS": {
+   "png": {
+    "blob": "db0f7690f3881526c59f6b05f7e0d67b",
+    "bytes": 17379
+   },
+   "svg": {
+    "blob": "d11498e89fecf26bcfb9d0f907c559d1",
+    "bytes": 9087
+   }
+  },
+  "TCCDR": {
+   "png": {
+    "blob": "bc2d987daf47b29b2774e76f666b5a60",
+    "bytes": 2667
+   },
+   "svg": {
+    "blob": "ec20dc9247cbb73b03277783b8a9f9ba",
+    "bytes": 1957
+   }
+  },
+  "TCE": {
+   "png": {
+    "blob": "a23a702484d8a7a4737e0cabb07795d9",
+    "bytes": 2069
+   },
+   "svg": {
+    "blob": "1b7d36f2741f11be26547377d3e3867d",
+    "bytes": 2058
+   }
+  },
+  "TCHW": {
+   "png": {
+    "blob": "f1d03ea05302ba7d7400b75bf7a8757d",
+    "bytes": 4129
+   },
+   "svg": {
+    "blob": "f77128669e73eea29763dc2c6bc8ed8d",
+    "bytes": 10230
+   }
+  },
+  "TCV": {
+   "png": {
+    "blob": "1e6a890a762be4da69c07880113e5cf2",
+    "bytes": 1675
+   },
+   "svg": {
+    "blob": "6c5dc428e346587582a973f9ab32a903",
+    "bytes": 1697
+   }
+  },
+  "TDB": {
+   "png": {
+    "blob": "a44c8759656129b80dfc31eadd950898",
+    "bytes": 4144
+   },
+   "svg": {
+    "blob": "cedc35c058b60f8909ecb86bad5ce358",
+    "bytes": 1996
+   }
+  },
+  "TDC": {
+   "png": {
+    "blob": "c50f1af26e710e5a56b861a63e0213dc",
+    "bytes": 3452
+   },
+   "svg": {
+    "blob": "a00a48aa8fe4d165e4e5ff74646810b7",
+    "bytes": 1775
+   }
+  },
+  "TDCD": {
+   "png": {
+    "blob": "81e457b36c4b49a195b324e1971c8341",
+    "bytes": 3233
+   },
+   "svg": {
+    "blob": "ea5e782cf34da975665973b8c2fcbf19",
+    "bytes": 4241
+   }
+  },
+  "TDF": {
+   "png": {
+    "blob": "df530c3af9a00ba16626ef07b2bad4ab",
+    "bytes": 2731
+   },
+   "svg": {
+    "blob": "b166c3ab976154a9d469837eb7536162",
+    "bytes": 1729
+   }
+  },
+  "TDH": {
+   "png": {
+    "blob": "7683c285ee092256fc5ce49241a84bd5",
+    "bytes": 1066
+   },
+   "svg": {
+    "blob": "cec88270b4bd582ae0384a7f4916b012",
+    "bytes": 1552
+   }
+  },
+  "TDLW": {
+   "png": {
+    "blob": "cd573bb5cb0ed0a6d768cf40b1be0737",
+    "bytes": 2477
+   },
+   "svg": {
+    "blob": "1f27e7eec86056976fe84adad534bdf3",
+    "bytes": 7150
+   }
+  },
+  "TDP": {
+   "png": {
+    "blob": "72d4eaaffd2718c80b82b75dd03c9c3d",
+    "bytes": 2181
+   },
+   "svg": {
+    "blob": "df51299d100eb215a9bc1a15cd3784aa",
+    "bytes": 2107
+   },
+   "sharedWith": [
+    "PAC",
+    "SGVT",
+    "TPD"
+   ]
+  },
+  "TDPS": {
+   "png": {
+    "blob": "1dec6547cafbddef0cc49d3bee20821a",
+    "bytes": 1709
+   },
+   "svg": {
+    "blob": "867091d56ab70df98661dcb3a5cccd68",
+    "bytes": 4361
+   }
+  },
+  "TEBT": {
+   "png": {
+    "blob": "274918a53eec6bf4830c915b800aadd5",
+    "bytes": 2272
+   },
+   "svg": {
+    "blob": "b24161b343614b0348defc764ba5ebad",
+    "bytes": 6176
+   }
+  },
+  "TEPTG": {
+   "png": {
+    "blob": "b9a6bbc0d7f68a72b03fbb566cc817d2",
+    "bytes": 1441
+   },
+   "svg": {
+    "blob": "03d3a0b66d031291ecfcf14991fedbd1",
+    "bytes": 1398
+   }
+  },
+  "TETS": {
+   "png": {
+    "blob": "10ffb9cf2827c1d432bcf7efe02207c3",
+    "bytes": 2271
+   },
+   "svg": {
+    "blob": "f848c9e35253f1c9c8e01f2e825d1d47",
+    "bytes": 1958
+   }
+  },
+  "TFMT": {
+   "png": {
+    "blob": "e436e722257380739c5b6b89b20faced",
+    "bytes": 6350
+   },
+   "svg": {
+    "blob": "48f257dcc4a70fa8aaea8e1b51ff75ad",
+    "bytes": 9254
+   }
+  },
+  "TGT": {
+   "png": {
+    "blob": "1dc706aa615724cedab48417f6cd8e25",
+    "bytes": 2507
+   },
+   "svg": {
+    "blob": "a11a73832f61274295f0f9616a45177a",
+    "bytes": 4601
+   }
+  },
+  "TIVDB": {
+   "png": {
+    "blob": "b74a63580df30e9050a2be58dd1a64dd",
+    "bytes": 7922
+   },
+   "svg": {
+    "blob": "c3a7b90526a6ff6c771befb12ac79e73",
+    "bytes": 3297
+   },
+   "issue": "full-color opaque PNG: white square on device"
+  },
+  "TJA": {
+   "png": {
+    "blob": "0db48e3dda06e1065d3a4f6bd77b6787",
+    "bytes": 6464
+   },
+   "svg": {
+    "blob": "1cdd18117b1224c5e6e2402e0acc5108",
+    "bytes": 6492
+   }
+  },
+  "TLADN": {
+   "png": {
+    "blob": "e5a03d77ce6a3684082dcc8ad20c6514",
+    "bytes": 6770
+   },
+   "svg": {
+    "blob": "a81bfae175384cb19eaeab2c99b9138e",
+    "bytes": 5654
+   }
+  },
+  "TLBPT": {
+   "png": {
+    "blob": "02a0b1dd4c62fe5b39674228ea85105e",
+    "bytes": 6161
+   },
+   "svg": {
+    "blob": "0ddaf9ef805b5d57749d2162469c643e",
+    "bytes": 1709
+   }
+  },
+  "TLR": {
+   "png": {
+    "blob": "bd540015bfc428445c9b07af2fb51a48",
+    "bytes": 1720
+   },
+   "svg": {
+    "blob": "6bf576c4d1401729d411e84ed0448cc7",
+    "bytes": 2092
+   }
+  },
+  "TLS": {
+   "png": {
+    "blob": "660370530e150e45ada78948184089be",
+    "bytes": 2767
+   },
+   "svg": {
+    "blob": "5817c18c3e727ff68b5c0ab7b1d2c830",
+    "bytes": 16322
+   }
+  },
+  "TLTC": {
+   "png": {
+    "blob": "b01bcd6332ac3b1abdde7d824b964633",
+    "bytes": 8002
+   },
+   "svg": {
+    "blob": "1c00e0980901ee0490f7c01137e3e1f6",
+    "bytes": 3133
+   }
+  },
+  "TMCH": {
+   "png": {
+    "blob": "b743865ee0e227fc75938831c8c63a11",
+    "bytes": 4011
+   },
+   "svg": {
+    "blob": "9a9dfdf76522f949979e838eb78b20cc",
+    "bytes": 2049
+   }
+  },
+  "TMD": {
+   "png": {
+    "blob": "2b9b88882d8e80f90a8e285fd09f05b7",
+    "bytes": 3785
+   },
+   "svg": {
+    "blob": "020f20821471e9ce164f0f4a0b6b1333",
+    "bytes": 6304
+   }
+  },
+  "TMI": {
+   "png": {
+    "blob": "d1826e1028b90d6093c9c7efc4622392",
+    "bytes": 1568
+   },
+   "svg": {
+    "blob": "78edd683b60a003a20a9dcf3babe7c46",
+    "bytes": 1120
+   }
+  },
+  "TMJ": {
+   "png": {
+    "blob": "850c9550f23d34f055358e1e0b75aaad",
+    "bytes": 1115
+   },
+   "svg": {
+    "blob": "fb2b684fecd97aa4af6ff9c5cd6205e9",
+    "bytes": 3026
+   }
+  },
+  "TMN": {
+   "png": {
+    "blob": "c78bc94494811d3dee11ee110f3825d3",
+    "bytes": 1732
+   },
+   "svg": {
+    "blob": "7da07492df0cfff6c97fe792b76a5adb",
+    "bytes": 2591
+   }
+  },
+  "TMS": {
+   "png": {
+    "blob": "87424cd8e7ba8e6ec56fd1c82ad7d6d6",
+    "bytes": 1213
+   },
+   "svg": {
+    "blob": "51df5b4aa9174b29eca830d5c7bc1aba",
+    "bytes": 2563
+   }
+  },
+  "TNH": {
+   "png": {
+    "blob": "62245f94d44183078a05125439875218",
+    "bytes": 819
+   },
+   "svg": {
+    "blob": "692d404918f8f954f18f2308d76fabc4",
+    "bytes": 3042
+   }
+  },
+  "TOD": {
+   "png": {
+    "blob": "7e13fd7570f74805deb22790fcef8e2c",
+    "bytes": 504
+   },
+   "svg": {
+    "blob": "6729b65fa853a49c05f27f51fc5d7910",
+    "bytes": 1233
+   }
+  },
+  "TOP": {
+   "png": {
+    "blob": "47f9d92c0f3d0387fd0c20269aba529f",
+    "bytes": 3680
+   },
+   "svg": {
+    "blob": "7bc221e50883180d678f0de4f5401459",
+    "bytes": 6162
+   }
+  },
+  "TPD": {
+   "png": {
+    "blob": "d3c75c381d5bbf4f1eab9d21a07962b7",
+    "bytes": 2181
+   },
+   "svg": {
+    "blob": "10270d779025a95e1fce00f7c447ff7b",
+    "bytes": 2107
+   },
+   "sharedWith": [
+    "PAC",
+    "SGVT",
+    "TDP"
+   ]
+  },
+  "TPE": {
+   "png": {
+    "blob": "eb9588f9b74e76a4c4a4a588a3842251",
+    "bytes": 3453
+   },
+   "svg": {
+    "blob": "81c4b3cbc834984e475292ec150e786e",
+    "bytes": 2154
+   }
+  },
+  "TPM": {
+   "png": {
+    "blob": "35833b93da56986c3ff9d4462ce2c60a",
+    "bytes": 2165
+   },
+   "svg": {
+    "blob": "9d9d5cc74fc8f038d803a55a77755b79",
+    "bytes": 2438
+   }
+  },
+  "TR": {
+   "png": {
+    "blob": "5d7c0ff483a5fd8955b596aabc735f17",
+    "bytes": 1753
+   },
+   "svg": {
+    "blob": "e7fb0de9998e19d638b4ca38c5a6776b",
+    "bytes": 1842
+   }
+  },
+  "TRDF": {
+   "png": {
+    "blob": "943482997aa7be362af1cd28967f256b",
+    "bytes": 5582
+   },
+   "svg": {
+    "blob": "0b89d4eb746277de08b53472141cd7c5",
+    "bytes": 2491
+   }
+  },
+  "TRE": {
+   "png": {
+    "blob": "776823a812db5b0868e5eee91ccf9682",
+    "bytes": 3574
+   },
+   "svg": {
+    "blob": "6bcf250bbd5d5e4dd6249530094160c4",
+    "bytes": 3871
+   }
+  },
+  "TRH": {
+   "png": {
+    "blob": "896dc725fe700d3485ee8ba0d9f8ef3c",
+    "bytes": 1063
+   },
+   "svg": {
+    "blob": "f43b5a0517d2604102136cb534615fd6",
+    "bytes": 2468
+   }
+  },
+  "TROT": {
+   "png": {
+    "blob": "bd9719192ce9eeede937c98cb7248829",
+    "bytes": 3439
+   },
+   "svg": {
+    "blob": "99c8f6388c32c1222b318d12fe8cc43a",
+    "bytes": 1983
+   }
+  },
+  "TRR": {
+   "png": {
+    "blob": "a03f908932febf8d7092aa8b5c998426",
+    "bytes": 518
+   },
+   "svg": {
+    "blob": "504b7c0eded101e2f04a071c61d2d84b",
+    "bytes": 876
+   }
+  },
+  "TSAR": {
+   "png": {
+    "blob": "222578da7f4fcfe22151a7b9ba623966",
+    "bytes": 785
+   },
+   "svg": {
+    "blob": "c0c7b23697e001fbbf7bb8ffd3b626e3",
+    "bytes": 1451
+   }
+  },
+  "TSBS": {
+   "png": {
+    "blob": "ec0d240b020167036e2c70d661fa74b5",
+    "bytes": 6394
+   },
+   "svg": {
+    "blob": "e504473ff7831e7bcbe4fe6af51ce5e1",
+    "bytes": 4477
+   }
+  },
+  "TSCS": {
+   "png": {
+    "blob": "e13ab8a1067e6e469c0fed65e7add856",
+    "bytes": 2924
+   },
+   "svg": {
+    "blob": "84f97c4314e1d206350257e6d3a4794d",
+    "bytes": 2772
+   }
+  },
+  "TSEB": {
+   "png": {
+    "blob": "63bee3892d9b6e6c2df2487da9999af7",
+    "bytes": 1697
+   },
+   "svg": {
+    "blob": "b7f734ece1d6a4d1fe3b389ef509eac2",
+    "bytes": 6453
+   }
+  },
+  "TSPPP": {
+   "png": {
+    "blob": "a056f2ad900b2d7064e3ba5866cc5fd4",
+    "bytes": 3428
+   },
+   "svg": {
+    "blob": "22cc418f7c865b62f68520c31bcc4208",
+    "bytes": 9907
+   }
+  },
+  "TSS": {
+   "png": {
+    "blob": "eb79f39dafdc3011e58735004f9a8cf3",
+    "bytes": 2164
+   },
+   "svg": {
+    "blob": "831dd4a0a98835cdd5bf8d36878c2139",
+    "bytes": 2873
+   },
+   "issue": "full-color opaque PNG: white square on device"
+  },
+  "TSV": {
+   "png": {
+    "blob": "d211e5eec828611fa7384064d76efb58",
+    "bytes": 2333
+   },
+   "svg": {
+    "blob": "7bd905a2b8f3341cd47f76c150f044ac",
+    "bytes": 6776
+   }
+  },
+  "TT": {
+   "png": {
+    "blob": "98dad1fa9824e614d51fc55d1ab00270",
+    "bytes": 2600
+   },
+   "svg": {
+    "blob": "36eecc8f0e04e459b2c1b98f81e6a0fb",
+    "bytes": 2368
+   }
+  },
+  "TTH": {
+   "png": {
+    "blob": "438d38480514cc57ec59877fee475247",
+    "bytes": 1225
+   },
+   "svg": {
+    "blob": "969af54fe415922b8a6e21a90e5716c7",
+    "bytes": 3855
+   }
+  },
+  "TTT": {
+   "png": {
+    "blob": "5c4482f5e5fdd6c8e40e9d178f05d8c7",
+    "bytes": 1362
+   },
+   "svg": {
+    "blob": "b26cc24c1edfea2b8bcfa0375a8c352b",
+    "bytes": 1863
+   }
+  },
+  "TUDJ": {
+   "png": {
+    "blob": "b2a566209e6a86abc90253d6d6807bd6",
+    "bytes": 3486
+   },
+   "svg": {
+    "blob": "ca9199141d4c99c19afac420175197e8",
+    "bytes": 2003
+   }
+  },
+  "TVR": {
+   "png": {
+    "blob": "2a8f4adad9193d59bce3e8c945e04251",
+    "bytes": 1689
+   },
+   "svg": {
+    "blob": "45106b477ea995d19017b0bd827bb48b",
+    "bytes": 1109
+   }
+  },
+  "TVTH": {
+   "png": {
+    "blob": "d3da3f7e18dfc7c26e5a6e21bc63531d",
+    "bytes": 1619
+   },
+   "svg": {
+    "blob": "b271dc22f5eb4b8b15268eb40b4c7a47",
+    "bytes": 1835
+   }
+  },
+  "TWDD": {
+   "png": {
+    "blob": "96474e03a5e35e0dedd97844953b7847",
+    "bytes": 2014
+   },
+   "svg": {
+    "blob": "a236735fd9aa205e4aeb8bc6c5378c74",
+    "bytes": 1375
+   }
+  },
+  "TWDN": {
+   "png": {
+    "blob": "c72b2fb5a7647826aa48b9da02ba471d",
+    "bytes": 3635
+   },
+   "svg": {
+    "blob": "8ab1dcb6426522ac6642f05dd13ded79",
+    "bytes": 3011
+   }
+  },
+  "VP": {
+   "png": {
+    "blob": "884fac132a542b35f04643a98565cd90",
+    "bytes": 3028
+   },
+   "svg": {
+    "blob": "7e35b2cfbf5604315be452c6ac966ed6",
+    "bytes": 6534
+   }
+  }
+ }
+}

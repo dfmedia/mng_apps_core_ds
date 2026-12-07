@@ -14,7 +14,7 @@ D = json.load(open('data/icon-names.json')); S = D['summary']
 R = {r['name']: r for r in json.load(open('data/icon-replacements.json'))['names']}
 V = {p: FIC.items_for(p) for p in ('core', 'ios', 'android')}
 STATUS = {'symbol': 'Stock symbol', 'shipped': 'Shipped artwork (no vector yet)', 'partly-redraw': 'Symbol; market marks redrawn',
-          'redraw': 'Redrawn vector', 'open': 'Open: waiting on the Apps team', 'ask': 'Asked of the Apps team'}
+          'redraw': 'Redrawn vector', 'open': 'Open: waiting on the Apps team', 'ask': 'Asked of the Apps team', 'decide': 'PNGs received; vector source to decide'}
 C = {'name': '05 · Icon list', 'title': 'Icon list · one name per purpose, and the vector we use (DEC-17, DEC-29)',
      'intro': (f"One row per icon purpose ({S['purposes']} purposes → {S['names']} names). Ships today: what each app uses now, documented as shipped "
                f"(iOS {D['source']['ios']}, Android {D['source']['android']}). Vector columns: what the design system uses. iOS uses SF Symbols at the "
