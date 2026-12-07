@@ -16,8 +16,8 @@ Built = done everywhere except the code is not used in an app yet. Generated cod
 | Color roles | 12 | 0 | 12 | 0 | 0 | 0 |
 | Components | 25 | 0 | 25 | 0 | 0 | 0 |
 | Layout | 12 | 3 | 9 | 0 | 0 | 0 |
-| Icons | 65 | 0 | 0 | 0 | 65 | 0 |
-| **Total** | **122** | **4** | **53** | **0** | **65** | **0** |
+| Icons | 65 | 0 | 0 | 56 | 9 | 0 |
+| **Total** | **122** | **4** | **53** | **56** | **9** | **0** |
 
 ## Suggested order
 
@@ -140,81 +140,81 @@ Built = done everywhere except the code is not used in an app yet. Generated cod
 
 | Item | Where | Figma | Tokens | Code | Blocked by / note |
 |---|---|---|---|---|---|
-| Search | Core | ⬜ to do | — n/a | ⬜ to do | `search`: symbol (Material search; SF magnifyingglass) |
-| Settings | Core | ⬜ to do | — n/a | ⬜ to do | `settings`: symbol (Material settings; SF gearshape) |
-| Share | Core | ⬜ to do | — n/a | ⬜ to do | `share`: symbol (Material ios_share, share; SF square.and.arrow.up) |
-| Save (not saved) | Core | ⬜ to do | — n/a | ⬜ to do | `save`: symbol (Material bookmark; SF bookmark) |
-| Saved | Core | ⬜ to do | — n/a | ⬜ to do | `saved`: symbol (Material bookmark, bookmark-fill, star, star-fill; SF bookmark, bookmark.fill, star, star.fill) |
-| Home tab | Core | ⬜ to do | — n/a | ⬜ to do | `tab-home`: partly-redraw (Material home; SF house). Market home icons (mastheads) are marks, not symbols: redraw per market. home is the generic icon. |
-| Sections / menu | Core | ⬜ to do | — n/a | ⬜ to do | `menu`: symbol (Material menu; SF line.3.horizontal) |
-| Alerts tab | Core | ⬜ to do | — n/a | ⬜ to do | `tab-alerts`: symbol (Material notifications, notifications-fill; SF bell, bell.fill) |
+| Search | Core | ✅ done | — n/a | ⬜ to do | `search`: symbol (Material search; SF magnifyingglass) Figma 2026-12-07: Icon/search in android, ios (Icons · Components). |
+| Settings | Core | ✅ done | — n/a | ⬜ to do | `settings`: symbol (Material settings; SF gearshape) Figma 2026-12-07: Icon/settings in android, ios (Icons · Components). |
+| Share | Core | ✅ done | — n/a | ⬜ to do | `share`: symbol (Material ios_share, share; SF square.and.arrow.up) Figma 2026-12-07: Icon/share in android, ios (Icons · Components). |
+| Save (not saved) | Core | ✅ done | — n/a | ⬜ to do | `save`: symbol (Material bookmark; SF bookmark) Figma 2026-12-07: Icon/save in android, ios (Icons · Components). |
+| Saved | Core | ✅ done | — n/a | ⬜ to do | `saved`: symbol (Material bookmark, bookmark-fill, star, star-fill; SF bookmark, bookmark.fill, star, star.fill) Figma 2026-12-07: Icon/saved in android, ios (Icons · Components). |
+| Home tab | Core | ✅ done | — n/a | ⬜ to do | `tab-home`: partly-redraw (Material home; SF house). Market home icons (mastheads) are marks, not symbols: redraw per market. home is the generic icon. Figma 2026-12-07: Icon/tab-home in android, ios (Icons · Components). |
+| Sections / menu | Core | ✅ done | — n/a | ⬜ to do | `menu`: symbol (Material menu; SF line.3.horizontal) Figma 2026-12-07: Icon/menu in android, ios (Icons · Components). |
+| Alerts tab | Core | ✅ done | — n/a | ⬜ to do | `tab-alerts`: symbol (Material notifications, notifications-fill; SF bell, bell.fill) Figma 2026-12-07: Icon/tab-alerts in android, ios (Icons · Components). |
 | For You / Your News tab | Core | ⬜ to do | — n/a | ⬜ to do | `tab-for-you`: shipped. Use the shipped iOS (tab-foryou, YourNews-*) and Android (mc_tab_icon_for_you) icons (Karl, 2026-11-30). PNG only: no vector master exists. |
-| eNewspaper tab | Core | ⬜ to do | — n/a | ⬜ to do | `tab-enewspaper`: shipped (vector tab-enewspaper.svg). Use the shipped iOS (tab-enews) and Android (mc_tab_icon_newspaper) icons: Patrick Carr's newspaper (Karl, 2026-11-30). Vector: Karl's own drawing (icons/drawn/tab-enewspaper.svg, Illustrator master tab-enewspaper.ai, 2026-11-30). iOS tab-newspaper is never shown (Apps team, 2026-11-19): not carried into the DS. |
-| Games tab | Core | ⬜ to do | — n/a | ⬜ to do | `tab-games`: symbol (Material extension; SF puzzlepiece) |
-| Expand / show more | Core | ⬜ to do | — n/a | ⬜ to do | `expand`: symbol (Material keyboard_arrow_up; SF chevron.up). Font Awesome chevronUp (iOS) and the Chevron - Up image, which is drawn pointing right, are replaced by SF chevron.up; Android icon_uparrow by Material keyboard_arrow_up (Karl, 2026-11-30, DSC-36). |
-| Collapse / show less | Core | ⬜ to do | — n/a | ⬜ to do | `collapse`: symbol (Material keyboard_arrow_down; SF chevron.down). Font Awesome chevronDown (iOS) is replaced by SF chevron.down; Android icon_downarrow by Material keyboard_arrow_down (Karl, 2026-11-30, DSC-36). |
-| Back | Core | ⬜ to do | — n/a | ⬜ to do | `back`: symbol (Material chevron_left; SF chevron.left) |
-| Forward / disclosure | Core | ⬜ to do | — n/a | ⬜ to do | `forward`: symbol (Material arrow_circle_right-fill, chevron_right; SF arrow.right.circle.fill, chevron.right) |
-| Close | Core | ⬜ to do | — n/a | ⬜ to do | `close`: symbol (Material cancel-fill, close; SF xmark, xmark.circle.fill) |
-| Close (circle) | Core | ⬜ to do | — n/a | ⬜ to do | `close-circle`: symbol (Material cancel-fill, close; SF xmark, xmark.circle.fill) |
-| Account | iOS | ⬜ to do | — n/a | ⬜ to do | `account`: symbol (Material account_circle; SF person.circle.fill) |
-| Warning | Core | ⬜ to do | — n/a | ⬜ to do | `warning`: symbol (Material warning-fill; SF exclamationmark.triangle.fill) |
-| Email | Core | ⬜ to do | — n/a | ⬜ to do | `email`: symbol (Material mail-fill; SF envelope.fill) |
-| Refresh | Core | ⬜ to do | — n/a | ⬜ to do | `refresh`: symbol (Material refresh; SF arrow.clockwise) |
-| Filter | Core | ⬜ to do | — n/a | ⬜ to do | `filter`: redraw (vector filter.svg). Redrawn: three sliders with round knobs (approved by Karl, 2026-11-25). |
-| Text size smaller | iOS | ⬜ to do | — n/a | ⬜ to do | `text-size-smaller`: symbol (Material text_decrease; SF textformat.size.smaller). iOS only (DEC-21): SF textformat.size.smaller (Karl: good). Android has no such icon: it uses text-size. |
-| Text size larger | iOS | ⬜ to do | — n/a | ⬜ to do | `text-size-larger`: symbol (Material text_increase; SF textformat.size.larger). iOS only (DEC-21): SF textformat.size.larger (Karl: good). Android has no such icon: it uses text-size. |
-| Exit full screen | iOS | ⬜ to do | — n/a | ⬜ to do | `exit-full-screen`: symbol (Material close_fullscreen; SF arrow.down.right.and.arrow.up.left) |
-| Text size | Android | ⬜ to do | — n/a | ⬜ to do | `text-size`: symbol (Material format_size; SF textformat.size). Android only. Material format_size (T T) replaces the shipped serif A A (Karl, 2026-11-25). |
+| eNewspaper tab | Core | ✅ done | — n/a | ⬜ to do | `tab-enewspaper`: shipped (vector tab-enewspaper.svg). Use the shipped iOS (tab-enews) and Android (mc_tab_icon_newspaper) icons: Patrick Carr's newspaper (Karl, 2026-11-30). Vector: Karl's own drawing (icons/drawn/tab-enewspaper.svg, Illustrator master tab-enewspaper.ai, 2026-11-30). iOS tab-newspaper is never shown (Apps team, 2026-11-19): not carried into the DS. Figma 2026-12-07: Icon/tab-enewspaper in core (Icons · Components). |
+| Games tab | Core | ✅ done | — n/a | ⬜ to do | `tab-games`: symbol (Material extension; SF puzzlepiece) Figma 2026-12-07: Icon/tab-games in android, ios (Icons · Components). |
+| Expand / show more | Core | ✅ done | — n/a | ⬜ to do | `expand`: symbol (Material keyboard_arrow_up; SF chevron.up). Font Awesome chevronUp (iOS) and the Chevron - Up image, which is drawn pointing right, are replaced by SF chevron.up; Android icon_uparrow by Material keyboard_arrow_up (Karl, 2026-11-30, DSC-36). Figma 2026-12-07: Icon/expand in android, ios (Icons · Components). |
+| Collapse / show less | Core | ✅ done | — n/a | ⬜ to do | `collapse`: symbol (Material keyboard_arrow_down; SF chevron.down). Font Awesome chevronDown (iOS) is replaced by SF chevron.down; Android icon_downarrow by Material keyboard_arrow_down (Karl, 2026-11-30, DSC-36). Figma 2026-12-07: Icon/collapse in android, ios (Icons · Components). |
+| Back | Core | ✅ done | — n/a | ⬜ to do | `back`: symbol (Material chevron_left; SF chevron.left) Figma 2026-12-07: Icon/back in android, ios (Icons · Components). |
+| Forward / disclosure | Core | ✅ done | — n/a | ⬜ to do | `forward`: symbol (Material arrow_circle_right-fill, chevron_right; SF arrow.right.circle.fill, chevron.right) Figma 2026-12-07: Icon/forward in android, ios (Icons · Components). |
+| Close | Core | ✅ done | — n/a | ⬜ to do | `close`: symbol (Material cancel-fill, close; SF xmark, xmark.circle.fill) Figma 2026-12-07: Icon/close in android, ios (Icons · Components). |
+| Close (circle) | Core | ✅ done | — n/a | ⬜ to do | `close-circle`: symbol (Material cancel-fill, close; SF xmark, xmark.circle.fill) Figma 2026-12-07: Icon/close-circle in android, ios (Icons · Components). |
+| Account | iOS | ✅ done | — n/a | ⬜ to do | `account`: symbol (Material account_circle; SF person.circle.fill) Figma 2026-12-07: Icon/account in ios (Icons · Components). |
+| Warning | Core | ✅ done | — n/a | ⬜ to do | `warning`: symbol (Material warning-fill; SF exclamationmark.triangle.fill) Figma 2026-12-07: Icon/warning in android, ios (Icons · Components). |
+| Email | Core | ✅ done | — n/a | ⬜ to do | `email`: symbol (Material mail-fill; SF envelope.fill) Figma 2026-12-07: Icon/email in android, ios (Icons · Components). |
+| Refresh | Core | ✅ done | — n/a | ⬜ to do | `refresh`: symbol (Material refresh; SF arrow.clockwise) Figma 2026-12-07: Icon/refresh in android, ios (Icons · Components). |
+| Filter | Core | ✅ done | — n/a | ⬜ to do | `filter`: redraw (vector filter.svg). Redrawn: three sliders with round knobs (approved by Karl, 2026-11-25). Figma 2026-12-07: Icon/filter in core (Icons · Components). |
+| Text size smaller | iOS | ✅ done | — n/a | ⬜ to do | `text-size-smaller`: symbol (Material text_decrease; SF textformat.size.smaller). iOS only (DEC-21): SF textformat.size.smaller (Karl: good). Android has no such icon: it uses text-size. Figma 2026-12-07: Icon/text-size-smaller in ios (Icons · Components). |
+| Text size larger | iOS | ✅ done | — n/a | ⬜ to do | `text-size-larger`: symbol (Material text_increase; SF textformat.size.larger). iOS only (DEC-21): SF textformat.size.larger (Karl: good). Android has no such icon: it uses text-size. Figma 2026-12-07: Icon/text-size-larger in ios (Icons · Components). |
+| Exit full screen | iOS | ✅ done | — n/a | ⬜ to do | `exit-full-screen`: symbol (Material close_fullscreen; SF arrow.down.right.and.arrow.up.left) Figma 2026-12-07: Icon/exit-full-screen in ios (Icons · Components). |
+| Text size | Android | ✅ done | — n/a | ⬜ to do | `text-size`: symbol (Material format_size; SF textformat.size). Android only. Material format_size (T T) replaces the shipped serif A A (Karl, 2026-11-25). Figma 2026-12-07: Icon/text-size in android (Icons · Components). |
 | Notification small icon | Android | ⬜ to do | — n/a | ⬜ to do | `notification`: decide. Per-market notification icons: the Apps team sent the shipped PNGs and SVGs traced from them (Android guide, 2026-12-07; data/source/android-notification-icons.json). The traces are references only (DEC-29); how to get clean vectors is open. PSN, SIT, SS, TIVDB and TSS ship full-color PNGs and SDUT has none (bug report). |
 
 ### Icons · Topics & selection
 
 | Item | Where | Figma | Tokens | Code | Blocked by / note |
 |---|---|---|---|---|---|
-| Follow topic | iOS | ⬜ to do | — n/a | ⬜ to do | `follow-topic`: symbol (Material add_circle, format_list_bulleted_add; SF plus.circle, text.badge.plus). iOS only. List: SF text.badge.plus; circle: SF plus.circle (Karl, 2026-11-30). |
-| Unfollow topic | iOS | ⬜ to do | — n/a | ⬜ to do | `unfollow-topic`: symbol (Material do_not_disturb_on; SF minus.circle, text.badge.minus). iOS only. List: SF text.badge.minus, the pair of text.badge.plus; circle (Minus-CT): SF minus.circle (Karl, 2026-11-30). |
-| Checked | Core | ⬜ to do | — n/a | ⬜ to do | `checked`: symbol (Material check, check_circle, check_circle-fill, radio_button_checked; SF checkmark, checkmark.circle, checkmark.circle.fill, smallcircle.filled.circle) |
-| Unchecked | Core | ⬜ to do | — n/a | ⬜ to do | `unchecked`: symbol (Material radio_button_unchecked; SF circle) |
-| Continue | Core | ⬜ to do | — n/a | ⬜ to do | `continue`: symbol (Material arrow_circle_right-fill; SF arrow.right.circle.fill) |
+| Follow topic | iOS | ✅ done | — n/a | ⬜ to do | `follow-topic`: symbol (Material add_circle, format_list_bulleted_add; SF plus.circle, text.badge.plus). iOS only. List: SF text.badge.plus; circle: SF plus.circle (Karl, 2026-11-30). Figma 2026-12-07: Icon/follow-topic in ios (Icons · Components). |
+| Unfollow topic | iOS | ✅ done | — n/a | ⬜ to do | `unfollow-topic`: symbol (Material do_not_disturb_on; SF minus.circle, text.badge.minus). iOS only. List: SF text.badge.minus, the pair of text.badge.plus; circle (Minus-CT): SF minus.circle (Karl, 2026-11-30). Figma 2026-12-07: Icon/unfollow-topic in ios (Icons · Components). |
+| Checked | Core | ✅ done | — n/a | ⬜ to do | `checked`: symbol (Material check, check_circle, check_circle-fill, radio_button_checked; SF checkmark, checkmark.circle, checkmark.circle.fill, smallcircle.filled.circle) Figma 2026-12-07: Icon/checked in android, ios (Icons · Components). |
+| Unchecked | Core | ✅ done | — n/a | ⬜ to do | `unchecked`: symbol (Material radio_button_unchecked; SF circle) Figma 2026-12-07: Icon/unchecked in android, ios (Icons · Components). |
+| Continue | Core | ✅ done | — n/a | ⬜ to do | `continue`: symbol (Material arrow_circle_right-fill; SF arrow.right.circle.fill) Figma 2026-12-07: Icon/continue in android, ios (Icons · Components). |
 
 ### Icons · eNewspaper
 
 | Item | Where | Figma | Tokens | Code | Blocked by / note |
 |---|---|---|---|---|---|
-| Expand page | iOS | ⬜ to do | — n/a | ⬜ to do | `enews-expand-page`: symbol (Material open_in_full; SF arrow.up.left.and.arrow.down.right, arrow.up.right.and.arrow.down.left) |
-| Fit to screen | iOS | ⬜ to do | — n/a | ⬜ to do | `enews-fit-to-screen`: symbol (Material close_fullscreen; SF arrow.down.left.and.arrow.up.right, arrow.down.right.and.arrow.up.left) |
-| Previous page | iOS | ⬜ to do | — n/a | ⬜ to do | `enews-previous-page`: symbol (Material arrow_back_ios_new; SF chevron.left) |
-| Next page | iOS | ⬜ to do | — n/a | ⬜ to do | `enews-next-page`: symbol (Material arrow_forward_ios; SF chevron.right) |
-| Coach-mark arrow | iOS | ⬜ to do | — n/a | ⬜ to do | `enews-coach-arrow`: redraw (vector enews-coach-arrow.svg). Redrawn: a clean dotted curve with an arrowhead (approved by Karl, 2026-11-25; where it is used: MISSING-ASSETS 1.2). |
+| Expand page | iOS | ✅ done | — n/a | ⬜ to do | `enews-expand-page`: symbol (Material open_in_full; SF arrow.up.left.and.arrow.down.right, arrow.up.right.and.arrow.down.left) Figma 2026-12-07: Icon/enews-expand-page in ios (Icons · Components). |
+| Fit to screen | iOS | ✅ done | — n/a | ⬜ to do | `enews-fit-to-screen`: symbol (Material close_fullscreen; SF arrow.down.left.and.arrow.up.right, arrow.down.right.and.arrow.up.left) Figma 2026-12-07: Icon/enews-fit-to-screen in ios (Icons · Components). |
+| Previous page | iOS | ✅ done | — n/a | ⬜ to do | `enews-previous-page`: symbol (Material arrow_back_ios_new; SF chevron.left) Figma 2026-12-07: Icon/enews-previous-page in ios (Icons · Components). |
+| Next page | iOS | ✅ done | — n/a | ⬜ to do | `enews-next-page`: symbol (Material arrow_forward_ios; SF chevron.right) Figma 2026-12-07: Icon/enews-next-page in ios (Icons · Components). |
+| Coach-mark arrow | iOS | ✅ done | — n/a | ⬜ to do | `enews-coach-arrow`: redraw (vector enews-coach-arrow.svg). Redrawn: a clean dotted curve with an arrowhead (approved by Karl, 2026-11-25; where it is used: MISSING-ASSETS 1.2). Figma 2026-12-07: Icon/enews-coach-arrow in ios (Icons · Components). |
 
 ### Icons · Media
 
 | Item | Where | Figma | Tokens | Code | Blocked by / note |
 |---|---|---|---|---|---|
-| Play | Core | ⬜ to do | — n/a | ⬜ to do | `play`: symbol (Material play_arrow-fill, play_circle-fill; SF play.circle.fill, play.fill) |
-| Pause | Core | ⬜ to do | — n/a | ⬜ to do | `pause`: symbol (Material pause-fill, pause_circle-fill; SF pause.circle.fill, pause.fill) |
-| Skip back 15 s | iOS | ⬜ to do | — n/a | ⬜ to do | `skip-back-15`: symbol (SF gobackward.15). iOS only: SF gobackward.15 (Material has 5, 10 and 30 only). |
-| Skip forward 15 s | iOS | ⬜ to do | — n/a | ⬜ to do | `skip-forward-15`: symbol (SF goforward.15). iOS only: SF goforward.15 (Material has 5, 10 and 30 only). |
-| Rewind | iOS | ⬜ to do | — n/a | ⬜ to do | `skip-back-15`: symbol (SF gobackward.15). iOS only: SF gobackward.15 (Material has 5, 10 and 30 only). |
-| Fast forward | iOS | ⬜ to do | — n/a | ⬜ to do | `skip-forward-15`: symbol (SF goforward.15). iOS only: SF goforward.15 (Material has 5, 10 and 30 only). |
+| Play | Core | ✅ done | — n/a | ⬜ to do | `play`: symbol (Material play_arrow-fill, play_circle-fill; SF play.circle.fill, play.fill) Figma 2026-12-07: Icon/play in android, ios (Icons · Components). |
+| Pause | Core | ✅ done | — n/a | ⬜ to do | `pause`: symbol (Material pause-fill, pause_circle-fill; SF pause.circle.fill, pause.fill) Figma 2026-12-07: Icon/pause in android, ios (Icons · Components). |
+| Skip back 15 s | iOS | ✅ done | — n/a | ⬜ to do | `skip-back-15`: symbol (SF gobackward.15). iOS only: SF gobackward.15 (Material has 5, 10 and 30 only). Figma 2026-12-07: Icon/skip-back-15 in ios (Icons · Components). |
+| Skip forward 15 s | iOS | ✅ done | — n/a | ⬜ to do | `skip-forward-15`: symbol (SF goforward.15). iOS only: SF goforward.15 (Material has 5, 10 and 30 only). Figma 2026-12-07: Icon/skip-forward-15 in ios (Icons · Components). |
+| Rewind | iOS | ✅ done | — n/a | ⬜ to do | `skip-back-15`: symbol (SF gobackward.15). iOS only: SF gobackward.15 (Material has 5, 10 and 30 only). Figma 2026-12-07: Icon/skip-back-15 in ios (Icons · Components). |
+| Fast forward | iOS | ✅ done | — n/a | ⬜ to do | `skip-forward-15`: symbol (SF goforward.15). iOS only: SF goforward.15 (Material has 5, 10 and 30 only). Figma 2026-12-07: Icon/skip-forward-15 in ios (Icons · Components). |
 | 3D embed | iOS | ⬜ to do | — n/a | ⬜ to do | ⛔ Apps team: where it shows (MISSING-ASSETS 1.4) · `embed-3d`: open (Material deployed_code; SF cube). Shipped: a wireframe cube with "VIEW IN 3D" under it, in the PostKit (Washington Post SDK) image set; where it shows is asked (MISSING-ASSETS 1.4). Material deployed_code / SF cube is the cube alone. |
-| Tournament sport symbols (6) | iOS | ⬜ to do | — n/a | ⬜ to do | `tournament-sport`: symbol (SF soccerball.inverse · american.football.fill · baseball.fill · basketball.fill · hockey.puck.fill · sportscourt.fill). iOS only: SF Symbols as shipped. |
-| Player error | iOS | ⬜ to do | — n/a | ⬜ to do | `player-error`: symbol (Material error-fill; SF exclamationmark.circle.fill) |
-| Skip back 10 s | Android | ⬜ to do | — n/a | ⬜ to do | `skip-back-10`: symbol (Material replay_10) |
-| Skip forward 10 s | Android | ⬜ to do | — n/a | ⬜ to do | `skip-forward-10`: symbol (Material forward_10) |
+| Tournament sport symbols (6) | iOS | ✅ done | — n/a | ⬜ to do | `tournament-sport`: symbol (SF soccerball.inverse · american.football.fill · baseball.fill · basketball.fill · hockey.puck.fill · sportscourt.fill). iOS only: SF Symbols as shipped. Figma 2026-12-07: Icon/tournament-sport in ios (Icons · Components). |
+| Player error | iOS | ✅ done | — n/a | ⬜ to do | `player-error`: symbol (Material error-fill; SF exclamationmark.circle.fill) Figma 2026-12-07: Icon/player-error in ios (Icons · Components). |
+| Skip back 10 s | Android | ✅ done | — n/a | ⬜ to do | `skip-back-10`: symbol (Material replay_10) Figma 2026-12-07: Icon/skip-back-10 in android (Icons · Components). |
+| Skip forward 10 s | Android | ✅ done | — n/a | ⬜ to do | `skip-forward-10`: symbol (Material forward_10) Figma 2026-12-07: Icon/skip-forward-10 in android (Icons · Components). |
 
 ### Icons · Ratings & social
 
 | Item | Where | Figma | Tokens | Code | Blocked by / note |
 |---|---|---|---|---|---|
-| Rating star (empty) | iOS | ⬜ to do | — n/a | ⬜ to do | `rating-star-empty`: symbol (Material star; SF star) |
-| Rating star (half) | iOS | ⬜ to do | — n/a | ⬜ to do | `rating-star-half`: symbol (Material star_half-fill; SF star.leadinghalf.filled) |
-| Rating star (full) | iOS | ⬜ to do | — n/a | ⬜ to do | `rating-star-full`: symbol (Material star-fill; SF star.fill) |
-| Like / favorite | iOS | ⬜ to do | — n/a | ⬜ to do | `like`: symbol (Material favorite-fill; SF heart.fill) |
-| Repost | iOS | ⬜ to do | — n/a | ⬜ to do | `repost`: symbol (Material repeat; SF arrow.2.squarepath). Karl: good (repeat / SF arrow.2.squarepath). |
-| Verified | iOS | ⬜ to do | — n/a | ⬜ to do | `verified`: symbol (Material verified-fill; SF checkmark.seal.fill) |
-| Save star (special sections) | Android | ⬜ to do | — n/a | ⬜ to do | `saved`: symbol (Material bookmark, bookmark-fill, star, star-fill; SF bookmark, bookmark.fill, star, star.fill) |
+| Rating star (empty) | iOS | ✅ done | — n/a | ⬜ to do | `rating-star-empty`: symbol (Material star; SF star) Figma 2026-12-07: Icon/rating-star-empty in ios (Icons · Components). |
+| Rating star (half) | iOS | ✅ done | — n/a | ⬜ to do | `rating-star-half`: symbol (Material star_half-fill; SF star.leadinghalf.filled) Figma 2026-12-07: Icon/rating-star-half in ios (Icons · Components). |
+| Rating star (full) | iOS | ✅ done | — n/a | ⬜ to do | `rating-star-full`: symbol (Material star-fill; SF star.fill) Figma 2026-12-07: Icon/rating-star-full in ios (Icons · Components). |
+| Like / favorite | iOS | ✅ done | — n/a | ⬜ to do | `like`: symbol (Material favorite-fill; SF heart.fill) Figma 2026-12-07: Icon/like in ios (Icons · Components). |
+| Repost | iOS | ✅ done | — n/a | ⬜ to do | `repost`: symbol (Material repeat; SF arrow.2.squarepath). Karl: good (repeat / SF arrow.2.squarepath). Figma 2026-12-07: Icon/repost in ios (Icons · Components). |
+| Verified | iOS | ✅ done | — n/a | ⬜ to do | `verified`: symbol (Material verified-fill; SF checkmark.seal.fill) Figma 2026-12-07: Icon/verified in ios (Icons · Components). |
+| Save star (special sections) | Android | ✅ done | — n/a | ⬜ to do | `saved`: symbol (Material bookmark, bookmark-fill, star, star-fill; SF bookmark, bookmark.fill, star, star.fill) Figma 2026-12-07: Icon/saved in android, ios (Icons · Components). |
 
 ### Icons · Brands
 
@@ -222,10 +222,10 @@ Built = done everywhere except the code is not used in an app yet. Generated cod
 |---|---|---|---|---|---|
 | Apple | iOS | ⬜ to do | — n/a | ⬜ to do | `brand-apple`: brand mark, the brand's own artwork (DEC-26). |
 | Google | Core | ⬜ to do | — n/a | ⬜ to do | `brand-google`: brand mark, the brand's own artwork (DEC-26). |
-| Facebook | Core | ⬜ to do | — n/a | ⬜ to do | `brand-facebook`: brand mark, the brand's own artwork (DEC-26). |
-| X (Twitter) | Core | ⬜ to do | — n/a | ⬜ to do | `brand-x`: brand mark, the brand's own artwork (DEC-26). |
-| Bluesky | Core | ⬜ to do | — n/a | ⬜ to do | `brand-bluesky`: brand mark, the brand's own artwork (DEC-26). |
-| Instagram | Core | ⬜ to do | — n/a | ⬜ to do | `brand-instagram`: brand mark, the brand's own artwork (DEC-26). |
+| Facebook | Core | ✅ done | — n/a | ⬜ to do | `brand-facebook`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-facebook in core (Icons · Components). |
+| X (Twitter) | Core | ✅ done | — n/a | ⬜ to do | `brand-x`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-x in core (Icons · Components). |
+| Bluesky | Core | ✅ done | — n/a | ⬜ to do | `brand-bluesky`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-bluesky in core (Icons · Components). |
+| Instagram | Core | ✅ done | — n/a | ⬜ to do | `brand-instagram`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-instagram in core (Icons · Components). |
 | YouTube | iOS | ⬜ to do | — n/a | ⬜ to do | `brand-youtube`: brand mark, the brand's own artwork (DEC-26). |
 | Vimeo | iOS | ⬜ to do | — n/a | ⬜ to do | `brand-vimeo`: brand mark, the brand's own artwork (DEC-26). |
 | 1Password | iOS | ⬜ to do | — n/a | ⬜ to do | `brand-1password`: brand mark, the brand's own artwork (DEC-26). |

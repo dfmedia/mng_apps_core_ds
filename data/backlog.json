@@ -280,12 +280,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Search",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`search`: symbol (Material search; SF magnifyingglass)",
-   "overall": "todo"
+   "note": "`search`: symbol (Material search; SF magnifyingglass) Figma 2026-12-07: Icon/search in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/settings",
@@ -293,12 +293,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Settings",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`settings`: symbol (Material settings; SF gearshape)",
-   "overall": "todo"
+   "note": "`settings`: symbol (Material settings; SF gearshape) Figma 2026-12-07: Icon/settings in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/share",
@@ -306,12 +306,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Share",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`share`: symbol (Material ios_share, share; SF square.and.arrow.up)",
-   "overall": "todo"
+   "note": "`share`: symbol (Material ios_share, share; SF square.and.arrow.up) Figma 2026-12-07: Icon/share in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/save-not-saved",
@@ -319,12 +319,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Save (not saved)",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`save`: symbol (Material bookmark; SF bookmark)",
-   "overall": "todo"
+   "note": "`save`: symbol (Material bookmark; SF bookmark) Figma 2026-12-07: Icon/save in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/saved",
@@ -332,12 +332,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Saved",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`saved`: symbol (Material bookmark, bookmark-fill, star, star-fill; SF bookmark, bookmark.fill, star, star.fill)",
-   "overall": "todo"
+   "note": "`saved`: symbol (Material bookmark, bookmark-fill, star, star-fill; SF bookmark, bookmark.fill, star, star.fill) Figma 2026-12-07: Icon/saved in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/home-tab",
@@ -345,12 +345,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Home tab",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`tab-home`: partly-redraw (Material home; SF house). Market home icons (mastheads) are marks, not symbols: redraw per market. home is the generic icon.",
-   "overall": "todo"
+   "note": "`tab-home`: partly-redraw (Material home; SF house). Market home icons (mastheads) are marks, not symbols: redraw per market. home is the generic icon. Figma 2026-12-07: Icon/tab-home in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/sections-menu",
@@ -358,12 +358,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Sections / menu",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`menu`: symbol (Material menu; SF line.3.horizontal)",
-   "overall": "todo"
+   "note": "`menu`: symbol (Material menu; SF line.3.horizontal) Figma 2026-12-07: Icon/menu in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/alerts-tab",
@@ -371,12 +371,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Alerts tab",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`tab-alerts`: symbol (Material notifications, notifications-fill; SF bell, bell.fill)",
-   "overall": "todo"
+   "note": "`tab-alerts`: symbol (Material notifications, notifications-fill; SF bell, bell.fill) Figma 2026-12-07: Icon/tab-alerts in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/for-you-your-news-tab",
@@ -397,12 +397,12 @@
    "group": "Icons · Navigation & UI",
    "name": "eNewspaper tab",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`tab-enewspaper`: shipped (vector tab-enewspaper.svg). Use the shipped iOS (tab-enews) and Android (mc_tab_icon_newspaper) icons: Patrick Carr's newspaper (Karl, 2026-11-30). Vector: Karl's own drawing (icons/drawn/tab-enewspaper.svg, Illustrator master tab-enewspaper.ai, 2026-11-30). iOS tab-newspaper is never shown (Apps team, 2026-11-19): not carried into the DS.",
-   "overall": "todo"
+   "note": "`tab-enewspaper`: shipped (vector tab-enewspaper.svg). Use the shipped iOS (tab-enews) and Android (mc_tab_icon_newspaper) icons: Patrick Carr's newspaper (Karl, 2026-11-30). Vector: Karl's own drawing (icons/drawn/tab-enewspaper.svg, Illustrator master tab-enewspaper.ai, 2026-11-30). iOS tab-newspaper is never shown (Apps team, 2026-11-19): not carried into the DS. Figma 2026-12-07: Icon/tab-enewspaper in core (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/games-tab",
@@ -410,12 +410,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Games tab",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`tab-games`: symbol (Material extension; SF puzzlepiece)",
-   "overall": "todo"
+   "note": "`tab-games`: symbol (Material extension; SF puzzlepiece) Figma 2026-12-07: Icon/tab-games in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/expand-show-more",
@@ -423,12 +423,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Expand / show more",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`expand`: symbol (Material keyboard_arrow_up; SF chevron.up). Font Awesome chevronUp (iOS) and the Chevron - Up image, which is drawn pointing right, are replaced by SF chevron.up; Android icon_uparrow by Material keyboard_arrow_up (Karl, 2026-11-30, DSC-36).",
-   "overall": "todo"
+   "note": "`expand`: symbol (Material keyboard_arrow_up; SF chevron.up). Font Awesome chevronUp (iOS) and the Chevron - Up image, which is drawn pointing right, are replaced by SF chevron.up; Android icon_uparrow by Material keyboard_arrow_up (Karl, 2026-11-30, DSC-36). Figma 2026-12-07: Icon/expand in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/collapse-show-less",
@@ -436,12 +436,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Collapse / show less",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`collapse`: symbol (Material keyboard_arrow_down; SF chevron.down). Font Awesome chevronDown (iOS) is replaced by SF chevron.down; Android icon_downarrow by Material keyboard_arrow_down (Karl, 2026-11-30, DSC-36).",
-   "overall": "todo"
+   "note": "`collapse`: symbol (Material keyboard_arrow_down; SF chevron.down). Font Awesome chevronDown (iOS) is replaced by SF chevron.down; Android icon_downarrow by Material keyboard_arrow_down (Karl, 2026-11-30, DSC-36). Figma 2026-12-07: Icon/collapse in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/back",
@@ -449,12 +449,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Back",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`back`: symbol (Material chevron_left; SF chevron.left)",
-   "overall": "todo"
+   "note": "`back`: symbol (Material chevron_left; SF chevron.left) Figma 2026-12-07: Icon/back in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/forward-disclosure",
@@ -462,12 +462,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Forward / disclosure",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`forward`: symbol (Material arrow_circle_right-fill, chevron_right; SF arrow.right.circle.fill, chevron.right)",
-   "overall": "todo"
+   "note": "`forward`: symbol (Material arrow_circle_right-fill, chevron_right; SF arrow.right.circle.fill, chevron.right) Figma 2026-12-07: Icon/forward in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/close",
@@ -475,12 +475,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Close",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`close`: symbol (Material cancel-fill, close; SF xmark, xmark.circle.fill)",
-   "overall": "todo"
+   "note": "`close`: symbol (Material cancel-fill, close; SF xmark, xmark.circle.fill) Figma 2026-12-07: Icon/close in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/close-circle",
@@ -488,12 +488,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Close (circle)",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`close-circle`: symbol (Material cancel-fill, close; SF xmark, xmark.circle.fill)",
-   "overall": "todo"
+   "note": "`close-circle`: symbol (Material cancel-fill, close; SF xmark, xmark.circle.fill) Figma 2026-12-07: Icon/close-circle in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/account",
@@ -501,12 +501,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Account",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`account`: symbol (Material account_circle; SF person.circle.fill)",
-   "overall": "todo"
+   "note": "`account`: symbol (Material account_circle; SF person.circle.fill) Figma 2026-12-07: Icon/account in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/warning",
@@ -514,12 +514,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Warning",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`warning`: symbol (Material warning-fill; SF exclamationmark.triangle.fill)",
-   "overall": "todo"
+   "note": "`warning`: symbol (Material warning-fill; SF exclamationmark.triangle.fill) Figma 2026-12-07: Icon/warning in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/email",
@@ -527,12 +527,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Email",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`email`: symbol (Material mail-fill; SF envelope.fill)",
-   "overall": "todo"
+   "note": "`email`: symbol (Material mail-fill; SF envelope.fill) Figma 2026-12-07: Icon/email in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/refresh",
@@ -540,12 +540,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Refresh",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`refresh`: symbol (Material refresh; SF arrow.clockwise)",
-   "overall": "todo"
+   "note": "`refresh`: symbol (Material refresh; SF arrow.clockwise) Figma 2026-12-07: Icon/refresh in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/filter",
@@ -553,12 +553,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Filter",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`filter`: redraw (vector filter.svg). Redrawn: three sliders with round knobs (approved by Karl, 2026-11-25).",
-   "overall": "todo"
+   "note": "`filter`: redraw (vector filter.svg). Redrawn: three sliders with round knobs (approved by Karl, 2026-11-25). Figma 2026-12-07: Icon/filter in core (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/text-size-smaller",
@@ -566,12 +566,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Text size smaller",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`text-size-smaller`: symbol (Material text_decrease; SF textformat.size.smaller). iOS only (DEC-21): SF textformat.size.smaller (Karl: good). Android has no such icon: it uses text-size.",
-   "overall": "todo"
+   "note": "`text-size-smaller`: symbol (Material text_decrease; SF textformat.size.smaller). iOS only (DEC-21): SF textformat.size.smaller (Karl: good). Android has no such icon: it uses text-size. Figma 2026-12-07: Icon/text-size-smaller in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/text-size-larger",
@@ -579,12 +579,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Text size larger",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`text-size-larger`: symbol (Material text_increase; SF textformat.size.larger). iOS only (DEC-21): SF textformat.size.larger (Karl: good). Android has no such icon: it uses text-size.",
-   "overall": "todo"
+   "note": "`text-size-larger`: symbol (Material text_increase; SF textformat.size.larger). iOS only (DEC-21): SF textformat.size.larger (Karl: good). Android has no such icon: it uses text-size. Figma 2026-12-07: Icon/text-size-larger in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/follow-topic",
@@ -592,12 +592,12 @@
    "group": "Icons · Topics & selection",
    "name": "Follow topic",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`follow-topic`: symbol (Material add_circle, format_list_bulleted_add; SF plus.circle, text.badge.plus). iOS only. List: SF text.badge.plus; circle: SF plus.circle (Karl, 2026-11-30).",
-   "overall": "todo"
+   "note": "`follow-topic`: symbol (Material add_circle, format_list_bulleted_add; SF plus.circle, text.badge.plus). iOS only. List: SF text.badge.plus; circle: SF plus.circle (Karl, 2026-11-30). Figma 2026-12-07: Icon/follow-topic in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/unfollow-topic",
@@ -605,12 +605,12 @@
    "group": "Icons · Topics & selection",
    "name": "Unfollow topic",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`unfollow-topic`: symbol (Material do_not_disturb_on; SF minus.circle, text.badge.minus). iOS only. List: SF text.badge.minus, the pair of text.badge.plus; circle (Minus-CT): SF minus.circle (Karl, 2026-11-30).",
-   "overall": "todo"
+   "note": "`unfollow-topic`: symbol (Material do_not_disturb_on; SF minus.circle, text.badge.minus). iOS only. List: SF text.badge.minus, the pair of text.badge.plus; circle (Minus-CT): SF minus.circle (Karl, 2026-11-30). Figma 2026-12-07: Icon/unfollow-topic in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/checked",
@@ -618,12 +618,12 @@
    "group": "Icons · Topics & selection",
    "name": "Checked",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`checked`: symbol (Material check, check_circle, check_circle-fill, radio_button_checked; SF checkmark, checkmark.circle, checkmark.circle.fill, smallcircle.filled.circle)",
-   "overall": "todo"
+   "note": "`checked`: symbol (Material check, check_circle, check_circle-fill, radio_button_checked; SF checkmark, checkmark.circle, checkmark.circle.fill, smallcircle.filled.circle) Figma 2026-12-07: Icon/checked in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/unchecked",
@@ -631,12 +631,12 @@
    "group": "Icons · Topics & selection",
    "name": "Unchecked",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`unchecked`: symbol (Material radio_button_unchecked; SF circle)",
-   "overall": "todo"
+   "note": "`unchecked`: symbol (Material radio_button_unchecked; SF circle) Figma 2026-12-07: Icon/unchecked in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/continue",
@@ -644,12 +644,12 @@
    "group": "Icons · Topics & selection",
    "name": "Continue",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`continue`: symbol (Material arrow_circle_right-fill; SF arrow.right.circle.fill)",
-   "overall": "todo"
+   "note": "`continue`: symbol (Material arrow_circle_right-fill; SF arrow.right.circle.fill) Figma 2026-12-07: Icon/continue in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/expand-page",
@@ -657,12 +657,12 @@
    "group": "Icons · eNewspaper",
    "name": "Expand page",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`enews-expand-page`: symbol (Material open_in_full; SF arrow.up.left.and.arrow.down.right, arrow.up.right.and.arrow.down.left)",
-   "overall": "todo"
+   "note": "`enews-expand-page`: symbol (Material open_in_full; SF arrow.up.left.and.arrow.down.right, arrow.up.right.and.arrow.down.left) Figma 2026-12-07: Icon/enews-expand-page in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/fit-to-screen",
@@ -670,12 +670,12 @@
    "group": "Icons · eNewspaper",
    "name": "Fit to screen",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`enews-fit-to-screen`: symbol (Material close_fullscreen; SF arrow.down.left.and.arrow.up.right, arrow.down.right.and.arrow.up.left)",
-   "overall": "todo"
+   "note": "`enews-fit-to-screen`: symbol (Material close_fullscreen; SF arrow.down.left.and.arrow.up.right, arrow.down.right.and.arrow.up.left) Figma 2026-12-07: Icon/enews-fit-to-screen in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/previous-page",
@@ -683,12 +683,12 @@
    "group": "Icons · eNewspaper",
    "name": "Previous page",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`enews-previous-page`: symbol (Material arrow_back_ios_new; SF chevron.left)",
-   "overall": "todo"
+   "note": "`enews-previous-page`: symbol (Material arrow_back_ios_new; SF chevron.left) Figma 2026-12-07: Icon/enews-previous-page in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/next-page",
@@ -696,12 +696,12 @@
    "group": "Icons · eNewspaper",
    "name": "Next page",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`enews-next-page`: symbol (Material arrow_forward_ios; SF chevron.right)",
-   "overall": "todo"
+   "note": "`enews-next-page`: symbol (Material arrow_forward_ios; SF chevron.right) Figma 2026-12-07: Icon/enews-next-page in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/play",
@@ -709,12 +709,12 @@
    "group": "Icons · Media",
    "name": "Play",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`play`: symbol (Material play_arrow-fill, play_circle-fill; SF play.circle.fill, play.fill)",
-   "overall": "todo"
+   "note": "`play`: symbol (Material play_arrow-fill, play_circle-fill; SF play.circle.fill, play.fill) Figma 2026-12-07: Icon/play in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/pause",
@@ -722,12 +722,12 @@
    "group": "Icons · Media",
    "name": "Pause",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`pause`: symbol (Material pause-fill, pause_circle-fill; SF pause.circle.fill, pause.fill)",
-   "overall": "todo"
+   "note": "`pause`: symbol (Material pause-fill, pause_circle-fill; SF pause.circle.fill, pause.fill) Figma 2026-12-07: Icon/pause in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/skip-back-15-s",
@@ -735,12 +735,12 @@
    "group": "Icons · Media",
    "name": "Skip back 15 s",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`skip-back-15`: symbol (SF gobackward.15). iOS only: SF gobackward.15 (Material has 5, 10 and 30 only).",
-   "overall": "todo"
+   "note": "`skip-back-15`: symbol (SF gobackward.15). iOS only: SF gobackward.15 (Material has 5, 10 and 30 only). Figma 2026-12-07: Icon/skip-back-15 in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/skip-forward-15-s",
@@ -748,12 +748,12 @@
    "group": "Icons · Media",
    "name": "Skip forward 15 s",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`skip-forward-15`: symbol (SF goforward.15). iOS only: SF goforward.15 (Material has 5, 10 and 30 only).",
-   "overall": "todo"
+   "note": "`skip-forward-15`: symbol (SF goforward.15). iOS only: SF goforward.15 (Material has 5, 10 and 30 only). Figma 2026-12-07: Icon/skip-forward-15 in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/rewind",
@@ -761,12 +761,12 @@
    "group": "Icons · Media",
    "name": "Rewind",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`skip-back-15`: symbol (SF gobackward.15). iOS only: SF gobackward.15 (Material has 5, 10 and 30 only).",
-   "overall": "todo"
+   "note": "`skip-back-15`: symbol (SF gobackward.15). iOS only: SF gobackward.15 (Material has 5, 10 and 30 only). Figma 2026-12-07: Icon/skip-back-15 in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/fast-forward",
@@ -774,12 +774,12 @@
    "group": "Icons · Media",
    "name": "Fast forward",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`skip-forward-15`: symbol (SF goforward.15). iOS only: SF goforward.15 (Material has 5, 10 and 30 only).",
-   "overall": "todo"
+   "note": "`skip-forward-15`: symbol (SF goforward.15). iOS only: SF goforward.15 (Material has 5, 10 and 30 only). Figma 2026-12-07: Icon/skip-forward-15 in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/3d-embed",
@@ -800,12 +800,12 @@
    "group": "Icons · Media",
    "name": "Tournament sport symbols (6)",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`tournament-sport`: symbol (SF soccerball.inverse · american.football.fill · baseball.fill · basketball.fill · hockey.puck.fill · sportscourt.fill). iOS only: SF Symbols as shipped.",
-   "overall": "todo"
+   "note": "`tournament-sport`: symbol (SF soccerball.inverse · american.football.fill · baseball.fill · basketball.fill · hockey.puck.fill · sportscourt.fill). iOS only: SF Symbols as shipped. Figma 2026-12-07: Icon/tournament-sport in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/rating-star-empty",
@@ -813,12 +813,12 @@
    "group": "Icons · Ratings & social",
    "name": "Rating star (empty)",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`rating-star-empty`: symbol (Material star; SF star)",
-   "overall": "todo"
+   "note": "`rating-star-empty`: symbol (Material star; SF star) Figma 2026-12-07: Icon/rating-star-empty in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/rating-star-half",
@@ -826,12 +826,12 @@
    "group": "Icons · Ratings & social",
    "name": "Rating star (half)",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`rating-star-half`: symbol (Material star_half-fill; SF star.leadinghalf.filled)",
-   "overall": "todo"
+   "note": "`rating-star-half`: symbol (Material star_half-fill; SF star.leadinghalf.filled) Figma 2026-12-07: Icon/rating-star-half in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/rating-star-full",
@@ -839,12 +839,12 @@
    "group": "Icons · Ratings & social",
    "name": "Rating star (full)",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`rating-star-full`: symbol (Material star-fill; SF star.fill)",
-   "overall": "todo"
+   "note": "`rating-star-full`: symbol (Material star-fill; SF star.fill) Figma 2026-12-07: Icon/rating-star-full in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/like-favorite",
@@ -852,12 +852,12 @@
    "group": "Icons · Ratings & social",
    "name": "Like / favorite",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`like`: symbol (Material favorite-fill; SF heart.fill)",
-   "overall": "todo"
+   "note": "`like`: symbol (Material favorite-fill; SF heart.fill) Figma 2026-12-07: Icon/like in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/repost",
@@ -865,12 +865,12 @@
    "group": "Icons · Ratings & social",
    "name": "Repost",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`repost`: symbol (Material repeat; SF arrow.2.squarepath). Karl: good (repeat / SF arrow.2.squarepath).",
-   "overall": "todo"
+   "note": "`repost`: symbol (Material repeat; SF arrow.2.squarepath). Karl: good (repeat / SF arrow.2.squarepath). Figma 2026-12-07: Icon/repost in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/verified",
@@ -878,12 +878,12 @@
    "group": "Icons · Ratings & social",
    "name": "Verified",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`verified`: symbol (Material verified-fill; SF checkmark.seal.fill)",
-   "overall": "todo"
+   "note": "`verified`: symbol (Material verified-fill; SF checkmark.seal.fill) Figma 2026-12-07: Icon/verified in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/apple",
@@ -917,12 +917,12 @@
    "group": "Icons · Brands",
    "name": "Facebook",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`brand-facebook`: brand mark, the brand's own artwork (DEC-26).",
-   "overall": "todo"
+   "note": "`brand-facebook`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-facebook in core (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/x-twitter",
@@ -930,12 +930,12 @@
    "group": "Icons · Brands",
    "name": "X (Twitter)",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`brand-x`: brand mark, the brand's own artwork (DEC-26).",
-   "overall": "todo"
+   "note": "`brand-x`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-x in core (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/bluesky",
@@ -943,12 +943,12 @@
    "group": "Icons · Brands",
    "name": "Bluesky",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`brand-bluesky`: brand mark, the brand's own artwork (DEC-26).",
-   "overall": "todo"
+   "note": "`brand-bluesky`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-bluesky in core (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/instagram",
@@ -956,12 +956,12 @@
    "group": "Icons · Brands",
    "name": "Instagram",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`brand-instagram`: brand mark, the brand's own artwork (DEC-26).",
-   "overall": "todo"
+   "note": "`brand-instagram`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-instagram in core (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/youtube",
@@ -1021,12 +1021,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Exit full screen",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`exit-full-screen`: symbol (Material close_fullscreen; SF arrow.down.right.and.arrow.up.left)",
-   "overall": "todo"
+   "note": "`exit-full-screen`: symbol (Material close_fullscreen; SF arrow.down.right.and.arrow.up.left) Figma 2026-12-07: Icon/exit-full-screen in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/player-error",
@@ -1034,12 +1034,12 @@
    "group": "Icons · Media",
    "name": "Player error",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`player-error`: symbol (Material error-fill; SF exclamationmark.circle.fill)",
-   "overall": "todo"
+   "note": "`player-error`: symbol (Material error-fill; SF exclamationmark.circle.fill) Figma 2026-12-07: Icon/player-error in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/coach-mark-arrow",
@@ -1047,12 +1047,12 @@
    "group": "Icons · eNewspaper",
    "name": "Coach-mark arrow",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`enews-coach-arrow`: redraw (vector enews-coach-arrow.svg). Redrawn: a clean dotted curve with an arrowhead (approved by Karl, 2026-11-25; where it is used: MISSING-ASSETS 1.2).",
-   "overall": "todo"
+   "note": "`enews-coach-arrow`: redraw (vector enews-coach-arrow.svg). Redrawn: a clean dotted curve with an arrowhead (approved by Karl, 2026-11-25; where it is used: MISSING-ASSETS 1.2). Figma 2026-12-07: Icon/enews-coach-arrow in ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/text-size",
@@ -1060,12 +1060,12 @@
    "group": "Icons · Navigation & UI",
    "name": "Text size",
    "owner": "android",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`text-size`: symbol (Material format_size; SF textformat.size). Android only. Material format_size (T T) replaces the shipped serif A A (Karl, 2026-11-25).",
-   "overall": "todo"
+   "note": "`text-size`: symbol (Material format_size; SF textformat.size). Android only. Material format_size (T T) replaces the shipped serif A A (Karl, 2026-11-25). Figma 2026-12-07: Icon/text-size in android (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/skip-back-10-s",
@@ -1073,12 +1073,12 @@
    "group": "Icons · Media",
    "name": "Skip back 10 s",
    "owner": "android",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`skip-back-10`: symbol (Material replay_10)",
-   "overall": "todo"
+   "note": "`skip-back-10`: symbol (Material replay_10) Figma 2026-12-07: Icon/skip-back-10 in android (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/skip-forward-10-s",
@@ -1086,12 +1086,12 @@
    "group": "Icons · Media",
    "name": "Skip forward 10 s",
    "owner": "android",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`skip-forward-10`: symbol (Material forward_10)",
-   "overall": "todo"
+   "note": "`skip-forward-10`: symbol (Material forward_10) Figma 2026-12-07: Icon/skip-forward-10 in android (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "icon/notification-small-icon",
@@ -1112,12 +1112,12 @@
    "group": "Icons · Ratings & social",
    "name": "Save star (special sections)",
    "owner": "android",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
    "code": "todo",
    "blocked_by": "",
-   "note": "`saved`: symbol (Material bookmark, bookmark-fill, star, star-fill; SF bookmark, bookmark.fill, star, star.fill)",
-   "overall": "todo"
+   "note": "`saved`: symbol (Material bookmark, bookmark-fill, star, star-fill; SF bookmark, bookmark.fill, star, star.fill) Figma 2026-12-07: Icon/saved in android, ios (Icons · Components).",
+   "overall": "in progress"
   },
   {
    "id": "component/nav-bar",

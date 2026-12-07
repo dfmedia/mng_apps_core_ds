@@ -445,6 +445,230 @@
    "code": "na",
    "blocked_by": "",
    "note": "Documented as shipped: Core Layout · iOS vs Android › 04; docs/SHIPPED-SPECS.md. No spec on either app, so no tokens (Karl, 2026-11-10: design nothing new)"
+  },
+  "icon/search": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/search in android, ios (Icons · Components)."
+  },
+  "icon/settings": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/settings in android, ios (Icons · Components)."
+  },
+  "icon/share": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/share in android, ios (Icons · Components)."
+  },
+  "icon/save-not-saved": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/save in android, ios (Icons · Components)."
+  },
+  "icon/saved": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/saved in android, ios (Icons · Components)."
+  },
+  "icon/home-tab": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/tab-home in android, ios (Icons · Components)."
+  },
+  "icon/sections-menu": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/menu in android, ios (Icons · Components)."
+  },
+  "icon/alerts-tab": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/tab-alerts in android, ios (Icons · Components)."
+  },
+  "icon/enewspaper-tab": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/tab-enewspaper in core (Icons · Components)."
+  },
+  "icon/games-tab": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/tab-games in android, ios (Icons · Components)."
+  },
+  "icon/expand-show-more": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/expand in android, ios (Icons · Components)."
+  },
+  "icon/collapse-show-less": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/collapse in android, ios (Icons · Components)."
+  },
+  "icon/back": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/back in android, ios (Icons · Components)."
+  },
+  "icon/forward-disclosure": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/forward in android, ios (Icons · Components)."
+  },
+  "icon/close": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/close in android, ios (Icons · Components)."
+  },
+  "icon/close-circle": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/close-circle in android, ios (Icons · Components)."
+  },
+  "icon/account": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/account in ios (Icons · Components)."
+  },
+  "icon/warning": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/warning in android, ios (Icons · Components)."
+  },
+  "icon/email": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/email in android, ios (Icons · Components)."
+  },
+  "icon/refresh": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/refresh in android, ios (Icons · Components)."
+  },
+  "icon/filter": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/filter in core (Icons · Components)."
+  },
+  "icon/text-size-smaller": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/text-size-smaller in ios (Icons · Components)."
+  },
+  "icon/text-size-larger": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/text-size-larger in ios (Icons · Components)."
+  },
+  "icon/follow-topic": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/follow-topic in ios (Icons · Components)."
+  },
+  "icon/unfollow-topic": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/unfollow-topic in ios (Icons · Components)."
+  },
+  "icon/checked": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/checked in android, ios (Icons · Components)."
+  },
+  "icon/unchecked": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/unchecked in android, ios (Icons · Components)."
+  },
+  "icon/continue": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/continue in android, ios (Icons · Components)."
+  },
+  "icon/expand-page": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/enews-expand-page in ios (Icons · Components)."
+  },
+  "icon/fit-to-screen": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/enews-fit-to-screen in ios (Icons · Components)."
+  },
+  "icon/previous-page": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/enews-previous-page in ios (Icons · Components)."
+  },
+  "icon/next-page": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/enews-next-page in ios (Icons · Components)."
+  },
+  "icon/play": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/play in android, ios (Icons · Components)."
+  },
+  "icon/pause": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/pause in android, ios (Icons · Components)."
+  },
+  "icon/skip-back-15-s": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/skip-back-15 in ios (Icons · Components)."
+  },
+  "icon/skip-forward-15-s": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/skip-forward-15 in ios (Icons · Components)."
+  },
+  "icon/rewind": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/skip-back-15 in ios (Icons · Components)."
+  },
+  "icon/fast-forward": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/skip-forward-15 in ios (Icons · Components)."
+  },
+  "icon/tournament-sport-symbols-6": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/tournament-sport in ios (Icons · Components)."
+  },
+  "icon/rating-star-empty": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/rating-star-empty in ios (Icons · Components)."
+  },
+  "icon/rating-star-half": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/rating-star-half in ios (Icons · Components)."
+  },
+  "icon/rating-star-full": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/rating-star-full in ios (Icons · Components)."
+  },
+  "icon/like-favorite": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/like in ios (Icons · Components)."
+  },
+  "icon/repost": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/repost in ios (Icons · Components)."
+  },
+  "icon/verified": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/verified in ios (Icons · Components)."
+  },
+  "icon/facebook": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/brand-facebook in core (Icons · Components)."
+  },
+  "icon/x-twitter": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/brand-x in core (Icons · Components)."
+  },
+  "icon/bluesky": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/brand-bluesky in core (Icons · Components)."
+  },
+  "icon/instagram": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/brand-instagram in core (Icons · Components)."
+  },
+  "icon/exit-full-screen": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/exit-full-screen in ios (Icons · Components)."
+  },
+  "icon/player-error": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/player-error in ios (Icons · Components)."
+  },
+  "icon/coach-mark-arrow": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/enews-coach-arrow in ios (Icons · Components)."
+  },
+  "icon/text-size": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/text-size in android (Icons · Components)."
+  },
+  "icon/skip-back-10-s": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/skip-back-10 in android (Icons · Components)."
+  },
+  "icon/skip-forward-10-s": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/skip-forward-10 in android (Icons · Components)."
+  },
+  "icon/save-star-special-sections": {
+   "figma": "done",
+   "note": "Figma 2026-12-07: Icon/saved in android, ios (Icons · Components)."
   }
  },
  "next": [

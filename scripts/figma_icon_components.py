@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Emit the Figma build for the Icon components (DEC-29, ARCHITECTURE §Icons), one design-system file at a time.
 
-Usage: python3 scripts/figma_icon_components.py core|ios|android "<page name>"  ->  prints JS for figma_execute in that file.
+Usage: python3 scripts/figma_icon_components.py core|ios|android "<page name>" [part/parts]  ->  prints JS for figma_execute in that file.
+       part/parts (e.g. 1/3, 2/3, 3/3) splits a long list over several calls: part 1 rebuilds the section, later parts append to its grid.
 
 What goes where (docs/ARCHITECTURE.md: "Core holds the semantic list and custom vectors (brands, gaps). iOS holds SF Symbols
 glyphs (mockup licence only), Android holds Material Symbols, named to match"):
@@ -105,9 +106,14 @@ def items_for(platform):
                 out[key] = (material_svg(s), 'material', f'Material {s}')
     return out
 
-def js(platform, page):
+def js(platform, page, part=1, parts=1):
     items = items_for(platform)
-    data = [{'name': k, 'svg': v[0], 'kind': v[1], 'note': v[2]} for k, v in items.items()]
+    # 2 decimals are enough for a 24 px component (SF glyphs are drawn on a ~40-unit canvas: < 0.003 px error); keeps the paste small
+    short = lambda svg: re.sub(r'(?<![#\d.])(\d+\.\d{3,})', lambda m: (f'{float(m.group()):.2f}'.rstrip('0').rstrip('.') or '0'), svg)
+    # SF Symbols are exported on a ~40-unit canvas and placed at half size: 1 decimal (< 0.03 pt error at 20 pt) halves the paste
+    short1 = lambda svg: re.sub(r'(?<![#\d.])(\d+\.\d+)', lambda m: (f'{float(m.group()):.1f}'.rstrip('0').rstrip('.') or '0'), svg)
+    data = [{'name': k, 'svg': (short1 if v[1] == 'sf' else short)(v[0]), 'kind': v[1], 'note': v[2]} for k, v in items.items()]
+    n = -(-len(data) // parts); data = data[(part - 1) * n: part * n]
     title = {'core': 'Icon components · custom vectors shared by both apps (DEC-29)',
              'ios': 'Icon components · SF Symbols, named to match Core (DEC-29)',
              'android': 'Icon components · Material Symbols, named to match Core (DEC-29)'}[platform]
@@ -118,7 +124,7 @@ def js(platform, page):
              'android': "Material Symbols (outlined, weight 400, Apache-2.0) for every icon name Android uses. Names match Core and iOS, so mockups swap libraries. "
                         "Source: docs/ICON-REPLACEMENTS.md, scripts/figma_icon_components.py."}[platform]
     return ("const PAGE_NAME = " + json.dumps(page) + "; const SECTION = " + json.dumps(SECTION) + "; const PLATFORM = " + json.dumps(platform) +
-            "; const TITLE = " + json.dumps(title) + "; const INTRO = " + json.dumps(intro) + "; const ICONS = " + json.dumps(data, separators=(',', ':')) + ";\n" + BUILD)
+            "; const TITLE = " + json.dumps(title) + "; const INTRO = " + json.dumps(intro) + "; const PART = " + str(part) + "; const ICONS = " + json.dumps(data, separators=(',', ':')) + ";\n" + BUILD)
 
 BUILD = r"""
 const page = figma.root.children.find(p => p.name === PAGE_NAME);
@@ -126,21 +132,26 @@ if (!page) throw new Error('page not found: ' + PAGE_NAME);
 await page.loadAsync();
 await Promise.all(['Regular', 'Bold', 'SemiBold'].map(style => figma.loadFontAsync({ family: 'Open Sans', style })));
 const solid = (r, g, b) => ({ type: 'SOLID', color: { r, g, b } });
-// remove the section this script made before (rule 4)
-for (const n of page.children.filter(n => n.getPluginData('mng-build') === 'icon-components')) n.remove();
+// part 1 removes the section this script made before (rule 4); later parts append to it
+if (PART === 1) for (const n of page.children.filter(n => n.getPluginData('mng-build') === 'icon-components')) n.remove();
+const prev = PART > 1 ? page.children.find(n => n.getPluginData('mng-build') === 'icon-components') : null;
+if (PART > 1 && !prev) throw new Error('run part 1 first');
 function text(chars, size, style = 'Regular', color = [0.1, 0.1, 0.1]) {
   const t = figma.createText(); t.fontName = { family: 'Open Sans', style }; t.fontSize = size; t.characters = String(chars);
   t.fills = [solid(...color)]; return t;
 }
-const sec = figma.createSection(); sec.name = SECTION; sec.setPluginData('mng-build', 'icon-components');
-const wrap = figma.createFrame(); wrap.name = 'content'; wrap.layoutMode = 'VERTICAL'; wrap.itemSpacing = 24;
+let sec, wrap, grid;
+if (prev) { sec = prev; wrap = sec.children[0]; grid = wrap.findOne(n => n.name === 'grid'); } else {
+sec = figma.createSection(); sec.name = SECTION; sec.setPluginData('mng-build', 'icon-components');
+wrap = figma.createFrame(); wrap.name = 'content'; wrap.layoutMode = 'VERTICAL'; wrap.itemSpacing = 24;
 wrap.paddingLeft = wrap.paddingRight = wrap.paddingTop = wrap.paddingBottom = 64; wrap.fills = [solid(1, 1, 1)];
-wrap.primaryAxisSizingMode = 'AUTO'; wrap.counterAxisSizingMode = 'FIXED'; wrap.resize(1400, 100);
+wrap.resize(1400, 100); wrap.primaryAxisSizingMode = 'AUTO'; wrap.counterAxisSizingMode = 'FIXED';   // resize() resets sizing to FIXED, so set AUTO after it
 wrap.appendChild(text(TITLE, 32, 'Bold'));
 const intro = text(INTRO, 14); intro.textAutoResize = 'HEIGHT'; intro.resize(1272, intro.height); wrap.appendChild(intro);
-const grid = figma.createFrame(); grid.name = 'grid'; grid.layoutMode = 'HORIZONTAL'; grid.layoutWrap = 'WRAP';
-grid.itemSpacing = 16; grid.counterAxisSpacing = 16; grid.fills = []; grid.primaryAxisSizingMode = 'FIXED'; grid.counterAxisSizingMode = 'AUTO';
-grid.resize(1272, 100); wrap.appendChild(grid);
+grid = figma.createFrame(); grid.name = 'grid'; grid.layoutMode = 'HORIZONTAL'; grid.layoutWrap = 'WRAP';
+grid.itemSpacing = 16; grid.counterAxisSpacing = 16; grid.fills = [];
+grid.resize(1272, 100); grid.primaryAxisSizingMode = 'FIXED'; grid.counterAxisSizingMode = 'AUTO'; wrap.appendChild(grid);
+}
 const made = [];
 for (const ic of ICONS) {
   const tile = figma.createFrame(); tile.name = ic.name; tile.layoutMode = 'VERTICAL'; tile.itemSpacing = 8; tile.counterAxisAlignItems = 'CENTER';
@@ -165,8 +176,9 @@ for (const ic of ICONS) {
   const sub = text(ic.note, 9, 'Regular', [0.4, 0.4, 0.4]); sub.textAutoResize = 'HEIGHT'; sub.resize(130, sub.height); sub.textAlignHorizontal = 'CENTER'; tile.appendChild(sub);
   grid.appendChild(tile); made.push(comp.id);
 }
-sec.appendChild(wrap); wrap.x = 0; wrap.y = 0;
+if (!prev) { sec.appendChild(wrap); wrap.x = 0; wrap.y = 0; }
 sec.resizeWithoutConstraints(wrap.width, wrap.height);
+if (prev) return { section: sec.id, components: made.length, part: PART, page: page.name };
 // place below everything else on the page
 const others = page.children.filter(n => n !== sec);
 const bottom = others.length ? Math.max(...others.map(n => n.y + n.height)) : 0;
@@ -176,4 +188,5 @@ return { section: sec.id, components: made.length, page: page.name };
 
 if __name__ == '__main__':
     platform, page = sys.argv[1], sys.argv[2]
-    print(js(platform, page))
+    part, parts = (map(int, sys.argv[3].split('/')) if len(sys.argv) > 3 else (1, 1))
+    print(js(platform, page, part, parts))
