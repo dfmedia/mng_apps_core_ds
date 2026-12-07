@@ -669,6 +669,10 @@
   "icon/save-star-special-sections": {
    "figma": "done",
    "note": "Figma 2026-12-07: Icon/saved in android, ios (Icons · Components)."
+  },
+  "icon/notification-small-icon": {
+   "figma": "todo",
+   "code": "written"
   }
  },
  "next": [

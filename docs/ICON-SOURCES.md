@@ -34,7 +34,7 @@ These are drawn by the system at runtime (SF Symbols on iOS, Material / Media3 o
 | Name | Platform | What ships | SVG |
 |---|---|---|---|
 | `account` | iOS | SF person.circle.fill | SF Symbol SVG from scripts/sf_symbols_vectors.swift (Karl's Mac; git-ignored while the repos are public); Material account_circle as reference |
-| `notification` | Android | per-market monochrome notification icons | Android guide, 2026-12-07: 77 shipped PNGs plus SVGs traced from them (references only, DEC-29); data/source/android-notification-icons.json |
+| `notification` | Android | per-market monochrome notification icons | Android guide, 2026-12-07: 77 shipped PNGs, shipped as they are; vector for DP only (DEC-31); docs/NOTIFICATION-ICONS.md |
 | `skip-back-10` | Android | Media3 skip_back_10 | Material Symbols replay_10: mng_apps_android_ds/icons/material/replay_10.svg |
 | `skip-forward-10` | Android | Media3 skip_forward_10 | Material Symbols forward_10: mng_apps_android_ds/icons/material/forward_10.svg |
 | `tournament-sport` | iOS | SF soccerball.inverse, american.football.fill, baseball.fill, basketball.fill, hockey.puck.fill; fallback sportscourt.fill | SF Symbol SVG from scripts/sf_symbols_vectors.swift (Karl's Mac; git-ignored while the repos are public) |

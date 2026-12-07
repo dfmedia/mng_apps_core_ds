@@ -1101,10 +1101,10 @@
    "owner": "android",
    "figma": "todo",
    "tokens": "na",
-   "code": "todo",
+   "code": "written",
    "blocked_by": "",
-   "note": "`notification`: decide. Per-market notification icons: the Apps team sent the shipped PNGs and SVGs traced from them (Android guide, 2026-12-07; data/source/android-notification-icons.json). The traces are references only (DEC-29); how to get clean vectors is open. PSN, SIT, SS, TIVDB and TSS ship full-color PNGs and SDUT has none (bug report).",
-   "overall": "todo"
+   "note": "`notification`: shipped. Android only, per market (DEC-31, Karl 2026-12-07): the shipped notification_icon PNGs are documented and shipped as they are (77 PNGs from the Android guide, 2026-12-07; mng_apps_android_ds/icons/notification/png/). Vector: DP only, the Apps team SVG (icons/notification/vector/). The other 76 traced SVGs are not used. Measurements and bugs: docs/NOTIFICATION-ICONS.md.",
+   "overall": "in progress"
   },
   {
    "id": "icon/save-star-special-sections",

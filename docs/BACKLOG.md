@@ -16,8 +16,8 @@ Built = done everywhere except the code is not used in an app yet. Generated cod
 | Color roles | 12 | 0 | 12 | 0 | 0 | 0 |
 | Components | 25 | 0 | 25 | 0 | 0 | 0 |
 | Layout | 12 | 3 | 9 | 0 | 0 | 0 |
-| Icons | 65 | 0 | 0 | 56 | 9 | 0 |
-| **Total** | **122** | **4** | **53** | **56** | **9** | **0** |
+| Icons | 65 | 0 | 0 | 57 | 8 | 0 |
+| **Total** | **122** | **4** | **53** | **57** | **8** | **0** |
 
 ## Suggested order
 
@@ -166,7 +166,7 @@ Built = done everywhere except the code is not used in an app yet. Generated cod
 | Text size larger | iOS | ✅ done | — n/a | ⬜ to do | `text-size-larger`: symbol (Material text_increase; SF textformat.size.larger). iOS only (DEC-21): SF textformat.size.larger (Karl: good). Android has no such icon: it uses text-size. Figma 2026-12-07: Icon/text-size-larger in ios (Icons · Components). |
 | Exit full screen | iOS | ✅ done | — n/a | ⬜ to do | `exit-full-screen`: symbol (Material close_fullscreen; SF arrow.down.right.and.arrow.up.left) Figma 2026-12-07: Icon/exit-full-screen in ios (Icons · Components). |
 | Text size | Android | ✅ done | — n/a | ⬜ to do | `text-size`: symbol (Material format_size; SF textformat.size). Android only. Material format_size (T T) replaces the shipped serif A A (Karl, 2026-11-25). Figma 2026-12-07: Icon/text-size in android (Icons · Components). |
-| Notification small icon | Android | ⬜ to do | — n/a | ⬜ to do | `notification`: decide. Per-market notification icons: the Apps team sent the shipped PNGs and SVGs traced from them (Android guide, 2026-12-07; data/source/android-notification-icons.json). The traces are references only (DEC-29); how to get clean vectors is open. PSN, SIT, SS, TIVDB and TSS ship full-color PNGs and SDUT has none (bug report). |
+| Notification small icon | Android | ⬜ to do | — n/a | 📝 written, compile-checked, not in an app yet | `notification`: shipped. Android only, per market (DEC-31, Karl 2026-12-07): the shipped notification_icon PNGs are documented and shipped as they are (77 PNGs from the Android guide, 2026-12-07; mng_apps_android_ds/icons/notification/png/). Vector: DP only, the Apps team SVG (icons/notification/vector/). The other 76 traced SVGs are not used. Measurements and bugs: docs/NOTIFICATION-ICONS.md. |
 
 ### Icons · Topics & selection
 

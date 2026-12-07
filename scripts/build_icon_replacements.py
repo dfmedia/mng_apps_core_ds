@@ -89,6 +89,9 @@ SHIPPED = {   # Karl, 2026-11-30: the DS uses the shipped artwork itself, per pl
     'tab-enewspaper': "Use the shipped iOS (tab-enews) and Android (mc_tab_icon_newspaper) icons: Patrick Carr's newspaper (Karl, 2026-11-30). "
                       "Vector: Karl's own drawing (icons/drawn/tab-enewspaper.svg, Illustrator master tab-enewspaper.ai, 2026-11-30). "
                       'iOS tab-newspaper is never shown (Apps team, 2026-11-19): not carried into the DS.',
+    'notification': 'Android only, per market (DEC-31, Karl 2026-12-07): the shipped notification_icon PNGs are documented and shipped as they are '
+                    '(77 PNGs from the Android guide, 2026-12-07; mng_apps_android_ds/icons/notification/png/). Vector: DP only, the Apps team SVG '
+                    '(icons/notification/vector/). The other 76 traced SVGs are not used. Measurements and bugs: docs/NOTIFICATION-ICONS.md.',
 }
 CONFIRMED = {   # Karl: good
     'follow-topic': 'iOS only. List: SF text.badge.plus; circle: SF plus.circle (Karl, 2026-11-30).',
@@ -101,7 +104,6 @@ CONFIRMED = {   # Karl: good
     'text-size-smaller': 'iOS only (DEC-21): SF textformat.size.smaller (Karl: good). Android has no such icon: it uses text-size.',
 }
 OTHER = {
-    'notification': 'Per-market notification icons: the Apps team sent the shipped PNGs and SVGs traced from them (Android guide, 2026-12-07; data/source/android-notification-icons.json). The traces are references only (DEC-29); how to get clean vectors is open. PSN, SIT, SS, TIVDB and TSS ship full-color PNGs and SDUT has none (bug report).',
     'skip-back-15': 'iOS only: SF gobackward.15 (Material has 5, 10 and 30 only).',
     'skip-forward-15': 'iOS only: SF goforward.15 (Material has 5, 10 and 30 only).',
     'tournament-sport': 'iOS only: SF Symbols as shipped.',
@@ -157,7 +159,7 @@ def main():
         mats = sorted({f['material'] for f in fs if f['material']} | ({MATERIAL[n]} if MATERIAL[n] else set()))
         sfs = sorted({f['sf'] for f in fs if f['sf']} | ({SF.get(MATERIAL[n]) or SF_BY_NAME.get(n)} - {None}))
         status = 'shipped' if n in SHIPPED else 'open' if n in OPEN else 'partly-redraw' if n in REDRAW and (MATERIAL[n] or any(f['material'] for f in fs)) else 'redraw' if n in REDRAW \
-            else 'decide' if n == 'notification' else 'symbol'
+            else 'symbol'
         rows.append(OrderedDict(name=n, bucket=bucket.get(n), material=mats, sf=sfs, status=status,
                                 note=SHIPPED.get(n) or OPEN.get(n) or REDRAW.get(n) or CONFIRMED.get(n) or OTHER.get(n) or '', redrawn=redraws.get(n, []), shipped_files=len(fs)))
     # copy Material SVGs: Core and core-variant names -> this repo; Android only -> Android repo; iOS only -> none (SF on iOS)
