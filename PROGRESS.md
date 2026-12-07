@@ -47,7 +47,7 @@ Item-level to-do list (every element and component from the iOS and Android styl
 | Step | Status | Notes |
 |------|--------|-------|
 | Android source received | ✅ | MNG Android Style Guide artifact, android-tribpub @ 1cfb069a6 → data/source/android-markets.json |
-| iOS + Android Figma files created | ✅ | MNG iOS Design System, MNG Android Design System (empty) |
+| iOS + Android Figma files created | ✅ | MNG iOS Design System, MNG Android Design System (created empty 2026-10-20; now hold the platform components, text styles and variables) |
 | Icons: who uses each purpose | ⏸ | Figma Icons page → **04 · Platform ownership**: 32 Core, 2 Core + variant, 25 iOS only, 2 Android only |
 | Colors: iOS vs Android per market | ⏸ | Figma Color page → **05 · iOS vs Android**: 7 Core roles, 2 aliases, 1 iOS-only, 2 Android-only; 43 markets aligned, 34 differ |
 | Decisions PLAT-01 … PLAT-10 | ⏸ | docs/PLATFORM-OWNERSHIP.md. All closed (2026-11-10): 01, 08 approved and 09 rejected → DEC-17; 04 and 10 settled by DEC-14 |
@@ -65,7 +65,7 @@ Item-level to-do list (every element and component from the iOS and Android styl
 ## Phase 3 — iOS file & iOS atoms  ⬜
 ## Phase 4 — Molecules / organisms  ⬜
 ## Phase 5 — QA & publish  ⬜
-## Phase 6 — Move platform-only items into the iOS and Android files  ⬜
+## Phase 6 — Move platform-only items into the iOS and Android files  🔄 (platform-only components are built in the platform files as they are made; icons next)
 
 ## Log
 

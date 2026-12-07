@@ -1126,11 +1126,11 @@
    "name": "Top bar",
    "owner": "core+variant",
    "figma": "done",
-   "tokens": "partial",
-   "code": "partial",
+   "tokens": "done",
+   "code": "written",
    "blocked_by": "",
-   "note": "Colors done (navbar, navtext, navicon). Android sizes answered: 56dp phone / 64dp tablet, title Roboto Medium 16sp caps (Apps team, DREAMT-4719, 2026-11-19); iOS: system bar (DREAMT-4718). Ready to build (DEC-13). Sizes documented: Core Layout · iOS vs Android › 03 Figma 2026-11-19: iOS and Android files, Components · App shell › 02, component `App shell/Top bar` (same name on both), colors bound to Core Brand theme and the platform Shell theme, sizes to the platform Components variables.",
-   "overall": "in progress"
+   "note": "Colors done (navbar, navtext, navicon). Android sizes answered: 56dp phone / 64dp tablet, title Roboto Medium 16sp caps (Apps team, DREAMT-4719, 2026-11-19); iOS: system bar (DREAMT-4718). Ready to build (DEC-13). Sizes documented: Core Layout · iOS vs Android › 03 Figma 2026-11-19: iOS and Android files, Components · App shell › 02, component `App shell/Top bar` (same name on both), colors bound to Core Brand theme and the platform Shell theme, sizes to the platform Components variables. Tokens completed 2026-12-07: remaining sizes as tokens (Android section-tab padding, breaking-news padding / divider / text margin), generated to Swift / Kotlin / XML.",
+   "overall": "built"
   },
   {
    "id": "component/section-tabs",
@@ -1139,11 +1139,11 @@
    "name": "Section tabs",
    "owner": "core+variant",
    "figma": "done",
-   "tokens": "partial",
-   "code": "partial",
+   "tokens": "done",
+   "code": "written",
    "blocked_by": "",
-   "note": "Colors done per platform (DEC-13). Android 48dp, Open Sans SemiBold 12sp (confirmed), 12dp side padding, 3dp indicator; iOS 44 pt, 15 pt between tabs, 4 pt underline (DREAMT-4718). Ready to build. Sizes documented: Core Layout · iOS vs Android › 03 Figma 2026-11-19: iOS and Android files, Components · App shell › 02, component `App shell/Section tabs` (same name on both), colors bound to Core Brand theme and the platform Shell theme, sizes to the platform Components variables.",
-   "overall": "in progress"
+   "note": "Colors done per platform (DEC-13). Android 48dp, Open Sans SemiBold 12sp (confirmed), 12dp side padding, 3dp indicator; iOS 44 pt, 15 pt between tabs, 4 pt underline (DREAMT-4718). Ready to build. Sizes documented: Core Layout · iOS vs Android › 03 Figma 2026-11-19: iOS and Android files, Components · App shell › 02, component `App shell/Section tabs` (same name on both), colors bound to Core Brand theme and the platform Shell theme, sizes to the platform Components variables. Tokens completed 2026-12-07: remaining sizes as tokens (Android section-tab padding, breaking-news padding / divider / text margin), generated to Swift / Kotlin / XML.",
+   "overall": "built"
   },
   {
    "id": "component/tab-bar",
@@ -1152,11 +1152,11 @@
    "name": "Bottom tab bar",
    "owner": "core+variant",
    "figma": "done",
-   "tokens": "partial",
-   "code": "partial",
+   "tokens": "done",
+   "code": "written",
    "blocked_by": "",
-   "note": "Colors done (tab roles + Android labels). Android 56dp, 24dp icons, Roboto Regular 10sp (Apps team, DREAMT-4719, 2026-11-19); iOS default height, system font, iOS 26 floating bar (DREAMT-4718). Ready to build. Sizes documented: Core Layout · iOS vs Android › 03 Figma 2026-11-19: iOS and Android files, Components · App shell › 02, component `App shell/Tab bar` (same name on both), colors bound to Core Brand theme and the platform Shell theme, sizes to the platform Components variables.",
-   "overall": "in progress"
+   "note": "Colors done (tab roles + Android labels). Android 56dp, 24dp icons, Roboto Regular 10sp (Apps team, DREAMT-4719, 2026-11-19); iOS default height, system font, iOS 26 floating bar (DREAMT-4718). Ready to build. Sizes documented: Core Layout · iOS vs Android › 03 Figma 2026-11-19: iOS and Android files, Components · App shell › 02, component `App shell/Tab bar` (same name on both), colors bound to Core Brand theme and the platform Shell theme, sizes to the platform Components variables. Tokens completed 2026-12-07: remaining sizes as tokens (Android section-tab padding, breaking-news padding / divider / text margin), generated to Swift / Kotlin / XML.",
+   "overall": "built"
   },
   {
    "id": "component/breaking-banner",
@@ -1165,11 +1165,11 @@
    "name": "Breaking-news banner",
    "owner": "core",
    "figma": "done",
-   "tokens": "partial",
-   "code": "partial",
+   "tokens": "done",
+   "code": "written",
    "blocked_by": "",
-   "note": "Colors done (alert, alerttext). Android: Open Sans Bold 14sp, 10dp padding, close 40dp, 2dp white line, height follows the content (Apps team and Android style guide, 2026-11-19); iOS 35 pt, Open Sans Bold 14 (DREAMT-4718). Ready to build. DSC-15/19 parked. Sizes documented: Core Layout · iOS vs Android › 03 Figma 2026-11-19: iOS and Android files, Components · App shell › 02, component `App shell/Breaking-news banner` (same name on both), colors bound to Core Brand theme and the platform Shell theme, sizes to the platform Components variables.",
-   "overall": "in progress"
+   "note": "Colors done (alert, alerttext). Android: Open Sans Bold 14sp, 10dp padding, close 40dp, 2dp white line, height follows the content (Apps team and Android style guide, 2026-11-19); iOS 35 pt, Open Sans Bold 14 (DREAMT-4718). Ready to build. DSC-15/19 parked. Sizes documented: Core Layout · iOS vs Android › 03 Figma 2026-11-19: iOS and Android files, Components · App shell › 02, component `App shell/Breaking-news banner` (same name on both), colors bound to Core Brand theme and the platform Shell theme, sizes to the platform Components variables. Tokens completed 2026-12-07: remaining sizes as tokens (Android section-tab padding, breaking-news padding / divider / text margin), generated to Swift / Kotlin / XML.",
+   "overall": "built"
   },
   {
    "id": "component/section-header",
@@ -1177,12 +1177,12 @@
    "group": "App chrome",
    "name": "Section header band",
    "owner": "ios",
-   "figma": "partial",
+   "figma": "done",
    "tokens": "done",
    "code": "written",
    "blocked_by": "",
-   "note": "Color only (header = navbar, DEC-15). Exception samples in Components · App shell, bound to the live variables",
-   "overall": "in progress"
+   "note": "Color only (header = navbar, DEC-15). Exception samples in Components · App shell, bound to the live variables 2026-12-07: iOS Components · App shell › 03, component App shell/Section header band (height, inset, header fill, navtext).",
+   "overall": "built"
   },
   {
    "id": "component/status-bar",
@@ -1190,12 +1190,12 @@
    "group": "App chrome",
    "name": "Status bar color",
    "owner": "android",
-   "figma": "partial",
+   "figma": "done",
    "tokens": "done",
    "code": "written",
    "blocked_by": "",
-   "note": "Color only (DEC-15); the system draws the bar. Android 14 and below vs 15+ built 2026-11-10 (icon style tokens, Figma samples)",
-   "overall": "in progress"
+   "note": "Color only (DEC-15); the system draws the bar. Android 14 and below vs 15+ built 2026-11-10 (icon style tokens, Figma samples) 2026-12-07: Figma done: the system draws the bar; the design system owns its color and icon style, shown in Components · App shell › 01 in both platform files.",
+   "overall": "built"
   },
   {
    "id": "component/button-primary",
@@ -1255,12 +1255,12 @@
    "group": "Buttons",
    "name": "Notification prompt buttons",
    "owner": "core+variant",
-   "figma": "partial",
-   "tokens": "partial",
-   "code": "partial",
+   "figma": "done",
+   "tokens": "done",
+   "code": "written",
    "blocked_by": "",
-   "note": "Colors and radius 5 are tokens (DEC-14). iOS 40 pt, Yes Open Sans Bold 14, No Open Sans Regular 14 underlined (DREAMT-4718). Android CUSTOMIZE Roboto Medium 14sp caps, about 40dp, full width (Apps team, DREAMT-4719, 2026-11-19). Android fill is Alerts_Enable_Button_Background per market (action in 58 of 77; Apps team, 2026-11-23). Android Figma: Alerts enable/Customize and /No thanks in Components · Controls › 03 (2026-11-25); fill token color.android-control.alerts-enable-fill (follows action, DEC-14).",
-   "overall": "in progress"
+   "note": "Colors and radius 5 are tokens (DEC-14). iOS 40 pt, Yes Open Sans Bold 14, No Open Sans Regular 14 underlined (DREAMT-4718). Android CUSTOMIZE Roboto Medium 14sp caps, about 40dp, full width (Apps team, DREAMT-4719, 2026-11-19). Android fill is Alerts_Enable_Button_Background per market (action in 58 of 77; Apps team, 2026-11-23). Android Figma: Alerts enable/Customize and /No thanks in Components · Controls › 03 (2026-11-25); fill token color.android-control.alerts-enable-fill (follows action, DEC-14). 2026-12-07: iOS Components · Controls › 04 (Push prompt Yes / No, Yes fill = Brand theme action); yes / no label colors added to Controls · iOS. Android was built 2026-11-25.",
+   "overall": "built"
   },
   {
    "id": "component/button-account-ios",
@@ -1268,12 +1268,12 @@
    "group": "Buttons",
    "name": "Manage subscription modal buttons (iOS)",
    "owner": "ios",
-   "figma": "todo",
-   "tokens": "partial",
-   "code": "partial",
+   "figma": "done",
+   "tokens": "done",
+   "code": "written",
    "blocked_by": "",
-   "note": "iOS Manage subscription modal: two 44 pt buttons, radius 8, one filled with navbar, Cancel white with a 1 pt black border (DREAMT-4718); height is a token (component.ios.modal-button.height). White on white in 7 markets (DSC-34).",
-   "overall": "in progress"
+   "note": "iOS Manage subscription modal: two 44 pt buttons, radius 8, one filled with navbar, Cancel white with a 1 pt black border (DREAMT-4718); height is a token (component.ios.modal-button.height). White on white in 7 markets (DSC-34). 2026-12-07: iOS Components · Button › 05, Button/Modal (Manage subscription / Cancel); radius and border are tokens.",
+   "overall": "built"
   },
   {
    "id": "component/button-account-android",
@@ -1283,10 +1283,10 @@
    "owner": "android",
    "figma": "done",
    "tokens": "done",
-   "code": "partial",
+   "code": "written",
    "blocked_by": "",
    "note": "Radius 10 (Open Play Store) is a token (DEC-12). Device default button style, not Material: Roboto Medium 14sp on stock Android, sentence case; Open Play Store filled App_Primary; Cancel and Delete account outlined 1dp black, radius 6; Delete account 52dp, Manage subscription at least 48dp (Apps team, 2026-11-23). Figma: Android Components · Controls › 03 (2026-11-25): Open Play Store, Outlined, Outlined/Cancel for Delete account; tokens account-button.height-delete / min-height.",
-   "overall": "in progress"
+   "overall": "built"
   },
   {
    "id": "component/button-whats-new",
@@ -1294,12 +1294,12 @@
    "group": "Buttons",
    "name": "What's New Continue button",
    "owner": "android",
-   "figma": "partial",
+   "figma": "done",
    "tokens": "done",
    "code": "written",
    "blocked_by": "",
-   "note": "Colors and radius as shipped (fill whats-new-button-color, radius component.android.whats-new-continue.radius); label Open Sans Bold 14sp (18 landscape, 25 tablet), about 50dp (Apps team, DREAMT-4719, 2026-11-19): Android Components · Button › What's New Continue; docs/GUIDE-EXTRAS.md. Fill confirmed by the Android style guide (2026-11-19)",
-   "overall": "in progress"
+   "note": "Colors and radius as shipped (fill whats-new-button-color, radius component.android.whats-new-continue.radius); label Open Sans Bold 14sp (18 landscape, 25 tablet), about 50dp (Apps team, DREAMT-4719, 2026-11-19): Android Components · Button › What's New Continue; docs/GUIDE-EXTRAS.md. Fill confirmed by the Android style guide (2026-11-19) 2026-12-07: Android Components · Button › 05, Button/What's New Continue with Phone / Landscape / Tablet sizes; padding token added.",
+   "overall": "built"
   },
   {
    "id": "component/savings-badge",
@@ -1309,10 +1309,10 @@
    "owner": "core+variant",
    "figma": "done",
    "tokens": "done",
-   "code": "partial",
+   "code": "written",
    "blocked_by": "",
    "note": "Android (Apps team, 2026-11-24, DEC-25): Roboto Bold 14sp in btn_blue (= buy in 72 of 77; BS, DP, TDP, TPD, TSAR override in their flavor), padding 15/5dp, 2dp buy border, radius 15, 50dp from the right edge: all tokens. iOS pill 110 × 30, 2 pt border, radius 13, Open Sans Bold 13 (component.ios.savings-label.*). Figma: iOS Components · Controls › 03 and Android › 02 (2026-11-24), bound to Brand theme › buy, Components · iOS / · Android sizes and the Savings label · Android text collection.",
-   "overall": "in progress"
+   "overall": "built"
   },
   {
    "id": "component/social-signin",
@@ -1320,12 +1320,12 @@
    "group": "Buttons",
    "name": "Social sign-in buttons",
    "owner": "ios",
-   "figma": "todo",
-   "tokens": "partial",
-   "code": "partial",
+   "figma": "done",
+   "tokens": "done",
+   "code": "written",
    "blocked_by": "",
-   "note": "Google radius and icon size are tokens. iOS: Newsletters login only, Apple and Google, 52 pt, radius 9, Open Sans SemiBold 18 (DREAMT-4718). Android: hidden, login is Auth0 Universal Login",
-   "overall": "in progress"
+   "note": "Google radius and icon size are tokens. iOS: Newsletters login only, Apple and Google, 52 pt, radius 9, Open Sans SemiBold 18 (DREAMT-4718). Android: hidden, login is Auth0 Universal Login 2026-12-07: iOS Components · Button › 05, Button/Sign in (Apple, Google) with the shipped icons; outline width is a token. Android has no native sign-in (Auth0), so nothing to build there.",
+   "overall": "built"
   },
   {
    "id": "component/button-states",
@@ -1398,12 +1398,12 @@
    "group": "Controls",
    "name": "Segmented control",
    "owner": "core+variant",
-   "figma": "partial",
+   "figma": "done",
    "tokens": "done",
    "code": "written",
    "blocked_by": "",
-   "note": "iOS system style, white selected on #F2F2F7, 50 pt band (DREAMT-4718). Android track #eeeeee radius 24dp, selected #ffffff (TSAR #f5f5f5), unselected text #696969, 17sp bold (Apps team, DREAMT-4719, 2026-11-19). Documented as shipped: Core Components · Controls › 01; component after the ownership review Colors are tokens (color.ios-control.segmented.*, color.android-control.segmented.*; Apps team answers).",
-   "overall": "in progress"
+   "note": "iOS system style, white selected on #F2F2F7, 50 pt band (DREAMT-4718). Android track #eeeeee radius 24dp, selected #ffffff (TSAR #f5f5f5), unselected text #696969, 17sp bold (Apps team, DREAMT-4719, 2026-11-19). Documented as shipped: Core Components · Controls › 01; component after the ownership review Colors are tokens (color.ios-control.segmented.*, color.android-control.segmented.*; Apps team answers). 2026-12-07: component Segmented control in iOS Components · Controls › 04 and Android › 04.",
+   "overall": "built"
   },
   {
    "id": "component/loading",
@@ -1411,12 +1411,12 @@
    "group": "Controls",
    "name": "Loading indicator",
    "owner": "core",
-   "figma": "partial",
+   "figma": "done",
    "tokens": "done",
    "code": "written",
    "blocked_by": "",
-   "note": "iOS large system spinner on a white card radius 12, #004e87 in 66 markets (DREAMT-4718). Android spinners and bars per screen (Apps team, DREAMT-4719, 2026-11-19); docs/REGISTRY.md. Documented as shipped: Core Components · Controls › 01; component after the ownership review iOS spinner = System color progressHUDForegroundColor (67 of 78, exceptions documented); Android spinners color.android-control.loading.* and System loading_spinner_* (Apps team answers).",
-   "overall": "in progress"
+   "note": "iOS large system spinner on a white card radius 12, #004e87 in 66 markets (DREAMT-4718). Android spinners and bars per screen (Apps team, DREAMT-4719, 2026-11-19); docs/REGISTRY.md. Documented as shipped: Core Components · Controls › 01; component after the ownership review iOS spinner = System color progressHUDForegroundColor (67 of 78, exceptions documented); Android spinners color.android-control.loading.* and System loading_spinner_* (Apps team answers). 2026-12-07: iOS Components · Controls › 04 (Loading indicator) and Android › 04 (section-front spinner, top bar, paywall spinner, web-view bar); Android loading sizes are tokens.",
+   "overall": "built"
   },
   {
    "id": "layout/grid",
@@ -1542,11 +1542,11 @@
    "name": "Elevation (Android)",
    "owner": "android",
    "figma": "done",
-   "tokens": "partial",
+   "tokens": "done",
    "code": "written",
    "blocked_by": "",
-   "note": "Android elevation tokens component.android.elevation.* (4 values, Android style guide 2026-11-19) and Figma variables Components · Android elevation/*; iOS shadows set where used (Apps team, f79fe3339), not tokens. Document as shipped (Karl, 2026-11-10: design nothing new). Figma: Core Layout · iOS vs Android › 04 (as shipped)",
-   "overall": "in progress"
+   "note": "Android elevation tokens component.android.elevation.* (4 values, Android style guide 2026-11-19) and Figma variables Components · Android elevation/*; iOS shadows set where used (Apps team, f79fe3339), not tokens. Document as shipped (Karl, 2026-11-10: design nothing new). Figma: Core Layout · iOS vs Android › 04 (as shipped) 2026-12-07: iOS shadows are tokens too (tokens/ios/shadow.tokens.json, one per place used).",
+   "overall": "built"
   },
   {
    "id": "layout/motion-ios",
@@ -1580,12 +1580,12 @@
    "group": "Other",
    "name": "Home-screen widget",
    "owner": "android",
-   "figma": "partial",
+   "figma": "done",
    "tokens": "done",
    "code": "written",
    "blocked_by": "",
-   "note": "Day colors are System colors · Android tokens (widget-*); night colors color.android-system.widget-night.* (Apps team, DREAMT-4719, 2026-11-19); size and layout documented. Android Layout · Ads, widget, eEdition › 02",
-   "overall": "in progress"
+   "note": "Day colors are System colors · Android tokens (widget-*); night colors color.android-system.widget-night.* (Apps team, DREAMT-4719, 2026-11-19); size and layout documented. Android Layout · Ads, widget, eEdition › 02 2026-12-07: Android Layout · Ads, widget, eEdition › 04, Widget Day / Night component; layout sizes are tokens.",
+   "overall": "built"
   },
   {
    "id": "component/eedition-colors",
