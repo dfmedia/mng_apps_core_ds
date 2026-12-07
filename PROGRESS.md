@@ -14,7 +14,7 @@ Item-level to-do list (every element and component from the iOS and Android styl
 
 **Decide with Karl:** notification icon vectors (traces conflict with DEC-29; options in the 2026-12-07 log line); then review docs/BUG-REPORT.md (23 items, incl. the two new notification bugs, DSC-15 and DSC-19) and send it.
 
-**Not done yet:** Core › Icons · System Comparison › 05 · Icon list rebuild (scripts/figma_icon_names.py, about 105 KB of JS: run in parts or let it be); icon export to the platform repos (Android vector drawables from Material; iOS uses SF Symbol names in code, so it needs no vector files); market home-tab marks and logos (vectors are in the iOS per-market app catalogs for 31 markets, per the iOS guide; not Karl's web Newspaper Logos file).
+**Not done yet:** Core › Icons · System Comparison › 05 · Icon list rebuild (scripts/figma_icon_names.py, about 105 KB of JS: run in parts or let it be); icon export to the platform repos (Android vector drawables from Material; iOS uses SF Symbol names in code, so it needs no vector files); market home-tab marks and logos (vectors are in the iOS per-market app catalogs for 31 markets, per the iOS guide). The iOS guide wrongly says the logos live in a Newspaper Logos file of Karl's; there is no such file, and a DREAMT-4753 comment (2026-12-07) asks the Apps team to remove that line.
 
 ## Phase 0 — Structure & setup  ✅
 
