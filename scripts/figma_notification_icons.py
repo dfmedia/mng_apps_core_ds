@@ -1,50 +1,35 @@
 #!/usr/bin/env python3
-"""Emit the Figma build for the Android notification icons (DEC-31), in parts.
+"""Emit the Figma build for the Android notification icons (DEC-31).
 
-Usage: python3 scripts/figma_notification_icons.py <part>   ->  prints JS for figma_execute in the Android file
-       (FGUeuRYhGudxo0VQdToZT9), page "Icons · Components". The number of parts goes to stderr. Part 1 rebuilds the section
-       (rule 4: only the section this script made); later parts append cards and skip markets already there, so a part
-       can be re-run safely.
+Usage: 1. Import the PNGs into the Android file (FGUeuRYhGudxo0VQdToZT9) with the figma-console assets toolset, from Karl's local
+          clone: figma_import_image {"directory": "/Users/kuschold/Github/mng_apps_android_ds/icons/notification/png",
+          "parentId": <a temporary frame on "Icons · Components" tagged mng-build=notif-import>} (50 per call; pass "offset": 50).
+       2. python3 scripts/figma_notification_icons.py  ->  prints JS for figma_execute. It reads each image hash from the imported
+          layers (named by market), builds the section and removes the temporary frame. Re-running replaces only this section
+          (rule 4).
 
 Each market gets a card: the shipped PNG on grey, and how Android shows it (the PNG as an alpha mask over white, because
 Android draws a small icon from alpha only). DP also shows its vector (the Apps team SVG, DEC-31). Data:
-data/notification-icons.json (scripts/build_notification_icons.py). PNGs are re-encoded losslessly for transfer only
-(same pixels; the shipped bytes are in mng_apps_android_ds/icons/notification/png/).
+data/notification-icons.json (scripts/build_notification_icons.py).
 """
-import base64, io, json, os, sys
-from PIL import Image
+import json, os, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 SRC = os.path.join(ROOT, 'data', 'source', 'android-notification-icons')
 PAGE = 'Icons · Components'
 SECTION = 'Notification icons (generated)'
-BUDGET = 26000   # base64 characters per call
 
 data = json.load(open(os.path.join(ROOT, 'data', 'notification-icons.json')))
 LABEL = {'mark': 'Mark', 'solid': 'Solid square', 'tile': 'White tile', 'tinted': 'Tinted background'}
 
 
-def b64(m):
-    buf = io.BytesIO()
-    Image.open(os.path.join(SRC, 'png', f'{m}.png')).save(buf, 'PNG', optimize=True)
-    return base64.b64encode(buf.getvalue()).decode()
-
-
 cards = []
 for r in data['markets']:
     svg = open(os.path.join(SRC, 'svg', f"{r['market']}.svg")).read() if r['vector'] else None
-    cards.append(dict(m=r['market'], png=b64(r['market']), kind=r['shows_as'], label=LABEL[r['shows_as']],
+    cards.append(dict(m=r['market'], png=True, kind=r['shows_as'], label=LABEL[r['shows_as']],
                       size=f"{r['width']}×{r['height']}", svg=svg))
 for k, v in data['no_icon'].items():
     cards.append(dict(m=k, png=None, kind='none', label='No icon', size='', svg=None))
-
-parts, cur, n = [], [], 0
-for c in cards:
-    s = len(c['png'] or '') + len(c['svg'] or '') + 200
-    if cur and n + s > BUDGET:
-        parts.append(cur); cur, n = [], 0
-    cur.append(c); n += s
-parts.append(cur)
 
 c = data['counts']
 TITLE = 'Notification icons (Android, per market)'
@@ -62,9 +47,18 @@ await page.loadAsync();
 await Promise.all(['Regular', 'Bold', 'SemiBold'].map(style => figma.loadFontAsync({ family: 'Open Sans', style })));
 const solid = (r, g, b) => ({ type: 'SOLID', color: { r, g, b } });
 const hex = h => solid(parseInt(h.slice(1, 3), 16) / 255, parseInt(h.slice(3, 5), 16) / 255, parseInt(h.slice(5, 7), 16) / 255);
-if (PART === 1) for (const n of page.children.filter(n => n.getPluginData('mng-build') === 'notification-icons')) n.remove();
-const prev = PART > 1 ? page.children.find(n => n.getPluginData('mng-build') === 'notification-icons') : null;
-if (PART > 1 && !prev) throw new Error('run part 1 first');
+// image hashes: from the temporary import frame, or (re-run) from the section built before
+const imp = page.children.find(n => n.getPluginData('mng-build') === 'notif-import');
+const old = page.children.find(n => n.getPluginData('mng-build') === 'notification-icons');
+const HASH = {};
+if (imp) for (const n of imp.findAll(n => 'fills' in n && Array.isArray(n.fills) && n.fills.some(f => f.type === 'IMAGE')))
+  HASH[n.name.replace(/\.png$/, '')] = n.fills.find(f => f.type === 'IMAGE').imageHash;
+else if (old) for (const n of old.findAll(n => n.name === 'notification_icon.png'))
+  HASH[n.parent.parent.parent.parent.getPluginData('market')] = n.fills[0].imageHash;
+const miss = CARDS.filter(c => c.png && !HASH[c.m]).map(c => c.m);
+if (miss.length) throw new Error('not imported (run figma_import_image first): ' + miss.join(', '));
+for (const n of page.children.filter(n => n.getPluginData('mng-build') === 'notification-icons')) n.remove();
+const prev = null;
 function text(chars, size, style = 'Regular', color = '#1a1a1a') {
   const t = figma.createText(); t.fontName = { family: 'Open Sans', style }; t.fontSize = size; t.characters = String(chars);
   t.fills = [hex(color)]; return t;
@@ -107,7 +101,7 @@ for (const c of CARDS) {
   const row = figma.createFrame(); row.name = 'tiles'; row.layoutMode = 'HORIZONTAL'; row.itemSpacing = 8; row.fills = [];
   row.primaryAxisSizingMode = 'AUTO'; row.counterAxisSizingMode = 'AUTO';
   if (c.png) {
-    const hash = figma.createImage(figma.base64Decode(c.png)).hash;
+    const hash = HASH[c.m];
     const a = tileFrame('png', '#808080');
     const r1 = figma.createRectangle(); r1.name = 'notification_icon.png'; r1.resize(72, 72);
     r1.fills = [{ type: 'IMAGE', imageHash: hash, scaleMode: 'FIT' }]; a.appendChild(r1);
@@ -138,12 +132,10 @@ if (!prev) {
   const bottom = others.length ? Math.max(...others.map(n => n.y + n.height)) : 0;
   page.appendChild(sec); sec.x = 0; sec.y = bottom + 200;
 }
-return { section: sec.id, part: PART, made, cards: grid.children.length };
+if (imp) imp.remove();
+return { section: sec.id, made, cards: grid.children.length };
 """
 
 if __name__ == '__main__':
-    part = int(sys.argv[1])
-    sys.stderr.write(f'{len(parts)} parts\n')
-    cards_js = json.dumps([{k: v for k, v in c.items()} for c in parts[part - 1]], separators=(',', ':'))
     print('const PAGE_NAME = ' + json.dumps(PAGE) + '; const SECTION = ' + json.dumps(SECTION) + '; const TITLE = ' + json.dumps(TITLE)
-          + '; const INTRO = ' + json.dumps(INTRO) + f'; const PART = {part}; const CARDS = ' + cards_js + ';\n' + BUILD)
+          + '; const INTRO = ' + json.dumps(INTRO) + '; const CARDS = ' + json.dumps(cards, separators=(',', ':')) + ';\n' + BUILD)

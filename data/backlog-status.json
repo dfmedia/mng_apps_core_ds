@@ -448,183 +448,228 @@
   },
   "icon/search": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/search in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/search in android, ios (Icons · Components). Android: @drawable/mng_ic_search (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/settings": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/settings in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/settings in android, ios (Icons · Components). Android: @drawable/mng_ic_settings (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/share": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/share in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/share in android, ios (Icons · Components). Android: @drawable/mng_ic_share (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/save-not-saved": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/save in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/save in android, ios (Icons · Components). Android: @drawable/mng_ic_bookmark (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/saved": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/saved in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/saved in android, ios (Icons · Components). Android: @drawable/mng_ic_bookmark (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/home-tab": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/tab-home in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/tab-home in android, ios (Icons · Components). Android: @drawable/mng_ic_home (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/sections-menu": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/menu in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/menu in android, ios (Icons · Components). Android: @drawable/mng_ic_menu (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/alerts-tab": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/tab-alerts in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/tab-alerts in android, ios (Icons · Components). Android: @drawable/mng_ic_notifications (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/enewspaper-tab": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/tab-enewspaper in core (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/tab-enewspaper in core (Icons · Components). Android: @drawable/mng_ic_tab_enewspaper (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/games-tab": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/tab-games in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/tab-games in android, ios (Icons · Components). Android: @drawable/mng_ic_extension (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/expand-show-more": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/expand in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/expand in android, ios (Icons · Components). Android: @drawable/mng_ic_keyboard_arrow_up (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/collapse-show-less": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/collapse in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/collapse in android, ios (Icons · Components). Android: @drawable/mng_ic_keyboard_arrow_down (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/back": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/back in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/back in android, ios (Icons · Components). Android: @drawable/mng_ic_chevron_left (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/forward-disclosure": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/forward in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/forward in android, ios (Icons · Components). Android: @drawable/mng_ic_arrow_circle_right_fill (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/close": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/close in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/close in android, ios (Icons · Components). Android: @drawable/mng_ic_cancel_fill (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/close-circle": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/close-circle in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/close-circle in android, ios (Icons · Components). Android: @drawable/mng_ic_cancel_fill (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/account": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/account in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/account in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/warning": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/warning in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/warning in android, ios (Icons · Components). Android: @drawable/mng_ic_warning_fill (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/email": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/email in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/email in android, ios (Icons · Components). Android: @drawable/mng_ic_mail_fill (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/refresh": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/refresh in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/refresh in android, ios (Icons · Components). Android: @drawable/mng_ic_refresh (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/filter": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/filter in core (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/filter in core (Icons · Components). Android: @drawable/mng_ic_filter (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/text-size-smaller": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/text-size-smaller in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/text-size-smaller in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/text-size-larger": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/text-size-larger in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/text-size-larger in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/follow-topic": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/follow-topic in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/follow-topic in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/unfollow-topic": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/unfollow-topic in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/unfollow-topic in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/checked": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/checked in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/checked in android, ios (Icons · Components). Android: @drawable/mng_ic_check (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/unchecked": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/unchecked in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/unchecked in android, ios (Icons · Components). Android: @drawable/mng_ic_radio_button_unchecked (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/continue": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/continue in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/continue in android, ios (Icons · Components). Android: @drawable/mng_ic_arrow_circle_right_fill (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/expand-page": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/enews-expand-page in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/enews-expand-page in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/fit-to-screen": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/enews-fit-to-screen in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/enews-fit-to-screen in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/previous-page": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/enews-previous-page in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/enews-previous-page in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/next-page": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/enews-next-page in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/enews-next-page in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/play": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/play in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/play in android, ios (Icons · Components). Android: @drawable/mng_ic_play_arrow_fill (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/pause": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/pause in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/pause in android, ios (Icons · Components). Android: @drawable/mng_ic_pause_fill (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/skip-back-15-s": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/skip-back-15 in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/skip-back-15 in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/skip-forward-15-s": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/skip-forward-15 in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/skip-forward-15 in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/rewind": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/skip-back-15 in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/skip-back-15 in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/fast-forward": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/skip-forward-15 in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/skip-forward-15 in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/tournament-sport-symbols-6": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/tournament-sport in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/tournament-sport in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/rating-star-empty": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/rating-star-empty in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/rating-star-empty in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/rating-star-half": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/rating-star-half in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/rating-star-half in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/rating-star-full": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/rating-star-full in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/rating-star-full in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/like-favorite": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/like in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/like in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/repost": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/repost in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/repost in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/verified": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/verified in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/verified in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/facebook": {
    "figma": "done",
@@ -644,35 +689,43 @@
   },
   "icon/exit-full-screen": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/exit-full-screen in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/exit-full-screen in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/player-error": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/player-error in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/player-error in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/coach-mark-arrow": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/enews-coach-arrow in ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/enews-coach-arrow in ios (Icons · Components).",
+   "code": "na"
   },
   "icon/text-size": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/text-size in android (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/text-size in android (Icons · Components). Android: @drawable/mng_ic_format_size (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/skip-back-10-s": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/skip-back-10 in android (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/skip-back-10 in android (Icons · Components). Android: @drawable/mng_ic_replay_10 (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/skip-forward-10-s": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/skip-forward-10 in android (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/skip-forward-10 in android (Icons · Components). Android: @drawable/mng_ic_forward_10 (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/save-star-special-sections": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/saved in android, ios (Icons · Components)."
+   "note": "Figma 2026-12-07: Icon/saved in android, ios (Icons · Components). Android: @drawable/mng_ic_bookmark (icons/res/drawable); iOS: SF Symbol name in code.",
+   "code": "written"
   },
   "icon/notification-small-icon": {
-   "figma": "todo",
-   "code": "written"
+   "figma": "done",
+   "code": "written",
+   "note": "Figma 2026-12-07: Android Icons · Components › Notification icons (77 PNGs + DP vector)."
   }
  },
  "next": [
