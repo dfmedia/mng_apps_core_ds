@@ -12,7 +12,7 @@ Item-level to-do list (every element and component from the iOS and Android styl
 
 **Apps team (DREAMT-4753, In Progress):** 1.1 gif-play, 1.2 menu-line, 1.4 embed-3d still open. Comment 2026-12-07 asks them to remove the iOS guide line about a "Newspaper Logos" file of Karl's (no such file). Style guides last seen: iOS 1796230926-c79f, Android 1796671285-cfd0.
 
-**Next:** review docs/BUG-REPORT.md (26 items) with Karl and send it; candidate to add: the TRR lettermark sits small in the lower left of its frame.
+**Next:** review docs/BUG-REPORT.md (26 items) with Karl and send it.
 
 **Not done:** brand marks with no vector (Apple, Google, YouTube, Vimeo, 1Password, Outbrain); For You tab is shipped PNG only; brand-mark drawables for Android (author_contact_* SVGs ship in the app already).
 
