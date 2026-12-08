@@ -107,6 +107,7 @@ docs/IMPROVEMENTS.md              proposed app changes (contrast, merges…)
 docs/ICON-NAMES.md                generated: one icon name per purpose, with what each app ships (DEC-17)
 docs/ICON-SOURCES.md              generated: every style-guide image, its icon name and how we get its vector (DEC-26)
 docs/MARKET-ARTWORK.md            generated: market home-tab marks and logos as shipped, per market (DEC-32)
+docs/BRAND-MARKS.md               generated: brand marks and the For You tab as shipped (DEC-34)
 docs/NOTIFICATION-ICONS.md        generated: Android notification icons as shipped, and how each shows (DEC-31)
 docs/ICON-REPLACEMENTS.md         generated: the Material Symbol and SF Symbol that replace each shipped icon (DEC-29)
 icons/material/                   Material Symbols SVGs for Core icon names (Apache-2.0, generated)
@@ -144,6 +145,8 @@ python3 scripts/redraw_icons.py [--preview FILE]   # DEC-29: clean redraws on th
 python3 scripts/build_android_drawables.py   # DEC-29 export: Android vector drawables (Material Symbols + Core custom vectors) → ../mng_apps_android_ds/icons/res/drawable/ (linked by the compile check); after build_icon_replacements.py
 python3 scripts/build_market_artwork.py [--import DIR]   # DEC-32: market home-tab marks and logos as shipped → data/market-artwork.json, docs/MARKET-ARTWORK.md; --import copies Karl's downloads into ../mng_apps_ios_ds/assets/markets, icons/home-tab and ../mng_apps_android_ds/icons/home-tab
 python3 scripts/figma_market_artwork.py [previews DIR]   # DEC-32: preview PNGs for import, then prints JS for Core Brand · Market marks and logos › 01
+python3 scripts/build_brand_marks.py   # DEC-34: brand marks (shipped vector, else shipped PNG) and the For You tab (shipped PNGs) → data/brand-marks.json, docs/BRAND-MARKS.md, ../mng_apps_ios_ds/icons/brand + icons/tab-for-you, ../mng_apps_android_ds @drawable/mng_brand_* + icons/tab-for-you (needs downloads/style-guides/)
+python3 scripts/figma_brand_marks.py ios|android   # DEC-34: prints JS for <platform> Icons · Components › Shipped PNG icons (import the PNGs first: see the script)
 python3 scripts/build_notification_icons.py   # DEC-31: Android notification icons as shipped (77 PNGs + DP vector) → data/notification-icons.json, docs/NOTIFICATION-ICONS.md, ../mng_apps_android_ds/icons/notification/
 python3 scripts/figma_notification_icons.py   # DEC-31: prints JS for Android Icons · Components › Notification icons (import the PNGs first: see the script)
 python3 scripts/build_icon_names.py   # DEC-17: combined icon name list as shipped (data/icon-names.json, docs/ICON-NAMES.md); after icon_platform_map.py

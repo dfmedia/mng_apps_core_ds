@@ -673,19 +673,23 @@
   },
   "icon/facebook": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/brand-facebook in core (Icons · Components)."
+   "code": "written",
+   "note": "Figma 2026-12-07: Icon/brand-facebook in core (Icons · Components). Code 2026-12-08 (DEC-34): shipped vector, iOS mng_apps_ios_ds/icons/brand/ (SVG), Android @drawable/mng_brand_facebook (docs/BRAND-MARKS.md)."
   },
   "icon/x-twitter": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/brand-x in core (Icons · Components)."
+   "code": "written",
+   "note": "Figma 2026-12-07: Icon/brand-x in core (Icons · Components). Code 2026-12-08 (DEC-34): shipped vector, iOS mng_apps_ios_ds/icons/brand/ (SVG), Android @drawable/mng_brand_x (docs/BRAND-MARKS.md)."
   },
   "icon/bluesky": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/brand-bluesky in core (Icons · Components)."
+   "code": "written",
+   "note": "Figma 2026-12-07: Icon/brand-bluesky in core (Icons · Components). Code 2026-12-08 (DEC-34): shipped vector, iOS mng_apps_ios_ds/icons/brand/ (SVG), Android @drawable/mng_brand_bluesky (docs/BRAND-MARKS.md)."
   },
   "icon/instagram": {
    "figma": "done",
-   "note": "Figma 2026-12-07: Icon/brand-instagram in core (Icons · Components)."
+   "code": "written",
+   "note": "Figma 2026-12-07: Icon/brand-instagram in core (Icons · Components). Code 2026-12-08 (DEC-34): shipped vector, iOS mng_apps_ios_ds/icons/brand/ (SVG), Android @drawable/mng_brand_instagram (docs/BRAND-MARKS.md)."
   },
   "icon/exit-full-screen": {
    "figma": "done",
@@ -726,10 +730,44 @@
    "figma": "done",
    "code": "written",
    "note": "Figma 2026-12-07: Android Icons · Components › Notification icons (77 PNGs + DP vector)."
+  },
+  "icon/apple": {
+   "figma": "done",
+   "code": "written",
+   "note": "DEC-34 (2026-12-08): no vector master, ships as the shipped iOS PNG AppleIcon.png: mng_apps_ios_ds/icons/brand/; Figma iOS Icons · Components › Shipped PNG icons (docs/BRAND-MARKS.md)."
+  },
+  "icon/google": {
+   "figma": "done",
+   "code": "written",
+   "note": "DEC-34 (2026-12-08): no vector master, ships as the shipped iOS PNG GoogleIcon.png: mng_apps_ios_ds/icons/brand/; Figma iOS Icons · Components › Shipped PNG icons (docs/BRAND-MARKS.md)."
+  },
+  "icon/youtube": {
+   "figma": "done",
+   "code": "written",
+   "note": "DEC-34 (2026-12-08): no vector master, ships as the shipped iOS PNG youtube-logo.png: mng_apps_ios_ds/icons/brand/; Figma iOS Icons · Components › Shipped PNG icons (docs/BRAND-MARKS.md)."
+  },
+  "icon/vimeo": {
+   "figma": "done",
+   "code": "written",
+   "note": "DEC-34 (2026-12-08): no vector master, ships as the shipped iOS PNG vimeo-logo.png: mng_apps_ios_ds/icons/brand/; Figma iOS Icons · Components › Shipped PNG icons (docs/BRAND-MARKS.md)."
+  },
+  "icon/1password": {
+   "figma": "done",
+   "code": "written",
+   "note": "DEC-34 (2026-12-08): no vector master, ships as the shipped iOS PNG paywall-1password.png: mng_apps_ios_ds/icons/brand/; Figma iOS Icons · Components › Shipped PNG icons (docs/BRAND-MARKS.md)."
+  },
+  "icon/outbrain": {
+   "figma": "done",
+   "code": "written",
+   "note": "DEC-34 (2026-12-08): no vector master, ships as the shipped iOS PNG outbrainLogo.png: mng_apps_ios_ds/icons/brand/; Figma iOS Icons · Components › Shipped PNG icons (docs/BRAND-MARKS.md)."
+  },
+  "icon/for-you-your-news-tab": {
+   "figma": "done",
+   "code": "written",
+   "note": "DEC-34 (2026-12-08): ships as the shipped PNGs (no vector master; not the eNewspaper vector): iOS mng_apps_ios_ds/icons/tab-for-you/ (14 files incl. per-market YourNews-*), Android mng_apps_android_ds/icons/tab-for-you/mc_tab_icon_for_you.png; Figma iOS and Android Icons · Components › Shipped PNG icons."
   }
  },
  "next": [
-  "Bug report: review docs/BUG-REPORT.md with Karl (25 items) and send it",
-  "Apps team: DREAMT-4753 1.1, 1.2, 1.4"
+  "Apps team: DREAMT-4753 1.1, 1.2, 1.4 (then update the three design systems and refresh the bug report Google Doc)"
  ]
 }

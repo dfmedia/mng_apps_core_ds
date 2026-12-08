@@ -1,0 +1,400 @@
+{
+ "generated_by": "scripts/build_brand_marks.py",
+ "decision": "DEC-34",
+ "source": {
+  "ios": "MNG iOS Style Guide (claude.ai/artifact/V364juyHFU3STfVZ6EgjMc), Files \u203a assets",
+  "android": "MNG Android Style Guide (claude.ai/artifact/5MyLP13QSt52WGRgXW35ZJ), Files \u203a assets",
+  "downloaded": "2026-11-25"
+ },
+ "marks": [
+  {
+   "name": "brand-apple",
+   "owner": "iOS only",
+   "ios": [
+    {
+     "file": "AppleIcon.png",
+     "format": "png",
+     "size": "36x42",
+     "ink": [
+      "#FFFFFF"
+     ],
+     "path": "mng_apps_ios_ds/icons/brand/AppleIcon.png",
+     "from": "ios/General/AppleIcon.png"
+    }
+   ],
+   "android": [],
+   "ios_kind": "png",
+   "android_kind": null
+  },
+  {
+   "name": "brand-google",
+   "owner": "Core",
+   "ios": [
+    {
+     "file": "GoogleIcon.png",
+     "format": "png",
+     "size": "114x114",
+     "ink": [
+      "#FFFFFF"
+     ],
+     "path": "mng_apps_ios_ds/icons/brand/GoogleIcon.png",
+     "from": "ios/General/GoogleIcon.png"
+    }
+   ],
+   "android": [],
+   "ios_kind": "png",
+   "android_kind": null
+  },
+  {
+   "name": "brand-facebook",
+   "owner": "Core",
+   "ios": [
+    {
+     "file": "AuthorContactFacebook.svg",
+     "format": "svg",
+     "size": "0 0 320 512",
+     "ink": [],
+     "path": "mng_apps_ios_ds/icons/brand/AuthorContactFacebook.svg",
+     "from": "ios/Author Profile/AuthorContactFacebook.svg"
+    }
+   ],
+   "android": [
+    {
+     "file": "author_contact_facebook.svg",
+     "format": "vector drawable",
+     "size": "0 0 320 512",
+     "ink": [
+      "#000000"
+     ],
+     "path": "@drawable/mng_brand_facebook",
+     "from": "android/Social/author_contact_facebook.svg"
+    }
+   ],
+   "ios_kind": "vector",
+   "android_kind": "vector"
+  },
+  {
+   "name": "brand-x",
+   "owner": "Core",
+   "ios": [
+    {
+     "file": "AuthorContactX.svg",
+     "format": "svg",
+     "size": "0 0 1200 1227",
+     "ink": [],
+     "path": "mng_apps_ios_ds/icons/brand/AuthorContactX.svg",
+     "from": "ios/Author Profile/AuthorContactX.svg"
+    }
+   ],
+   "android": [
+    {
+     "file": "author_contact_x.svg",
+     "format": "vector drawable",
+     "size": "0 0 1200 1227",
+     "ink": [
+      "#000000"
+     ],
+     "path": "@drawable/mng_brand_x",
+     "from": "android/Social/author_contact_x.svg"
+    }
+   ],
+   "ios_kind": "vector",
+   "android_kind": "vector"
+  },
+  {
+   "name": "brand-bluesky",
+   "owner": "Core",
+   "ios": [
+    {
+     "file": "AuthorContactBluesky.svg",
+     "format": "svg",
+     "size": "0 0 568 501",
+     "ink": [],
+     "path": "mng_apps_ios_ds/icons/brand/AuthorContactBluesky.svg",
+     "from": "ios/Author Profile/AuthorContactBluesky.svg"
+    }
+   ],
+   "android": [
+    {
+     "file": "author_contact_bluesky.svg",
+     "format": "vector drawable",
+     "size": "0 0 568 501",
+     "ink": [
+      "#000000"
+     ],
+     "path": "@drawable/mng_brand_bluesky",
+     "from": "android/Social/author_contact_bluesky.svg"
+    }
+   ],
+   "ios_kind": "vector",
+   "android_kind": "vector"
+  },
+  {
+   "name": "brand-instagram",
+   "owner": "Core",
+   "ios": [
+    {
+     "file": "AuthorContactInstagram.svg",
+     "format": "svg",
+     "size": "0 0 448 512",
+     "ink": [],
+     "path": "mng_apps_ios_ds/icons/brand/AuthorContactInstagram.svg",
+     "from": "ios/Author Profile/AuthorContactInstagram.svg"
+    }
+   ],
+   "android": [
+    {
+     "file": "author_contact_instagram.svg",
+     "format": "vector drawable",
+     "size": "0 0 448 512",
+     "ink": [
+      "#000000"
+     ],
+     "path": "@drawable/mng_brand_instagram",
+     "from": "android/Social/author_contact_instagram.svg"
+    }
+   ],
+   "ios_kind": "vector",
+   "android_kind": "vector"
+  },
+  {
+   "name": "brand-youtube",
+   "owner": "iOS only",
+   "ios": [
+    {
+     "file": "youtube-logo.png",
+     "format": "png",
+     "size": "266x60",
+     "ink": [
+      "#FFFFFF"
+     ],
+     "path": "mng_apps_ios_ds/icons/brand/youtube-logo.png",
+     "from": "ios/PostKit/youtube-logo.png"
+    }
+   ],
+   "android": [],
+   "ios_kind": "png",
+   "android_kind": null
+  },
+  {
+   "name": "brand-vimeo",
+   "owner": "iOS only",
+   "ios": [
+    {
+     "file": "vimeo-logo.png",
+     "format": "png",
+     "size": "56x60",
+     "ink": [
+      "#FFFFFF"
+     ],
+     "path": "mng_apps_ios_ds/icons/brand/vimeo-logo.png",
+     "from": "ios/PostKit/vimeo-logo.png"
+    }
+   ],
+   "android": [],
+   "ios_kind": "png",
+   "android_kind": null
+  },
+  {
+   "name": "brand-1password",
+   "owner": "iOS only",
+   "ios": [
+    {
+     "file": "paywall-1password.png",
+     "format": "png",
+     "size": "81x81",
+     "ink": [
+      "#1A1919"
+     ],
+     "path": "mng_apps_ios_ds/icons/brand/paywall-1password.png",
+     "from": "ios/Paywall/paywall-1password.png"
+    }
+   ],
+   "android": [],
+   "ios_kind": "png",
+   "android_kind": null
+  },
+  {
+   "name": "brand-outbrain",
+   "owner": "iOS only",
+   "ios": [
+    {
+     "file": "outbrainLogo.png",
+     "format": "png",
+     "size": "1204x180",
+     "ink": [
+      "#E6782B",
+      "#37A5BB"
+     ],
+     "path": "mng_apps_ios_ds/icons/brand/outbrainLogo.png",
+     "from": "ios/Ads/outbrainLogo.png"
+    }
+   ],
+   "android": [],
+   "ios_kind": "png",
+   "android_kind": null
+  },
+  {
+   "name": "tab-for-you",
+   "owner": "Core",
+   "ios": [
+    {
+     "file": "For-You-2.png",
+     "format": "png",
+     "size": "22x20",
+     "ink": [
+      "#FFFFFF"
+     ],
+     "path": "mng_apps_ios_ds/icons/tab-for-you/For-You-2.png",
+     "from": "ios/Tab Bar/For-You-2.png"
+    },
+    {
+     "file": "For-You.png",
+     "format": "png",
+     "size": "66x60",
+     "ink": [
+      "#FFFFFF"
+     ],
+     "path": "mng_apps_ios_ds/icons/tab-for-you/For-You.png",
+     "from": "ios/Tab Bar/For-You.png"
+    },
+    {
+     "file": "tab-foryou.png",
+     "format": "png",
+     "size": "66x60",
+     "ink": [
+      "#000000"
+     ],
+     "path": "mng_apps_ios_ds/icons/tab-for-you/tab-foryou.png",
+     "from": "ios/Tab Bar/tab-foryou.png"
+    },
+    {
+     "file": "YourNews-Black.png",
+     "format": "png",
+     "size": "63x60",
+     "ink": [
+      "#000000"
+     ],
+     "path": "mng_apps_ios_ds/icons/tab-for-you/YourNews-Black.png",
+     "from": "ios/Tab bar Your_news icons/YourNews-Black.png"
+    },
+    {
+     "file": "YourNews-BS.png",
+     "format": "png",
+     "size": "63x60",
+     "ink": [
+      "#DAA520"
+     ],
+     "path": "mng_apps_ios_ds/icons/tab-for-you/YourNews-BS.png",
+     "from": "ios/Tab bar Your_news icons/YourNews-BS.png"
+    },
+    {
+     "file": "YourNews-CT-Selected.png",
+     "format": "png",
+     "size": "63x60",
+     "ink": [
+      "#9DD1F6"
+     ],
+     "path": "mng_apps_ios_ds/icons/tab-for-you/YourNews-CT-Selected.png",
+     "from": "ios/Tab bar Your_news icons/YourNews-CT-Selected.png"
+    },
+    {
+     "file": "YourNews-DP.png",
+     "format": "png",
+     "size": "63x60",
+     "ink": [
+      "#3674A9"
+     ],
+     "path": "mng_apps_ios_ds/icons/tab-for-you/YourNews-DP.png",
+     "from": "ios/Tab bar Your_news icons/YourNews-DP.png"
+    },
+    {
+     "file": "YourNews-Hart.png",
+     "format": "png",
+     "size": "63x60",
+     "ink": [
+      "#4FA8D1",
+      "#50A9D1"
+     ],
+     "path": "mng_apps_ios_ds/icons/tab-for-you/YourNews-Hart.png",
+     "from": "ios/Tab bar Your_news icons/YourNews-Hart.png"
+    },
+    {
+     "file": "YourNews-MC.png",
+     "format": "png",
+     "size": "63x60",
+     "ink": [
+      "#539CC4"
+     ],
+     "path": "mng_apps_ios_ds/icons/tab-for-you/YourNews-MC.png",
+     "from": "ios/Tab bar Your_news icons/YourNews-MC.png"
+    },
+    {
+     "file": "YourNews-NYDN.png",
+     "format": "png",
+     "size": "63x60",
+     "ink": [
+      "#4492E0"
+     ],
+     "path": "mng_apps_ios_ds/icons/tab-for-you/YourNews-NYDN.png",
+     "from": "ios/Tab bar Your_news icons/YourNews-NYDN.png"
+    },
+    {
+     "file": "YourNews-OS.png",
+     "format": "png",
+     "size": "63x60",
+     "ink": [
+      "#15919D"
+     ],
+     "path": "mng_apps_ios_ds/icons/tab-for-you/YourNews-OS.png",
+     "from": "ios/Tab bar Your_news icons/YourNews-OS.png"
+    },
+    {
+     "file": "YourNews-SS.png",
+     "format": "png",
+     "size": "63x60",
+     "ink": [
+      "#761113"
+     ],
+     "path": "mng_apps_ios_ds/icons/tab-for-you/YourNews-SS.png",
+     "from": "ios/Tab bar Your_news icons/YourNews-SS.png"
+    },
+    {
+     "file": "YourNews-VP.png",
+     "format": "png",
+     "size": "63x60",
+     "ink": [
+      "#005F7E",
+      "#00607F"
+     ],
+     "path": "mng_apps_ios_ds/icons/tab-for-you/YourNews-VP.png",
+     "from": "ios/Tab bar Your_news icons/YourNews-VP.png"
+    },
+    {
+     "file": "YourNews-White.png",
+     "format": "png",
+     "size": "63x60",
+     "ink": [
+      "#FFFFFF"
+     ],
+     "path": "mng_apps_ios_ds/icons/tab-for-you/YourNews-White.png",
+     "from": "ios/Tab bar Your_news icons/YourNews-White.png"
+    }
+   ],
+   "android": [
+    {
+     "file": "mc_tab_icon_for_you.png",
+     "format": "png",
+     "size": "108x100",
+     "ink": [
+      "#FFFFFF"
+     ],
+     "path": "mng_apps_android_ds/icons/tab-for-you/mc_tab_icon_for_you.png",
+     "from": "android/Bottom nav/mc_tab_icon_for_you.png"
+    }
+   ],
+   "ios_kind": "png",
+   "android_kind": "png"
+  }
+ ]
+}

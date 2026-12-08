@@ -525,9 +525,18 @@ All 77 markets differ (Android `#cf000e` everywhere). By DEC-03 the Core value i
 - **Follow-up (Karl, 2026-12-08):** "I'd prefer SVGs if we have them … if we don't already have an SVG made, keep the PNGs." So: the delivered iOS SVGs stay (main logo + lettermark in 31 markets, checked: clean vector drawings, not traces); every other market keeps its shipped PNG. The Illustrator masters in Downloads are not converted. Possible bug for the review: the TRR lettermark R sits small in the lower left of its frame.
 - **TRR lettermark (Karl, 2026-12-08):** fine as it ships (the small R in the lower left of its frame); not a bug.
 
-## DEC-33 · Bug report: ADA items first; shared as a Google Doc (2026-12-08)
+## DEC-33 · Bug report: ADA items first; a Google Doc linked in the design systems (2026-12-08)
 
 - **Rule:** every item in the bug report stays. Accessibility (ADA) failures (WCAG 2.1 AA 1.4.3 text contrast, 1.4.11 graphics contrast, marks that can't be seen, 1.4.4 text size) get their own top priority, **ADA**, above High, and come first in each section (iOS, Android, Both apps).
 - **Changed:** `scripts/build_bug_report.py` (ADA tier and sort), `docs/BUG-REPORT.md` (11 ADA: iOS 5, Android 4, both 2; 26 items in all).
-- **Shared:** a Google Doc snapshot made from `docs/BUG-REPORT.md`: https://docs.google.com/document/d/1Pl-U1vZNHfCaq6mc-qQ9DHUowqq86FEeT13ix_FmSf8/edit . The repo file stays the source; when items change, regenerate and refresh the doc. Linked at the top of the Core Figma file (Cover page, a banner above the cover frame).
-- **Not in Jira:** don't add the doc link to DREAMT-4718 or DREAMT-4719 (Karl, 2026-12-08).
+- **Shared:** a Google Doc snapshot made from `docs/BUG-REPORT.md`: https://docs.google.com/document/d/1Pl-U1vZNHfCaq6mc-qQ9DHUowqq86FEeT13ix_FmSf8/edit . The repo file stays the source; when items change, regenerate and refresh the doc. Linked at the top of all three Figma files (a banner above the first page's content: Core Cover, iOS and Android Components · Button), in the Claude project (references/links.md) and in the three repo READMEs.
+- **Not sent:** the report is not sent to the Apps team and the link is not added to DREAMT-4718 or DREAMT-4719 (Karl, 2026-12-08). Refresh the doc when the Apps team answers change it.
+
+## DEC-34 · Brand marks and the For You tab: shipped vector where there is one, else the shipped PNG (2026-12-08)
+
+- **Rule (Karl):** a brand mark that ships as a vector ships as that vector; one with no vector ships as the PNG the app ships, as is. The For You tab ships as its shipped PNGs (it is not the eNewspaper vector; Karl corrected this, 2026-12-08).
+- **Vectors:** Facebook, X, Bluesky, Instagram (the author-contact SVGs both apps ship): iOS `mng_apps_ios_ds/icons/brand/AuthorContact*.svg`, Android `@drawable/mng_brand_*` (vector drawables, black, tint in the app; linked by the compile check). Figma: Core Icons · Components (built 2026-12-07).
+- **PNGs (only iOS ships them):** Apple `AppleIcon.png`, Google `GoogleIcon.png`, YouTube `youtube-logo.png`, Vimeo `vimeo-logo.png`, 1Password `paywall-1password.png`, Outbrain `outbrainLogo.png` → `mng_apps_ios_ds/icons/brand/`. Figma: iOS Icons · Components › Shipped PNG icons (shown at a third of the pixel size, @3x).
+- **For You:** iOS 14 PNGs (tab-foryou, For-You, For-You-2 and the per-market YourNews-* colors) → `mng_apps_ios_ds/icons/tab-for-you/`; Android `mc_tab_icon_for_you.png` → `mng_apps_android_ds/icons/tab-for-you/`. Figma: iOS and Android Icons · Components › Shipped PNG icons (iOS 22×20 pt; Android 24 dp tall).
+- **Not included:** Android's Apple, Google, Facebook and X button images: they are whole buttons (the social sign-in component, DEC-26), not marks.
+- **Files:** `scripts/build_brand_marks.py` → `data/brand-marks.json`, `docs/BRAND-MARKS.md`; `scripts/figma_brand_marks.py ios|android`.

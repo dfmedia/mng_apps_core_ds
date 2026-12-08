@@ -1,5 +1,7 @@
 # MNG Apps Core Design System
 
+**Bug report:** [MNG Apps Bug Report](https://docs.google.com/document/d/1Pl-U1vZNHfCaq6mc-qQ9DHUowqq86FEeT13ix_FmSf8/edit) (Google Doc: production bugs found while building the design systems, accessibility items first; source: [docs/BUG-REPORT.md](https://github.com/dfmedia/mng_apps_core_ds/blob/main/docs/BUG-REPORT.md)).
+
 The design system for MNG's native news apps. One **Core** system (tokens, icons, platform-neutral atoms) that feeds two platform systems, **iOS** and **Android**. Project instructions: [CLAUDE.md](CLAUDE.md). Platform repos: [mng_apps_ios_ds](https://github.com/dfmedia/mng_apps_ios_ds), [mng_apps_android_ds](https://github.com/dfmedia/mng_apps_android_ds).
 
 This project is **completely separate from the MNG Web Design System**. It does not use the web IcoMoon icon set, web tokens or web components.

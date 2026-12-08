@@ -16,13 +16,12 @@ Built = done everywhere except the code is not used in an app yet. Generated cod
 | Color roles | 12 | 0 | 12 | 0 | 0 | 0 |
 | Components | 26 | 0 | 26 | 0 | 0 | 0 |
 | Layout | 12 | 3 | 9 | 0 | 0 | 0 |
-| Icons | 65 | 23 | 30 | 4 | 8 | 0 |
-| **Total** | **123** | **27** | **84** | **4** | **8** | **0** |
+| Icons | 65 | 23 | 41 | 0 | 1 | 0 |
+| **Total** | **123** | **27** | **95** | **0** | **1** | **0** |
 
 ## Suggested order
 
-1. Bug report: review docs/BUG-REPORT.md with Karl (25 items) and send it
-2. Apps team: DREAMT-4753 1.1, 1.2, 1.4
+1. Apps team: DREAMT-4753 1.1, 1.2, 1.4 (then update the three design systems and refresh the bug report Google Doc)
 
 ## Foundations
 
@@ -148,7 +147,7 @@ Built = done everywhere except the code is not used in an app yet. Generated cod
 | Home tab | Core | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | `tab-home`: partly-redraw (Material home; SF house). Market home icons (mastheads) are marks, not symbols: redraw per market. home is the generic icon. Figma 2026-12-07: Icon/tab-home in android, ios (Icons · Components). Android: @drawable/mng_ic_home (icons/res/drawable); iOS: SF Symbol name in code. |
 | Sections / menu | Core | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | `menu`: symbol (Material menu; SF line.3.horizontal) Figma 2026-12-07: Icon/menu in android, ios (Icons · Components). Android: @drawable/mng_ic_menu (icons/res/drawable); iOS: SF Symbol name in code. |
 | Alerts tab | Core | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | `tab-alerts`: symbol (Material notifications, notifications-fill; SF bell, bell.fill) Figma 2026-12-07: Icon/tab-alerts in android, ios (Icons · Components). Android: @drawable/mng_ic_notifications (icons/res/drawable); iOS: SF Symbol name in code. |
-| For You / Your News tab | Core | ⬜ to do | — n/a | ⬜ to do | `tab-for-you`: shipped. Use the shipped iOS (tab-foryou, YourNews-*) and Android (mc_tab_icon_for_you) icons (Karl, 2026-11-30). PNG only: no vector master exists. |
+| For You / Your News tab | Core | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | `tab-for-you`: shipped. Use the shipped iOS (tab-foryou, YourNews-*) and Android (mc_tab_icon_for_you) icons (Karl, 2026-11-30). PNG only: no vector master exists. DEC-34 (2026-12-08): ships as the shipped PNGs (no vector master; not the eNewspaper vector): iOS mng_apps_ios_ds/icons/tab-for-you/ (14 files incl. per-market YourNews-*), Android mng_apps_android_ds/icons/tab-for-you/mc_tab_icon_for_you.png; Figma iOS and Android Icons · Components › Shipped PNG icons. |
 | eNewspaper tab | Core | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | `tab-enewspaper`: shipped (vector tab-enewspaper.svg). Use the shipped iOS (tab-enews) and Android (mc_tab_icon_newspaper) icons: Patrick Carr's newspaper (Karl, 2026-11-30). Vector: Karl's own drawing (icons/drawn/tab-enewspaper.svg, Illustrator master tab-enewspaper.ai, 2026-11-30). iOS tab-newspaper is never shown (Apps team, 2026-11-19): not carried into the DS. Figma 2026-12-07: Icon/tab-enewspaper in core (Icons · Components). Android: @drawable/mng_ic_tab_enewspaper (icons/res/drawable); iOS: SF Symbol name in code. |
 | Games tab | Core | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | `tab-games`: symbol (Material extension; SF puzzlepiece) Figma 2026-12-07: Icon/tab-games in android, ios (Icons · Components). Android: @drawable/mng_ic_extension (icons/res/drawable); iOS: SF Symbol name in code. |
 | Expand / show more | Core | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | `expand`: symbol (Material keyboard_arrow_up; SF chevron.up). Font Awesome chevronUp (iOS) and the Chevron - Up image, which is drawn pointing right, are replaced by SF chevron.up; Android icon_uparrow by Material keyboard_arrow_up (Karl, 2026-11-30, DSC-36). Figma 2026-12-07: Icon/expand in android, ios (Icons · Components). Android: @drawable/mng_ic_keyboard_arrow_up (icons/res/drawable); iOS: SF Symbol name in code. |
@@ -220,13 +219,13 @@ Built = done everywhere except the code is not used in an app yet. Generated cod
 
 | Item | Where | Figma | Tokens | Code | Blocked by / note |
 |---|---|---|---|---|---|
-| Apple | iOS | ⬜ to do | — n/a | ⬜ to do | `brand-apple`: brand mark, the brand's own artwork (DEC-26). |
-| Google | Core | ⬜ to do | — n/a | ⬜ to do | `brand-google`: brand mark, the brand's own artwork (DEC-26). |
-| Facebook | Core | ✅ done | — n/a | ⬜ to do | `brand-facebook`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-facebook in core (Icons · Components). |
-| X (Twitter) | Core | ✅ done | — n/a | ⬜ to do | `brand-x`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-x in core (Icons · Components). |
-| Bluesky | Core | ✅ done | — n/a | ⬜ to do | `brand-bluesky`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-bluesky in core (Icons · Components). |
-| Instagram | Core | ✅ done | — n/a | ⬜ to do | `brand-instagram`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-instagram in core (Icons · Components). |
-| YouTube | iOS | ⬜ to do | — n/a | ⬜ to do | `brand-youtube`: brand mark, the brand's own artwork (DEC-26). |
-| Vimeo | iOS | ⬜ to do | — n/a | ⬜ to do | `brand-vimeo`: brand mark, the brand's own artwork (DEC-26). |
-| 1Password | iOS | ⬜ to do | — n/a | ⬜ to do | `brand-1password`: brand mark, the brand's own artwork (DEC-26). |
-| Outbrain | iOS | ⬜ to do | — n/a | ⬜ to do | `brand-outbrain`: brand mark, the brand's own artwork (DEC-26). |
+| Apple | iOS | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | `brand-apple`: brand mark, the brand's own artwork (DEC-26). DEC-34 (2026-12-08): no vector master, ships as the shipped iOS PNG AppleIcon.png: mng_apps_ios_ds/icons/brand/; Figma iOS Icons · Components › Shipped PNG icons (docs/BRAND-MARKS.md). |
+| Google | Core | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | `brand-google`: brand mark, the brand's own artwork (DEC-26). DEC-34 (2026-12-08): no vector master, ships as the shipped iOS PNG GoogleIcon.png: mng_apps_ios_ds/icons/brand/; Figma iOS Icons · Components › Shipped PNG icons (docs/BRAND-MARKS.md). |
+| Facebook | Core | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | `brand-facebook`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-facebook in core (Icons · Components). Code 2026-12-08 (DEC-34): shipped vector, iOS mng_apps_ios_ds/icons/brand/ (SVG), Android @drawable/mng_brand_facebook (docs/BRAND-MARKS.md). |
+| X (Twitter) | Core | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | `brand-x`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-x in core (Icons · Components). Code 2026-12-08 (DEC-34): shipped vector, iOS mng_apps_ios_ds/icons/brand/ (SVG), Android @drawable/mng_brand_x (docs/BRAND-MARKS.md). |
+| Bluesky | Core | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | `brand-bluesky`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-bluesky in core (Icons · Components). Code 2026-12-08 (DEC-34): shipped vector, iOS mng_apps_ios_ds/icons/brand/ (SVG), Android @drawable/mng_brand_bluesky (docs/BRAND-MARKS.md). |
+| Instagram | Core | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | `brand-instagram`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-instagram in core (Icons · Components). Code 2026-12-08 (DEC-34): shipped vector, iOS mng_apps_ios_ds/icons/brand/ (SVG), Android @drawable/mng_brand_instagram (docs/BRAND-MARKS.md). |
+| YouTube | iOS | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | `brand-youtube`: brand mark, the brand's own artwork (DEC-26). DEC-34 (2026-12-08): no vector master, ships as the shipped iOS PNG youtube-logo.png: mng_apps_ios_ds/icons/brand/; Figma iOS Icons · Components › Shipped PNG icons (docs/BRAND-MARKS.md). |
+| Vimeo | iOS | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | `brand-vimeo`: brand mark, the brand's own artwork (DEC-26). DEC-34 (2026-12-08): no vector master, ships as the shipped iOS PNG vimeo-logo.png: mng_apps_ios_ds/icons/brand/; Figma iOS Icons · Components › Shipped PNG icons (docs/BRAND-MARKS.md). |
+| 1Password | iOS | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | `brand-1password`: brand mark, the brand's own artwork (DEC-26). DEC-34 (2026-12-08): no vector master, ships as the shipped iOS PNG paywall-1password.png: mng_apps_ios_ds/icons/brand/; Figma iOS Icons · Components › Shipped PNG icons (docs/BRAND-MARKS.md). |
+| Outbrain | iOS | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | `brand-outbrain`: brand mark, the brand's own artwork (DEC-26). DEC-34 (2026-12-08): no vector master, ships as the shipped iOS PNG outbrainLogo.png: mng_apps_ios_ds/icons/brand/; Figma iOS Icons · Components › Shipped PNG icons (docs/BRAND-MARKS.md). |

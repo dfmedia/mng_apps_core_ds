@@ -384,12 +384,12 @@
    "group": "Icons · Navigation & UI",
    "name": "For You / Your News tab",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
-   "code": "todo",
+   "code": "written",
    "blocked_by": "",
-   "note": "`tab-for-you`: shipped. Use the shipped iOS (tab-foryou, YourNews-*) and Android (mc_tab_icon_for_you) icons (Karl, 2026-11-30). PNG only: no vector master exists.",
-   "overall": "todo"
+   "note": "`tab-for-you`: shipped. Use the shipped iOS (tab-foryou, YourNews-*) and Android (mc_tab_icon_for_you) icons (Karl, 2026-11-30). PNG only: no vector master exists. DEC-34 (2026-12-08): ships as the shipped PNGs (no vector master; not the eNewspaper vector): iOS mng_apps_ios_ds/icons/tab-for-you/ (14 files incl. per-market YourNews-*), Android mng_apps_android_ds/icons/tab-for-you/mc_tab_icon_for_you.png; Figma iOS and Android Icons · Components › Shipped PNG icons.",
+   "overall": "built"
   },
   {
    "id": "icon/enewspaper-tab",
@@ -891,12 +891,12 @@
    "group": "Icons · Brands",
    "name": "Apple",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
-   "code": "todo",
+   "code": "written",
    "blocked_by": "",
-   "note": "`brand-apple`: brand mark, the brand's own artwork (DEC-26).",
-   "overall": "todo"
+   "note": "`brand-apple`: brand mark, the brand's own artwork (DEC-26). DEC-34 (2026-12-08): no vector master, ships as the shipped iOS PNG AppleIcon.png: mng_apps_ios_ds/icons/brand/; Figma iOS Icons · Components › Shipped PNG icons (docs/BRAND-MARKS.md).",
+   "overall": "built"
   },
   {
    "id": "icon/google",
@@ -904,12 +904,12 @@
    "group": "Icons · Brands",
    "name": "Google",
    "owner": "core",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
-   "code": "todo",
+   "code": "written",
    "blocked_by": "",
-   "note": "`brand-google`: brand mark, the brand's own artwork (DEC-26).",
-   "overall": "todo"
+   "note": "`brand-google`: brand mark, the brand's own artwork (DEC-26). DEC-34 (2026-12-08): no vector master, ships as the shipped iOS PNG GoogleIcon.png: mng_apps_ios_ds/icons/brand/; Figma iOS Icons · Components › Shipped PNG icons (docs/BRAND-MARKS.md).",
+   "overall": "built"
   },
   {
    "id": "icon/facebook",
@@ -919,10 +919,10 @@
    "owner": "core",
    "figma": "done",
    "tokens": "na",
-   "code": "todo",
+   "code": "written",
    "blocked_by": "",
-   "note": "`brand-facebook`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-facebook in core (Icons · Components).",
-   "overall": "in progress"
+   "note": "`brand-facebook`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-facebook in core (Icons · Components). Code 2026-12-08 (DEC-34): shipped vector, iOS mng_apps_ios_ds/icons/brand/ (SVG), Android @drawable/mng_brand_facebook (docs/BRAND-MARKS.md).",
+   "overall": "built"
   },
   {
    "id": "icon/x-twitter",
@@ -932,10 +932,10 @@
    "owner": "core",
    "figma": "done",
    "tokens": "na",
-   "code": "todo",
+   "code": "written",
    "blocked_by": "",
-   "note": "`brand-x`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-x in core (Icons · Components).",
-   "overall": "in progress"
+   "note": "`brand-x`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-x in core (Icons · Components). Code 2026-12-08 (DEC-34): shipped vector, iOS mng_apps_ios_ds/icons/brand/ (SVG), Android @drawable/mng_brand_x (docs/BRAND-MARKS.md).",
+   "overall": "built"
   },
   {
    "id": "icon/bluesky",
@@ -945,10 +945,10 @@
    "owner": "core",
    "figma": "done",
    "tokens": "na",
-   "code": "todo",
+   "code": "written",
    "blocked_by": "",
-   "note": "`brand-bluesky`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-bluesky in core (Icons · Components).",
-   "overall": "in progress"
+   "note": "`brand-bluesky`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-bluesky in core (Icons · Components). Code 2026-12-08 (DEC-34): shipped vector, iOS mng_apps_ios_ds/icons/brand/ (SVG), Android @drawable/mng_brand_bluesky (docs/BRAND-MARKS.md).",
+   "overall": "built"
   },
   {
    "id": "icon/instagram",
@@ -958,10 +958,10 @@
    "owner": "core",
    "figma": "done",
    "tokens": "na",
-   "code": "todo",
+   "code": "written",
    "blocked_by": "",
-   "note": "`brand-instagram`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-instagram in core (Icons · Components).",
-   "overall": "in progress"
+   "note": "`brand-instagram`: brand mark, the brand's own artwork (DEC-26). Figma 2026-12-07: Icon/brand-instagram in core (Icons · Components). Code 2026-12-08 (DEC-34): shipped vector, iOS mng_apps_ios_ds/icons/brand/ (SVG), Android @drawable/mng_brand_instagram (docs/BRAND-MARKS.md).",
+   "overall": "built"
   },
   {
    "id": "icon/youtube",
@@ -969,12 +969,12 @@
    "group": "Icons · Brands",
    "name": "YouTube",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
-   "code": "todo",
+   "code": "written",
    "blocked_by": "",
-   "note": "`brand-youtube`: brand mark, the brand's own artwork (DEC-26).",
-   "overall": "todo"
+   "note": "`brand-youtube`: brand mark, the brand's own artwork (DEC-26). DEC-34 (2026-12-08): no vector master, ships as the shipped iOS PNG youtube-logo.png: mng_apps_ios_ds/icons/brand/; Figma iOS Icons · Components › Shipped PNG icons (docs/BRAND-MARKS.md).",
+   "overall": "built"
   },
   {
    "id": "icon/vimeo",
@@ -982,12 +982,12 @@
    "group": "Icons · Brands",
    "name": "Vimeo",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
-   "code": "todo",
+   "code": "written",
    "blocked_by": "",
-   "note": "`brand-vimeo`: brand mark, the brand's own artwork (DEC-26).",
-   "overall": "todo"
+   "note": "`brand-vimeo`: brand mark, the brand's own artwork (DEC-26). DEC-34 (2026-12-08): no vector master, ships as the shipped iOS PNG vimeo-logo.png: mng_apps_ios_ds/icons/brand/; Figma iOS Icons · Components › Shipped PNG icons (docs/BRAND-MARKS.md).",
+   "overall": "built"
   },
   {
    "id": "icon/1password",
@@ -995,12 +995,12 @@
    "group": "Icons · Brands",
    "name": "1Password",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
-   "code": "todo",
+   "code": "written",
    "blocked_by": "",
-   "note": "`brand-1password`: brand mark, the brand's own artwork (DEC-26).",
-   "overall": "todo"
+   "note": "`brand-1password`: brand mark, the brand's own artwork (DEC-26). DEC-34 (2026-12-08): no vector master, ships as the shipped iOS PNG paywall-1password.png: mng_apps_ios_ds/icons/brand/; Figma iOS Icons · Components › Shipped PNG icons (docs/BRAND-MARKS.md).",
+   "overall": "built"
   },
   {
    "id": "icon/outbrain",
@@ -1008,12 +1008,12 @@
    "group": "Icons · Brands",
    "name": "Outbrain",
    "owner": "ios",
-   "figma": "todo",
+   "figma": "done",
    "tokens": "na",
-   "code": "todo",
+   "code": "written",
    "blocked_by": "",
-   "note": "`brand-outbrain`: brand mark, the brand's own artwork (DEC-26).",
-   "overall": "todo"
+   "note": "`brand-outbrain`: brand mark, the brand's own artwork (DEC-26). DEC-34 (2026-12-08): no vector master, ships as the shipped iOS PNG outbrainLogo.png: mng_apps_ios_ds/icons/brand/; Figma iOS Icons · Components › Shipped PNG icons (docs/BRAND-MARKS.md).",
+   "overall": "built"
   },
   {
    "id": "icon/exit-full-screen",
