@@ -530,3 +530,4 @@ All 77 markets differ (Android `#cf000e` everywhere). By DEC-03 the Core value i
 - **Rule:** every item in the bug report stays. Accessibility (ADA) failures (WCAG 2.1 AA 1.4.3 text contrast, 1.4.11 graphics contrast, marks that can't be seen, 1.4.4 text size) get their own top priority, **ADA**, above High, and come first in each section (iOS, Android, Both apps).
 - **Changed:** `scripts/build_bug_report.py` (ADA tier and sort), `docs/BUG-REPORT.md` (11 ADA: iOS 5, Android 4, both 2; 26 items in all).
 - **Shared:** a Google Doc snapshot made from `docs/BUG-REPORT.md`: https://docs.google.com/document/d/1Pl-U1vZNHfCaq6mc-qQ9DHUowqq86FEeT13ix_FmSf8/edit . The repo file stays the source; when items change, regenerate and refresh the doc. Linked at the top of the Core Figma file (Cover page, a banner above the cover frame).
+- **Not in Jira:** don't add the doc link to DREAMT-4718 or DREAMT-4719 (Karl, 2026-12-08).

@@ -12,7 +12,7 @@ Item-level to-do list (every element and component from the iOS and Android styl
 
 **Apps team (DREAMT-4753, In Progress):** 1.1 gif-play, 1.2 menu-line, 1.4 embed-3d still open. Comment 2026-12-07 asks them to remove the iOS guide line about a "Newspaper Logos" file of Karl's (no such file). Style guides last seen: iOS 1796230926-c79f, Android 1796671285-cfd0.
 
-**Next:** bug report is a Google Doc (linked on the Core Figma Cover); send it to the Apps team when Karl says (comments on DREAMT-4718 / 4719 drafted for Karl first).
+**Next:** bug report is a Google Doc (linked on the Core Figma Cover); Karl decides how it reaches the Apps team. Do not link it in the Jira tickets (DREAMT-4718, DREAMT-4719): Karl, 2026-12-08.
 
 **Not done:** brand marks with no vector (Apple, Google, YouTube, Vimeo, 1Password, Outbrain); For You tab is shipped PNG only; brand-mark drawables for Android (author_contact_* SVGs ship in the app already).
 
