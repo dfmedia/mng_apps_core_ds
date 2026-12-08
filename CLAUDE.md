@@ -137,7 +137,7 @@ python3 scripts/analyze_palettes.py data/source/markets.json data/palette-analys
 python3 scripts/compare_platform_colors.py data/source/markets.json data/source/android-markets.json data/color-platform-comparison.json
 python3 scripts/icon_platform_map.py data/icon-comparison.json data/icon-platform-map.json
 python3 scripts/extract_style_guide_assets.py   # DEC-26: measures every style-guide image in downloads/style-guides/ (git-ignored) → data/source/style-guide-assets.json
-python3 scripts/build_icon_sources.py   # DEC-26: icon and graphic inventory (kind, DEC-17 name, same-drawing groups, vector plan): data/icon-sources.json, docs/ICON-SOURCES.md; after build_icon_names.py
+python3 scripts/build_icon_sources.py   # DEC-26 (needs every style-guide PNG in downloads/style-guides/, stops otherwise: DEC-36): icon and graphic inventory (kind, DEC-17 name, same-drawing groups, vector plan): data/icon-sources.json, docs/ICON-SOURCES.md; after build_icon_names.py
 python3 scripts/match_material_icons.py [--sheets DIR]   # DEC-29: ranks every Material Symbol against each shipped icon (data/icon-material-matches.json); sheets for picking by eye
 python3 scripts/build_icon_replacements.py   # DEC-29: the Material / SF Symbol for every icon name and shipped file (data/icon-replacements.json, docs/ICON-REPLACEMENTS.md); copies Material SVGs to icons/material/ and ../mng_apps_android_ds/icons/material/
 python3 scripts/pick_sf_weights.py [--sheets DIR]   # DEC-29: the SF Symbol weight closest to each shipped iOS icon (data/icon-sf-weights.json); needs assets/sf-symbols/vector/ (Karl's export, git-ignored); then re-run build_icon_replacements.py

@@ -51,7 +51,7 @@ def drawable(svg, source):
 
 
 def src(a):
-    p = os.path.join(SRC, a['master'])
+    p = os.path.join(SRC, a['platform'], a['folder'], a['file'])   # the file itself, not its same-drawing group's master
     if not os.path.exists(p):
         raise SystemExit(f'missing {p}: stage it from Karl\'s downloads/style-guides first')
     if hashlib.sha256(open(p, 'rb').read()).hexdigest() != a['sha256']:
@@ -82,16 +82,16 @@ for name in NAMES:
                 folder = 'tab-for-you' if name == 'tab-for-you' else 'brand'
                 shutil.copy(p, os.path.join(IOS, 'icons', folder, a['file']))
                 row['ios'].append({'file': a['file'], 'format': a['format'], 'size': a['size'], 'ink': a['ink'],
-                                   'path': f'mng_apps_ios_ds/icons/{folder}/{a["file"]}', 'from': a['master']})
+                                   'path': f'mng_apps_ios_ds/icons/{folder}/{a["file"]}', 'from': f"{a['platform']}/{a['folder']}/{a['file']}"})
             elif a['format'] == 'svg':
                 res = 'mng_brand_' + name[len('brand-'):].replace('-', '_')
-                open(os.path.join(draw, res + '.xml'), 'w').write(drawable(open(p).read(), a['master']))
+                open(os.path.join(draw, res + '.xml'), 'w').write(drawable(open(p).read(), f"{a['platform']}/{a['folder']}/{a['file']}"))
                 row['android'].append({'file': a['file'], 'format': 'vector drawable', 'size': a['size'],
-                                       'ink': a['ink'], 'path': f'@drawable/{res}', 'from': a['master']})
+                                       'ink': a['ink'], 'path': f'@drawable/{res}', 'from': f"{a['platform']}/{a['folder']}/{a['file']}"})
             else:
                 shutil.copy(p, os.path.join(AND, 'icons', 'tab-for-you', a['file']))
                 row['android'].append({'file': a['file'], 'format': a['format'], 'size': a['size'], 'ink': a['ink'],
-                                       'path': f'mng_apps_android_ds/icons/tab-for-you/{a["file"]}', 'from': a['master']})
+                                       'path': f'mng_apps_android_ds/icons/tab-for-you/{a["file"]}', 'from': f"{a['platform']}/{a['folder']}/{a['file']}"})
         row[plat + '_kind'] = 'vector' if svgs else ('png' if pick else None)
     out.append(row)
 

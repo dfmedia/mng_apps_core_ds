@@ -1,8 +1,8 @@
 {
  "generated_by": "scripts/build_icon_sources.py",
  "source": {
-  "ios": "MNG iOS Style Guide (claude.ai/artifact/V364juyHFU3STfVZ6EgjMc), Files › assets",
-  "android": "MNG Android Style Guide (claude.ai/artifact/5MyLP13QSt52WGRgXW35ZJ), Files › assets",
+  "ios": "MNG iOS Style Guide (claude.ai/artifact/V364juyHFU3STfVZ6EgjMc), Files \u203a assets",
+  "android": "MNG Android Style Guide (claude.ai/artifact/5MyLP13QSt52WGRgXW35ZJ), Files \u203a assets",
   "downloaded": "2026-11-25"
  },
  "decision": "DEC-26 (vectors only), DEC-29 (platform symbols, no traces), DEC-17 (names)",
@@ -34,13 +34,13 @@
    "ios": 218,
    "android": 138
   },
-  "shapes_to_redraw": 109,
+  "shapes_to_redraw": 108,
   "shapes_to_redraw_by_kind": {
-   "market-icon": 76,
+   "market-icon": 75,
    "logo": 27,
    "image": 6
   },
-  "icon_shapes": 163,
+  "icon_shapes": 118,
   "shipped_svgs": 16,
   "names_covered": [
    "back",
@@ -60,8 +60,6 @@
    "collapse",
    "continue",
    "email",
-   "embed-3d",
-   "enews-coach-arrow",
    "enews-expand-page",
    "enews-fit-to-screen",
    "enews-next-page",
@@ -108,7 +106,7 @@
    "skip-forward-10",
    "tournament-sport"
   ],
-  "notes": 13
+  "notes": 14
  },
  "assets": [
   {
@@ -659,7 +657,7 @@
    "origin": null,
    "sha256": "b8d74bd02d6c16e21012fde7cf416427ad4a392d485c5045ba99006e318cd3e5",
    "master": "android/Home tab by market/TBH.png",
-   "variants": 1
+   "variants": 2
   },
   {
    "platform": "android",
@@ -673,13 +671,13 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s028",
+   "shape": "s027",
    "vector": "redraw",
    "note": null,
    "origin": null,
    "sha256": "b8d74bd02d6c16e21012fde7cf416427ad4a392d485c5045ba99006e318cd3e5",
-   "master": "android/Home tab by market/TBHS.png",
-   "variants": 1
+   "master": "android/Home tab by market/TBH.png",
+   "variants": 2
   },
   {
    "platform": "android",
@@ -693,7 +691,7 @@
    "ink": [
     "#444444"
    ],
-   "shape": "s029",
+   "shape": "s028",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -713,7 +711,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s030",
+   "shape": "s029",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -734,7 +732,7 @@
     "#000000",
     "#BE0007"
    ],
-   "shape": "s031",
+   "shape": "s030",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -754,7 +752,7 @@
    "ink": [
     "#626366"
    ],
-   "shape": "s032",
+   "shape": "s031",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -774,7 +772,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s033",
+   "shape": "s032",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -797,7 +795,7 @@
     "#DFDABD",
     "#BFDED6"
    ],
-   "shape": "s034",
+   "shape": "s033",
    "vector": "review",
    "note": null,
    "origin": null,
@@ -817,7 +815,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s035",
+   "shape": "s034",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -837,7 +835,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s036",
+   "shape": "s035",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -857,7 +855,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s037",
+   "shape": "s036",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -877,7 +875,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s038",
+   "shape": "s037",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -897,7 +895,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s039",
+   "shape": "s038",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -917,7 +915,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s040",
+   "shape": "s039",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -938,7 +936,7 @@
     "#000000",
     "#FFFFFF"
    ],
-   "shape": "s041",
+   "shape": "s040",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -960,7 +958,7 @@
     "#212121",
     "#303030"
    ],
-   "shape": "s042",
+   "shape": "s041",
    "vector": "review",
    "note": null,
    "origin": null,
@@ -980,7 +978,7 @@
    "ink": [
     "#DCF6FF"
    ],
-   "shape": "s043",
+   "shape": "s042",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1001,7 +999,7 @@
     "#7092A0",
     "#020202"
    ],
-   "shape": "s044",
+   "shape": "s043",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1021,7 +1019,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s045",
+   "shape": "s044",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1044,7 +1042,7 @@
     "#D4F7FF",
     "#FFCB36"
    ],
-   "shape": "s046",
+   "shape": "s045",
    "vector": "review",
    "note": null,
    "origin": null,
@@ -1064,7 +1062,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s047",
+   "shape": "s046",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1084,7 +1082,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s048",
+   "shape": "s047",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1104,7 +1102,7 @@
    "ink": [
     "#333333"
    ],
-   "shape": "s049",
+   "shape": "s048",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1124,7 +1122,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s050",
+   "shape": "s049",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1147,7 +1145,7 @@
     "#001931",
     "#000721"
    ],
-   "shape": "s051",
+   "shape": "s050",
    "vector": "review",
    "note": null,
    "origin": null,
@@ -1170,7 +1168,7 @@
     "#FFD132",
     "#FFD543"
    ],
-   "shape": "s052",
+   "shape": "s051",
    "vector": "review",
    "note": null,
    "origin": null,
@@ -1190,7 +1188,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s053",
+   "shape": "s052",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1211,7 +1209,7 @@
     "#2C2C2C",
     "#323232"
    ],
-   "shape": "s054",
+   "shape": "s053",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1231,7 +1229,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s055",
+   "shape": "s054",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1251,7 +1249,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s056",
+   "shape": "s055",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1271,7 +1269,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s057",
+   "shape": "s056",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1291,7 +1289,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s058",
+   "shape": "s057",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1311,7 +1309,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s059",
+   "shape": "s058",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1331,7 +1329,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s060",
+   "shape": "s059",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1351,7 +1349,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s061",
+   "shape": "s060",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1371,7 +1369,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s062",
+   "shape": "s061",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1391,7 +1389,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s063",
+   "shape": "s062",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1411,7 +1409,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s064",
+   "shape": "s063",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1431,7 +1429,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s065",
+   "shape": "s064",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1451,7 +1449,7 @@
    "ink": [
     "#0065A4"
    ],
-   "shape": "s066",
+   "shape": "s065",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1471,7 +1469,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s067",
+   "shape": "s066",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1491,7 +1489,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s068",
+   "shape": "s067",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1511,7 +1509,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s069",
+   "shape": "s068",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1531,7 +1529,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s070",
+   "shape": "s069",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1551,7 +1549,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s071",
+   "shape": "s070",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1572,7 +1570,7 @@
     "#111111",
     "#202020"
    ],
-   "shape": "s072",
+   "shape": "s071",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1592,7 +1590,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s073",
+   "shape": "s072",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1612,7 +1610,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s074",
+   "shape": "s073",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1632,7 +1630,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s075",
+   "shape": "s074",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1652,7 +1650,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s076",
+   "shape": "s075",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1672,7 +1670,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s077",
+   "shape": "s076",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1692,7 +1690,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s078",
+   "shape": "s077",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1712,7 +1710,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s079",
+   "shape": "s078",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1734,7 +1732,7 @@
     "#202020",
     "#0F0F0F"
    ],
-   "shape": "s080",
+   "shape": "s079",
    "vector": "review",
    "note": null,
    "origin": null,
@@ -1755,7 +1753,7 @@
     "#111111",
     "#202020"
    ],
-   "shape": "s081",
+   "shape": "s080",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1775,7 +1773,7 @@
    "ink": [
     "#7E1E1C"
    ],
-   "shape": "s082",
+   "shape": "s081",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1795,7 +1793,7 @@
    "ink": [
     "#04753C"
    ],
-   "shape": "s083",
+   "shape": "s082",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1815,7 +1813,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s084",
+   "shape": "s083",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1835,7 +1833,7 @@
    "ink": [
     "#FFFFFE"
    ],
-   "shape": "s085",
+   "shape": "s084",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -1855,7 +1853,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s086",
+   "shape": "s085",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -1875,7 +1873,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s087",
+   "shape": "s086",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -1895,7 +1893,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s088",
+   "shape": "s087",
    "vector": "shipped-svg",
    "note": null,
    "origin": null,
@@ -1916,7 +1914,7 @@
     "#FFFFFF",
     "#AFAFAF"
    ],
-   "shape": "s089",
+   "shape": "s088",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -1936,7 +1934,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s090",
+   "shape": "s089",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -1956,7 +1954,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s091",
+   "shape": "s090",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -1976,7 +1974,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s092",
+   "shape": "s091",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -1996,7 +1994,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s093",
+   "shape": "s092",
    "vector": "shipped-svg",
    "note": null,
    "origin": null,
@@ -2016,7 +2014,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s094",
+   "shape": "s093",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2036,7 +2034,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s095",
+   "shape": "s094",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2056,7 +2054,7 @@
    "ink": [
     "#6A6A6A"
    ],
-   "shape": "s096",
+   "shape": "s095",
    "vector": "shipped-svg",
    "note": null,
    "origin": null,
@@ -2076,7 +2074,7 @@
    "ink": [
     "#6A6A6A"
    ],
-   "shape": "s097",
+   "shape": "s096",
    "vector": "shipped-svg",
    "note": null,
    "origin": null,
@@ -2097,7 +2095,7 @@
     "#000000",
     "#F1F1F1"
    ],
-   "shape": "s098",
+   "shape": "s097",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2117,7 +2115,7 @@
    "ink": [
     "#FFFDFD"
    ],
-   "shape": "s099",
+   "shape": "s098",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2137,7 +2135,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s088",
+   "shape": "s087",
    "vector": "shipped-svg",
    "note": null,
    "origin": null,
@@ -2157,7 +2155,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s101",
+   "shape": "s100",
    "vector": "shipped-svg",
    "note": null,
    "origin": null,
@@ -2177,7 +2175,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s102",
+   "shape": "s101",
    "vector": "shipped-svg",
    "note": null,
    "origin": null,
@@ -2197,7 +2195,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s103",
+   "shape": "s102",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2217,7 +2215,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s104",
+   "shape": "s103",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2237,7 +2235,7 @@
    "ink": [
     "#FFFEFE"
    ],
-   "shape": "s105",
+   "shape": "s104",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2257,7 +2255,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s106",
+   "shape": "s105",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2277,7 +2275,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s107",
+   "shape": "s106",
    "vector": "shipped-svg",
    "note": null,
    "origin": null,
@@ -2298,7 +2296,7 @@
     "#232020",
     "#FFFFFF"
    ],
-   "shape": "s108",
+   "shape": "s107",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2318,7 +2316,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s109",
+   "shape": "s108",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2338,7 +2336,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s110",
+   "shape": "s109",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2358,7 +2356,7 @@
    "ink": [
     "#B3B3B3"
    ],
-   "shape": "s111",
+   "shape": "s110",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2378,7 +2376,7 @@
    "ink": [
     "#B3B3B3"
    ],
-   "shape": "s112",
+   "shape": "s111",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2398,7 +2396,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s113",
+   "shape": "s112",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2418,13 +2416,13 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s114",
+   "shape": "s113",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "ee2092224899c5b0c0385f16530d47291a4a78446f01f19ed9df892060648069",
    "master": "android/Close and arrows/xbutton.png",
-   "variants": 1
+   "variants": 2
   },
   {
    "platform": "android",
@@ -2438,7 +2436,7 @@
    "ink": [
     "#CFB53C"
    ],
-   "shape": "s115",
+   "shape": "s114",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2458,7 +2456,7 @@
    "ink": [
     "#1E4D82"
    ],
-   "shape": "s116",
+   "shape": "s115",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2478,7 +2476,7 @@
    "ink": [
     "#1E4D82"
    ],
-   "shape": "s117",
+   "shape": "s116",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2498,7 +2496,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s118",
+   "shape": "s117",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2518,7 +2516,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s119",
+   "shape": "s118",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2538,7 +2536,7 @@
    "ink": [
     "#8A8A8E"
    ],
-   "shape": "s120",
+   "shape": "s119",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2558,7 +2556,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s121",
+   "shape": "s120",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2578,7 +2576,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s122",
+   "shape": "s121",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2598,7 +2596,7 @@
    "ink": [
     "#2C6CB4"
    ],
-   "shape": "s123",
+   "shape": "s122",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2618,7 +2616,7 @@
    "ink": [
     "#CFB53C"
    ],
-   "shape": "s124",
+   "shape": "s123",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2638,7 +2636,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s125",
+   "shape": "s124",
    "vector": "component",
    "note": null,
    "origin": null,
@@ -2658,13 +2656,13 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s126",
+   "shape": "s125",
    "vector": "shipped-svg",
    "note": null,
    "origin": null,
    "sha256": "09212620fb564caba371cb217f068f758c1aa940606b24a7baf9f3bd2c0b1166",
    "master": "android/Social/author_contact_bluesky.svg",
-   "variants": 1
+   "variants": 2
   },
   {
    "platform": "android",
@@ -2678,13 +2676,13 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s127",
+   "shape": "s126",
    "vector": "shipped-svg",
    "note": null,
    "origin": null,
    "sha256": "2287d06c8a0383ea987a4d6d1d8872ad7006063d85b482ea6234373268c92364",
    "master": "android/Social/author_contact_facebook.svg",
-   "variants": 1
+   "variants": 2
   },
   {
    "platform": "android",
@@ -2698,13 +2696,13 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s128",
+   "shape": "s127",
    "vector": "shipped-svg",
    "note": null,
    "origin": null,
    "sha256": "f29e353266433d421e343f2c11aea8f35fb3d77d5d984ddc9bb3d23de5e80bc2",
    "master": "android/Social/author_contact_instagram.svg",
-   "variants": 1
+   "variants": 2
   },
   {
    "platform": "android",
@@ -2718,13 +2716,13 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s129",
+   "shape": "s128",
    "vector": "shipped-svg",
    "note": null,
    "origin": null,
    "sha256": "f25bc0d1776265442b35588fb42959bb0e9cac94db2a2c4d062175cf3f4e944b",
    "master": "android/Social/author_contact_x.svg",
-   "variants": 1
+   "variants": 2
   },
   {
    "platform": "android",
@@ -2739,7 +2737,7 @@
     "#4080FF",
     "#FFFFFF"
    ],
-   "shape": "s130",
+   "shape": "s129",
    "vector": "component",
    "note": null,
    "origin": null,
@@ -2760,7 +2758,7 @@
     "#4285F4",
     "#FFFFFF"
    ],
-   "shape": "s131",
+   "shape": "s130",
    "vector": "component",
    "note": null,
    "origin": null,
@@ -2780,7 +2778,7 @@
    "ink": [
     "#FF9900"
    ],
-   "shape": "s132",
+   "shape": "s131",
    "vector": "drop",
    "note": "Never shown on either app (Apps team, 2026-11-23): not carried into the DS.",
    "origin": null,
@@ -2800,7 +2798,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s133",
+   "shape": "s132",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2821,7 +2819,7 @@
     "#485992",
     "#FEFEFE"
    ],
-   "shape": "s134",
+   "shape": "s133",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -2841,7 +2839,7 @@
    "ink": [
     "#55ACEE"
    ],
-   "shape": "s135",
+   "shape": "s134",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -2862,7 +2860,7 @@
     "#E0E0E0",
     "#F9F9F9"
    ],
-   "shape": "s136",
+   "shape": "s135",
    "vector": "component",
    "note": null,
    "origin": null,
@@ -2882,7 +2880,7 @@
    "ink": [
     "#1E1D1E"
    ],
-   "shape": "s137",
+   "shape": "s136",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2902,7 +2900,7 @@
    "ink": [
     "#999999"
    ],
-   "shape": "s138",
+   "shape": "s137",
    "vector": "shipped-png",
    "note": null,
    "origin": null,
@@ -2924,7 +2922,7 @@
     "#161618",
     "#FFFFFF"
    ],
-   "shape": "s139",
+   "shape": "s138",
    "vector": "keep-raster",
    "note": null,
    "origin": "Washington Post PostKit (in TroncKit)",
@@ -2945,7 +2943,7 @@
     "#E6782B",
     "#37A5BB"
    ],
-   "shape": "s140",
+   "shape": "s139",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -2965,7 +2963,7 @@
    "ink": [
     "#1955A5"
    ],
-   "shape": "s141",
+   "shape": "s140",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -2985,7 +2983,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s142",
+   "shape": "s141",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -3003,13 +3001,13 @@
    "size": "0 0 568 501",
    "colours": "mono",
    "ink": [],
-   "shape": "s143",
+   "shape": "s125",
    "vector": "shipped-svg",
    "note": null,
    "origin": null,
    "sha256": "734094f0ddfdb0abeb02af81ebc713f5580248f87a2e6759048da2a452c7de7c",
-   "master": "ios/Author Profile/AuthorContactBluesky.svg",
-   "variants": 1
+   "master": "android/Social/author_contact_bluesky.svg",
+   "variants": 2
   },
   {
    "platform": "ios",
@@ -3021,13 +3019,13 @@
    "size": "0 0 320 512",
    "colours": "mono",
    "ink": [],
-   "shape": "s144",
+   "shape": "s126",
    "vector": "shipped-svg",
    "note": null,
    "origin": null,
    "sha256": "75339fc9b94ba92e87a9d3c989c2594813b774373395a7d98f68fe73f7c0b496",
-   "master": "ios/Author Profile/AuthorContactFacebook.svg",
-   "variants": 1
+   "master": "android/Social/author_contact_facebook.svg",
+   "variants": 2
   },
   {
    "platform": "ios",
@@ -3039,13 +3037,13 @@
    "size": "0 0 448 512",
    "colours": "mono",
    "ink": [],
-   "shape": "s145",
+   "shape": "s127",
    "vector": "shipped-svg",
    "note": null,
    "origin": null,
    "sha256": "9b49e37cd3b1abbeac32675acf01ec33a4285e1e8f63f8e4f04c265908907492",
-   "master": "ios/Author Profile/AuthorContactInstagram.svg",
-   "variants": 1
+   "master": "android/Social/author_contact_instagram.svg",
+   "variants": 2
   },
   {
    "platform": "ios",
@@ -3057,13 +3055,13 @@
    "size": "0 0 1200 1227",
    "colours": "mono",
    "ink": [],
-   "shape": "s146",
+   "shape": "s128",
    "vector": "shipped-svg",
    "note": null,
    "origin": null,
    "sha256": "f3789d53d8a728c66cd3fd7f55b756b5a2e8738470e222e15c3d7fb8468e2d75",
-   "master": "ios/Author Profile/AuthorContactX.svg",
-   "variants": 1
+   "master": "android/Social/author_contact_x.svg",
+   "variants": 2
   },
   {
    "platform": "ios",
@@ -3077,13 +3075,13 @@
    "ink": [
     "#1E4D82"
    ],
-   "shape": "s147",
+   "shape": "s146",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "735ba47543eb138325b583b078af4e327ba3d195c75406d19bc9361e2bb0ace4",
    "master": "ios/Checkmark-selected/Checked.png",
-   "variants": 1
+   "variants": 8
   },
   {
    "platform": "ios",
@@ -3097,13 +3095,13 @@
    "ink": [
     "#779DCF"
    ],
-   "shape": "s148",
+   "shape": "s146",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "2310e919f024da2fa0e24fbe225c18345346179e0ad730205fe546039f9aa11d",
-   "master": "ios/Checkmark-selected/Checkmark-BS.png",
-   "variants": 1
+   "master": "ios/Checkmark-selected/Checked.png",
+   "variants": 8
   },
   {
    "platform": "ios",
@@ -3117,13 +3115,13 @@
    "ink": [
     "#4FA8D1"
    ],
-   "shape": "s149",
+   "shape": "s146",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "a53461423bdb71bf347debc2474197757c3ecafceab6034d704585803661974a",
-   "master": "ios/Checkmark-selected/Checkmark-Hart.png",
-   "variants": 1
+   "master": "ios/Checkmark-selected/Checked.png",
+   "variants": 8
   },
   {
    "platform": "ios",
@@ -3137,13 +3135,13 @@
    "ink": [
     "#539CC4"
    ],
-   "shape": "s150",
+   "shape": "s146",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "4c11cec0af3c0a54612a8a28d16c21402e390990ecb1cdfd793eca8b0586bd43",
-   "master": "ios/Checkmark-selected/Checkmark-MC.png",
-   "variants": 1
+   "master": "ios/Checkmark-selected/Checked.png",
+   "variants": 8
   },
   {
    "platform": "ios",
@@ -3157,13 +3155,13 @@
    "ink": [
     "#4591E0"
    ],
-   "shape": "s151",
+   "shape": "s146",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "a9f6b4e36d5aeecd2fd0fe7acd7e1c6b842f52ebc248a40d2b823defb1950789",
-   "master": "ios/Checkmark-selected/Checkmark-NYDN.png",
-   "variants": 1
+   "master": "ios/Checkmark-selected/Checked.png",
+   "variants": 8
   },
   {
    "platform": "ios",
@@ -3177,13 +3175,13 @@
    "ink": [
     "#15919D"
    ],
-   "shape": "s152",
+   "shape": "s146",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "59aefb423114fa9b9171f39242be43df164c0c32b1ee05ba4c1de1bee1c2d9f1",
-   "master": "ios/Checkmark-selected/Checkmark-OS.png",
-   "variants": 1
+   "master": "ios/Checkmark-selected/Checked.png",
+   "variants": 8
   },
   {
    "platform": "ios",
@@ -3197,13 +3195,13 @@
    "ink": [
     "#761113"
    ],
-   "shape": "s153",
+   "shape": "s146",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "9c3818a4e054eb471451b1bac8e7a443d36258551256d014305316f90d5e1a1a",
-   "master": "ios/Checkmark-selected/Checkmark-SS.png",
-   "variants": 1
+   "master": "ios/Checkmark-selected/Checked.png",
+   "variants": 8
   },
   {
    "platform": "ios",
@@ -3217,13 +3215,13 @@
    "ink": [
     "#005F7E"
    ],
-   "shape": "s154",
+   "shape": "s146",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "9e283ea2d1f16770d6fc1aa2071fe3a799f51d89f7eb06f1730625fe4334b777",
-   "master": "ios/Checkmark-selected/Checkmark-VP.png",
-   "variants": 1
+   "master": "ios/Checkmark-selected/Checked.png",
+   "variants": 8
   },
   {
    "platform": "ios",
@@ -3237,13 +3235,13 @@
    "ink": [
     "#779DCF"
    ],
-   "shape": "s155",
+   "shape": "s147",
    "vector": "component",
    "note": null,
    "origin": null,
    "sha256": "a2ac43f9b114b891a25808835aa9c00acc98ee42724ade2f8e80894d9e57f3d5",
    "master": "ios/ContinueBtn/Continue-BS.png",
-   "variants": 1
+   "variants": 5
   },
   {
    "platform": "ios",
@@ -3257,7 +3255,7 @@
    "ink": [
     "#1E4D82"
    ],
-   "shape": "s156",
+   "shape": "s148",
    "vector": "component",
    "note": null,
    "origin": null,
@@ -3277,7 +3275,7 @@
    "ink": [
     "#C1C8CB"
    ],
-   "shape": "s157",
+   "shape": "s149",
    "vector": "component",
    "note": null,
    "origin": null,
@@ -3297,13 +3295,13 @@
    "ink": [
     "#4FA8D1"
    ],
-   "shape": "s158",
+   "shape": "s147",
    "vector": "component",
    "note": null,
    "origin": null,
    "sha256": "406c5c029e331cfd352bafc84e8088915013f7b4e3160ac2e65ee662773c3fc3",
-   "master": "ios/ContinueBtn/Continue-Hart.png",
-   "variants": 1
+   "master": "ios/ContinueBtn/Continue-BS.png",
+   "variants": 5
   },
   {
    "platform": "ios",
@@ -3317,13 +3315,13 @@
    "ink": [
     "#539CC4"
    ],
-   "shape": "s159",
+   "shape": "s147",
    "vector": "component",
    "note": null,
    "origin": null,
    "sha256": "dd14e7edaa27a0f63941537a8aa8a27618e9572bb703e4a6d404ef1979091adb",
-   "master": "ios/ContinueBtn/Continue-MC.png",
-   "variants": 1
+   "master": "ios/ContinueBtn/Continue-BS.png",
+   "variants": 5
   },
   {
    "platform": "ios",
@@ -3337,13 +3335,13 @@
    "ink": [
     "#4492E0"
    ],
-   "shape": "s160",
+   "shape": "s147",
    "vector": "component",
    "note": null,
    "origin": null,
    "sha256": "69953daf1f1478cd601a7689c4b65e28826acbee8a4c79022d67c457b6562e53",
-   "master": "ios/ContinueBtn/Continue-NYDN.png",
-   "variants": 1
+   "master": "ios/ContinueBtn/Continue-BS.png",
+   "variants": 5
   },
   {
    "platform": "ios",
@@ -3357,7 +3355,7 @@
    "ink": [
     "#15919D"
    ],
-   "shape": "s161",
+   "shape": "s150",
    "vector": "component",
    "note": null,
    "origin": null,
@@ -3377,7 +3375,7 @@
    "ink": [
     "#761113"
    ],
-   "shape": "s162",
+   "shape": "s151",
    "vector": "component",
    "note": null,
    "origin": null,
@@ -3397,13 +3395,13 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s163",
+   "shape": "s147",
    "vector": "component",
    "note": null,
    "origin": null,
    "sha256": "d8167da91a81dc4eeb1d9a88233230c3f2e0821988ad8cac3225cf77fc1927b1",
-   "master": "ios/ContinueBtn/Continue-TPD.png",
-   "variants": 1
+   "master": "ios/ContinueBtn/Continue-BS.png",
+   "variants": 5
   },
   {
    "platform": "ios",
@@ -3417,7 +3415,7 @@
    "ink": [
     "#005F7E"
    ],
-   "shape": "s164",
+   "shape": "s152",
    "vector": "component",
    "note": null,
    "origin": null,
@@ -3437,7 +3435,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s165",
+   "shape": "s153",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -3457,7 +3455,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s166",
+   "shape": "s154",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -3477,7 +3475,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s167",
+   "shape": "s155",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -3497,7 +3495,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s168",
+   "shape": "s156",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -3517,7 +3515,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s169",
+   "shape": "s157",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -3537,7 +3535,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s170",
+   "shape": "s158",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -3558,7 +3556,7 @@
     "#FEFEFE",
     "#E6E6E6"
    ],
-   "shape": "s171",
+   "shape": "s159",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -3578,7 +3576,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s172",
+   "shape": "s160",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -3598,7 +3596,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s173",
+   "shape": "s161",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -3618,7 +3616,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s174",
+   "shape": "s162",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -3638,7 +3636,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s175",
+   "shape": "s163",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -3658,7 +3656,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s176",
+   "shape": "s164",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -3678,7 +3676,7 @@
    "ink": [
     "#004E87"
    ],
-   "shape": "s177",
+   "shape": "s165",
    "vector": "redraw",
    "note": "A dotted curved arrow, not a menu icon: it pointed at the menu button in the old eNewspaper reader's first-launch tutorial overlay, deleted in December 2023 (Apps team, DREAMT-4753, 2026-12-08). Not used; not carried into the DS (DEC-35).",
    "origin": null,
@@ -3698,7 +3696,7 @@
    "ink": [
     "#333333"
    ],
-   "shape": "s178",
+   "shape": "s166",
    "vector": "symbol",
    "note": "An X with the word \"Close\" baked into the image (text in a PNG). Part of the old eNewspaper reader's first-launch tutorial overlay, deleted in December 2023 (Apps team, DREAMT-4753, 2026-12-08). Not used; not carried into the DS (DEC-35).",
    "origin": null,
@@ -3718,7 +3716,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s179",
+   "shape": "s167",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -3738,7 +3736,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s180",
+   "shape": "s168",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -3760,7 +3758,7 @@
     "#3A3A3C",
     "#DB475C"
    ],
-   "shape": "s181",
+   "shape": "s169",
    "vector": "keep-raster",
    "note": null,
    "origin": null,
@@ -3780,7 +3778,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s182",
+   "shape": "s170",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -3800,7 +3798,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s183",
+   "shape": "s171",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -3820,7 +3818,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s184",
+   "shape": "s172",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -3840,7 +3838,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s185",
+   "shape": "s173",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -3860,7 +3858,7 @@
    "ink": [
     "#C4C4C6"
    ],
-   "shape": "s186",
+   "shape": "s174",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -3880,7 +3878,7 @@
    "ink": [
     "#C4C4C6"
    ],
-   "shape": "s187",
+   "shape": "s175",
    "vector": "symbol",
    "note": "Named Up but drawn pointing right. Replaced by SF chevron.up, which points up (Karl, 2026-11-30, DSC-36).",
    "origin": null,
@@ -3900,13 +3898,13 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s188",
+   "shape": "s113",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "ee2092224899c5b0c0385f16530d47291a4a78446f01f19ed9df892060648069",
-   "master": "ios/General/CloseButton.png",
-   "variants": 1
+   "master": "android/Close and arrows/xbutton.png",
+   "variants": 2
   },
   {
    "platform": "ios",
@@ -3920,7 +3918,7 @@
    "ink": [
     "#FFFFFE"
    ],
-   "shape": "s189",
+   "shape": "s176",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -3940,7 +3938,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s190",
+   "shape": "s177",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -3960,7 +3958,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s191",
+   "shape": "s178",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -3980,7 +3978,7 @@
    "ink": [
     "#8A8A8E"
    ],
-   "shape": "s192",
+   "shape": "s179",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4000,7 +3998,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s193",
+   "shape": "s180",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4020,7 +4018,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s194",
+   "shape": "s181",
    "vector": "redraw",
    "note": null,
    "origin": "Washington Post PostKit (in TroncKit)",
@@ -4040,7 +4038,7 @@
    "ink": [
     "#1E4D82"
    ],
-   "shape": "s195",
+   "shape": "s182",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4060,7 +4058,7 @@
    "ink": [
     "#1E4D82"
    ],
-   "shape": "s196",
+   "shape": "s183",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4080,7 +4078,7 @@
    "ink": [
     "#969696"
    ],
-   "shape": "s197",
+   "shape": "s184",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4100,7 +4098,7 @@
    "ink": [
     "#969696"
    ],
-   "shape": "s198",
+   "shape": "s185",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4120,7 +4118,7 @@
    "ink": [
     "#50ACCD"
    ],
-   "shape": "s199",
+   "shape": "s186",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -4140,7 +4138,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s200",
+   "shape": "s187",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4160,7 +4158,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s201",
+   "shape": "s188",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4180,7 +4178,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s202",
+   "shape": "s189",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4200,7 +4198,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s203",
+   "shape": "s190",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4220,7 +4218,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s204",
+   "shape": "s191",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4240,7 +4238,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s205",
+   "shape": "s192",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4260,7 +4258,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s206",
+   "shape": "s193",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4280,7 +4278,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s207",
+   "shape": "s194",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4300,7 +4298,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s208",
+   "shape": "s195",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4320,7 +4318,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s209",
+   "shape": "s196",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4340,7 +4338,7 @@
    "ink": [
     "#1E4D82"
    ],
-   "shape": "s210",
+   "shape": "s197",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4362,7 +4360,7 @@
     "#1F5188",
     "#20528A"
    ],
-   "shape": "s211",
+   "shape": "s198",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4383,7 +4381,7 @@
     "#040404",
     "#1C1B1F"
    ],
-   "shape": "s212",
+   "shape": "s199",
    "vector": "keep-raster",
    "note": null,
    "origin": null,
@@ -4405,7 +4403,7 @@
     "#1B1711",
     "#050510"
    ],
-   "shape": "s213",
+   "shape": "s200",
    "vector": "keep-raster",
    "note": null,
    "origin": null,
@@ -4425,7 +4423,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s214",
+   "shape": "s201",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -4448,7 +4446,7 @@
     "#4E4D4A",
     "#3D3B38"
    ],
-   "shape": "s215",
+   "shape": "s202",
    "vector": "keep-raster",
    "note": null,
    "origin": null,
@@ -4468,7 +4466,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s216",
+   "shape": "s203",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -4491,7 +4489,7 @@
     "#23150C",
     "#221710"
    ],
-   "shape": "s217",
+   "shape": "s204",
    "vector": "keep-raster",
    "note": null,
    "origin": null,
@@ -4511,7 +4509,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s218",
+   "shape": "s205",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -4531,7 +4529,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s219",
+   "shape": "s206",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -4552,7 +4550,7 @@
     "#000000",
     "#100605"
    ],
-   "shape": "s220",
+   "shape": "s207",
    "vector": "keep-raster",
    "note": null,
    "origin": null,
@@ -4572,7 +4570,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s221",
+   "shape": "s208",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -4594,7 +4592,7 @@
     "#FFFFFF",
     "#414743"
    ],
-   "shape": "s222",
+   "shape": "s209",
    "vector": "keep-raster",
    "note": null,
    "origin": null,
@@ -4615,7 +4613,7 @@
     "#060707",
     "#101214"
    ],
-   "shape": "s223",
+   "shape": "s210",
    "vector": "keep-raster",
    "note": null,
    "origin": null,
@@ -4635,7 +4633,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s224",
+   "shape": "s211",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -4656,7 +4654,7 @@
     "#000000",
     "#776C78"
    ],
-   "shape": "s225",
+   "shape": "s212",
    "vector": "keep-raster",
    "note": null,
    "origin": null,
@@ -4676,7 +4674,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s226",
+   "shape": "s213",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -4696,7 +4694,7 @@
    "ink": [
     "#030300"
    ],
-   "shape": "s227",
+   "shape": "s214",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -4716,7 +4714,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s228",
+   "shape": "s215",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -4739,7 +4737,7 @@
     "#101018",
     "#181820"
    ],
-   "shape": "s229",
+   "shape": "s216",
    "vector": "keep-raster",
    "note": null,
    "origin": null,
@@ -4759,7 +4757,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s230",
+   "shape": "s217",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -4779,7 +4777,7 @@
    "ink": [
     "#1A1919"
    ],
-   "shape": "s231",
+   "shape": "s218",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -4800,7 +4798,7 @@
     "#0B0605",
     "#FFFFFF"
    ],
-   "shape": "s232",
+   "shape": "s219",
    "vector": "review",
    "note": null,
    "origin": "Washington Post PostKit (in TroncKit)",
@@ -4820,7 +4818,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s233",
+   "shape": "s220",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4840,7 +4838,7 @@
    "ink": [
     "#1955A5"
    ],
-   "shape": "s234",
+   "shape": "s221",
    "vector": "symbol",
    "note": "PostKit player: a clockwise arrow with \"15\", not a fast-forward glyph. Named skip-forward-15, iOS only; vector SF goforward.15 (DEC-29).",
    "origin": null,
@@ -4861,7 +4859,7 @@
     "#2A2A2A",
     "#D5D5D5"
    ],
-   "shape": "s235",
+   "shape": "s222",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4882,7 +4880,7 @@
     "#DDDDDD",
     "#5D5D5D"
    ],
-   "shape": "s236",
+   "shape": "s223",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4903,7 +4901,7 @@
     "#2A2A2A",
     "#D5D5D5"
    ],
-   "shape": "s237",
+   "shape": "s224",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4924,7 +4922,7 @@
     "#DDDDDD",
     "#5D5D5D"
    ],
-   "shape": "s238",
+   "shape": "s225",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4945,7 +4943,7 @@
     "#2A2A2A",
     "#D5D5D5"
    ],
-   "shape": "s239",
+   "shape": "s226",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4966,7 +4964,7 @@
     "#DDDDDD",
     "#5D5D5D"
    ],
-   "shape": "s240",
+   "shape": "s227",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -4987,13 +4985,13 @@
     "#1955A5",
     "#FFFFFF"
    ],
-   "shape": "s241",
+   "shape": "s228",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "5304dd176a63bfd59bb47f1c4b93783ef9045d36c850b55b5e681784d08251fa",
    "master": "ios/PostKit/button-pause.png",
-   "variants": 1
+   "variants": 2
   },
   {
    "platform": "ios",
@@ -5008,13 +5006,13 @@
     "#4473B1",
     "#FFFFFF"
    ],
-   "shape": "s242",
+   "shape": "s228",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "5b43e7c2af190d103e98bcc2e1874373c076d6548542c86a18588424f9196f61",
-   "master": "ios/PostKit/button-pause-dark.png",
-   "variants": 1
+   "master": "ios/PostKit/button-pause.png",
+   "variants": 2
   },
   {
    "platform": "ios",
@@ -5029,7 +5027,7 @@
     "#1955A5",
     "#FFFFFF"
    ],
-   "shape": "s243",
+   "shape": "s229",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -5050,7 +5048,7 @@
     "#1955A5",
     "#FFFFFF"
    ],
-   "shape": "s244",
+   "shape": "s230",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -5071,13 +5069,13 @@
     "#1955A5",
     "#FFFFFF"
    ],
-   "shape": "s245",
+   "shape": "s231",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "6fbef50920cb77d7a0587b09fb4393681e43617ab5243e9c82dbb31970f2b87c",
    "master": "ios/PostKit/button-play.png",
-   "variants": 1
+   "variants": 2
   },
   {
    "platform": "ios",
@@ -5092,13 +5090,13 @@
     "#4473B1",
     "#FFFFFF"
    ],
-   "shape": "s246",
+   "shape": "s231",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "73e3e43354ade4f8e73d23c2dce495a20ff1b1cf645474912d98ea87a2741863",
-   "master": "ios/PostKit/button-play-dark.png",
-   "variants": 1
+   "master": "ios/PostKit/button-play.png",
+   "variants": 2
   },
   {
    "platform": "ios",
@@ -5113,7 +5111,7 @@
     "#1955A5",
     "#FFFFFF"
    ],
-   "shape": "s247",
+   "shape": "s232",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -5134,13 +5132,13 @@
     "#1955A5",
     "#FFFFFF"
    ],
-   "shape": "s248",
+   "shape": "s233",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "a22694bf654a056a30e0d3584c6d15c48ae67ce1547b22fa4f75d1c77a797485",
    "master": "ios/PostKit/button-play-small.png",
-   "variants": 1
+   "variants": 2
   },
   {
    "platform": "ios",
@@ -5155,13 +5153,13 @@
     "#4473B1",
     "#FFFFFF"
    ],
-   "shape": "s249",
+   "shape": "s233",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "180735169e0105e844b4c86cfb8979fa56fc7fc9acc4acf4b922d0eb51795cb5",
-   "master": "ios/PostKit/button-play-small-dark.png",
-   "variants": 1
+   "master": "ios/PostKit/button-play-small.png",
+   "variants": 2
   },
   {
    "platform": "ios",
@@ -5175,7 +5173,7 @@
    "ink": [
     "#1955A5"
    ],
-   "shape": "s250",
+   "shape": "s234",
    "vector": "symbol",
    "note": "PostKit player: a counter-clockwise arrow with \"15\", not a rewind glyph. Named skip-back-15, iOS only; vector SF gobackward.15 (DEC-29).",
    "origin": null,
@@ -5196,7 +5194,7 @@
     "#EEEEEE",
     "#FFFFFF"
    ],
-   "shape": "s251",
+   "shape": "s235",
    "vector": "symbol",
    "note": "A wireframe cube with \"VIEW IN 3D\": the tap target of a 3D-model article embed whose code was deleted in December 2019 (Apps team, DREAMT-4753, 2026-12-08). Not used; not carried into the DS (DEC-35).",
    "origin": null,
@@ -5216,7 +5214,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s252",
+   "shape": "s236",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -5236,7 +5234,7 @@
    "ink": [
     "#0076FF"
    ],
-   "shape": "s253",
+   "shape": "s237",
    "vector": "symbol",
    "note": "A \"GIF\" badge, not a play button. Not used: its only layout is an animated-video article embed that has been switched off since April 2025 (Apps team, DREAMT-4753, 2026-12-08). Not carried into the DS; reported as a bug to delete (DEC-35).",
    "origin": null,
@@ -5256,7 +5254,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s254",
+   "shape": "s238",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -5276,7 +5274,7 @@
    "ink": [
     "#A5A9AC"
    ],
-   "shape": "s255",
+   "shape": "s239",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -5296,7 +5294,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s256",
+   "shape": "s240",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -5317,13 +5315,13 @@
     "#2A2A2A",
     "#F7F7F7"
    ],
-   "shape": "s257",
+   "shape": "s241",
    "vector": "symbol",
    "note": "Exclamation in a dark circle. Same drawing as player-offline-image: one icon, player-error, for both (DEC-28): Material error-fill / SF exclamationmark.circle.fill (DEC-29).",
    "origin": null,
    "sha256": "b41c030249df6379832fc97ccb91b7d75f535a52e619230b7c361a4b76a16904",
    "master": "ios/PostKit/player-error-image.png",
-   "variants": 1
+   "variants": 2
   },
   {
    "platform": "ios",
@@ -5338,13 +5336,13 @@
     "#2A2A2A",
     "#F7F7F7"
    ],
-   "shape": "s258",
+   "shape": "s241",
    "vector": "symbol",
    "note": "Same drawing as player-error-image: uses player-error (DEC-28).",
    "origin": null,
    "sha256": "b41c030249df6379832fc97ccb91b7d75f535a52e619230b7c361a4b76a16904",
-   "master": "ios/PostKit/player-offline-image.png",
-   "variants": 1
+   "master": "ios/PostKit/player-error-image.png",
+   "variants": 2
   },
   {
    "platform": "ios",
@@ -5359,7 +5357,7 @@
     "#E9E9E9",
     "#CCCCCC"
    ],
-   "shape": "s259",
+   "shape": "s242",
    "vector": "redraw",
    "note": null,
    "origin": "Washington Post PostKit (in TroncKit)",
@@ -5380,7 +5378,7 @@
     "#E9E9E9",
     "#CCCCCC"
    ],
-   "shape": "s260",
+   "shape": "s243",
    "vector": "redraw",
    "note": null,
    "origin": "Washington Post PostKit (in TroncKit)",
@@ -5400,7 +5398,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s261",
+   "shape": "s244",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -5420,7 +5418,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s262",
+   "shape": "s245",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -5440,7 +5438,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s263",
+   "shape": "s246",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -5463,7 +5461,7 @@
     "#52514D",
     "#47443F"
    ],
-   "shape": "s264",
+   "shape": "s247",
    "vector": "keep-raster",
    "note": null,
    "origin": "Washington Post PostKit (in TroncKit)",
@@ -5483,7 +5481,7 @@
    "ink": [
     "#54636D"
    ],
-   "shape": "s265",
+   "shape": "s248",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -5503,7 +5501,7 @@
    "ink": [
     "#55ACEE"
    ],
-   "shape": "s266",
+   "shape": "s249",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -5523,7 +5521,7 @@
    "ink": [
     "#697882"
    ],
-   "shape": "s267",
+   "shape": "s250",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -5543,7 +5541,7 @@
    "ink": [
     "#88C9F9"
    ],
-   "shape": "s268",
+   "shape": "s251",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -5563,7 +5561,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s269",
+   "shape": "s252",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -5583,7 +5581,7 @@
    "ink": [
     "#070707"
    ],
-   "shape": "s270",
+   "shape": "s253",
    "vector": "redraw",
    "note": null,
    "origin": "Washington Post PostKit (in TroncKit)",
@@ -5603,7 +5601,7 @@
    "ink": [
     "#F8F8F8"
    ],
-   "shape": "s271",
+   "shape": "s254",
    "vector": "redraw",
    "note": null,
    "origin": "Washington Post PostKit (in TroncKit)",
@@ -5624,7 +5622,7 @@
     "#000000",
     "#1A1A1B"
    ],
-   "shape": "s272",
+   "shape": "s255",
    "vector": "symbol",
    "note": "Two arrows pointing inward (exit full screen), not an X. Own name exit-full-screen; vector Material close_fullscreen / SF arrow.down.right.and.arrow.up.left (DEC-29).",
    "origin": null,
@@ -5644,7 +5642,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s273",
+   "shape": "s256",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -5664,7 +5662,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s274",
+   "shape": "s257",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -5684,13 +5682,13 @@
    "ink": [
     "#DAA520"
    ],
-   "shape": "s275",
+   "shape": "s258",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "a40217ad8fa457977683613ec686f6cbfa0a1bfbf4f4ad85d155bd076c1488b1",
    "master": "ios/SaveIcon/Saved-Filled-BS.png",
-   "variants": 1
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -5704,13 +5702,13 @@
    "ink": [
     "#1E4D82"
    ],
-   "shape": "s276",
+   "shape": "s258",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "393dffd1fd78623260ddcab08f4c2a612054dd94bc8397944dfd16f04ca7a119",
-   "master": "ios/SaveIcon/Saved-Filled-CT.png",
-   "variants": 1
+   "master": "ios/SaveIcon/Saved-Filled-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -5724,13 +5722,13 @@
    "ink": [
     "#3674A9"
    ],
-   "shape": "s277",
+   "shape": "s258",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "80db27309f2e146fb24bf66ac2e32abfeb7672da08c8bf52ce6758b9183dfdac",
-   "master": "ios/SaveIcon/Saved-Filled-DP.png",
-   "variants": 1
+   "master": "ios/SaveIcon/Saved-Filled-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -5744,13 +5742,13 @@
    "ink": [
     "#4FA8D1"
    ],
-   "shape": "s278",
+   "shape": "s258",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "de8c0ce02ab6397b1a7de099d031926c8da4d32082bc55ad6ec2090686548569",
-   "master": "ios/SaveIcon/Saved-Filled-Hartford.png",
-   "variants": 1
+   "master": "ios/SaveIcon/Saved-Filled-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -5764,13 +5762,13 @@
    "ink": [
     "#539CC4"
    ],
-   "shape": "s279",
+   "shape": "s258",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "8e38464540c685b7209ccf099ec545f7702a191516f3be9de37075379713730f",
-   "master": "ios/SaveIcon/Saved-Filled-MC.png",
-   "variants": 1
+   "master": "ios/SaveIcon/Saved-Filled-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -5784,13 +5782,13 @@
    "ink": [
     "#4492E0"
    ],
-   "shape": "s280",
+   "shape": "s258",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "e094b9b6f66aeff6aebec774c967a9a1b7583842015b0039db0cc260b914fb99",
-   "master": "ios/SaveIcon/Saved-Filled-NYDN.png",
-   "variants": 1
+   "master": "ios/SaveIcon/Saved-Filled-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -5804,13 +5802,13 @@
    "ink": [
     "#15919D"
    ],
-   "shape": "s281",
+   "shape": "s258",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "6c510ad040cd64ddb152c32b6303e21ba34a54bba6994e457f97368259f6b821",
-   "master": "ios/SaveIcon/Saved-Filled-Orlando.png",
-   "variants": 1
+   "master": "ios/SaveIcon/Saved-Filled-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -5824,13 +5822,13 @@
    "ink": [
     "#761113"
    ],
-   "shape": "s282",
+   "shape": "s258",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "49fffccd077a2a768939f59db5bb2b65a444b5d2cabb0c355ca15a5f2ae67655",
-   "master": "ios/SaveIcon/Saved-Filled-SS.png",
-   "variants": 1
+   "master": "ios/SaveIcon/Saved-Filled-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -5844,13 +5842,13 @@
    "ink": [
     "#005F7E"
    ],
-   "shape": "s283",
+   "shape": "s258",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "d63022e1b1c2ad34839dcc79d3f19de6df2a415cf7bdf1567153c4d3038949cc",
-   "master": "ios/SaveIcon/Saved-Filled-VP.png",
-   "variants": 1
+   "master": "ios/SaveIcon/Saved-Filled-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -5864,13 +5862,13 @@
    "ink": [
     "#15919D"
    ],
-   "shape": "s284",
+   "shape": "s259",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "e9861c3f735dd446322aebb6c5dd1e5496ef2ed7fb61bdff6d73ee82fa71fdbe",
    "master": "ios/SaveIcon/Saved-Unfilled-BS.png",
-   "variants": 1
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -5884,13 +5882,13 @@
    "ink": [
     "#1E4D82"
    ],
-   "shape": "s285",
+   "shape": "s259",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "4183d8a51292f7a96304904d2f7defe0350cf075c1a778ffda1fff976c36a9bf",
-   "master": "ios/SaveIcon/Saved-Unfilled-CT.png",
-   "variants": 1
+   "master": "ios/SaveIcon/Saved-Unfilled-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -5904,13 +5902,13 @@
    "ink": [
     "#3674A9"
    ],
-   "shape": "s286",
+   "shape": "s259",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "af45f79a709fe8900a1b0dfa1ffb7205725c0818644f6d24091cf2803c70f8c5",
-   "master": "ios/SaveIcon/Saved-Unfilled-DP.png",
-   "variants": 1
+   "master": "ios/SaveIcon/Saved-Unfilled-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -5925,13 +5923,13 @@
     "#4FA8D1",
     "#50A8D2"
    ],
-   "shape": "s287",
+   "shape": "s259",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "ce9529167b21adf937ce31e87d0d8b6a804d0a899a5ca25bc63df5dec3c3b92a",
-   "master": "ios/SaveIcon/Saved-Unfilled-Hartford.png",
-   "variants": 1
+   "master": "ios/SaveIcon/Saved-Unfilled-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -5945,13 +5943,13 @@
    "ink": [
     "#539CC4"
    ],
-   "shape": "s288",
+   "shape": "s259",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "c9a61be5b60f2013ce1aa2ab8a289d88d75186278c32b0346565a72960ee21c5",
-   "master": "ios/SaveIcon/Saved-Unfilled-MC.png",
-   "variants": 1
+   "master": "ios/SaveIcon/Saved-Unfilled-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -5965,13 +5963,13 @@
    "ink": [
     "#4492E0"
    ],
-   "shape": "s289",
+   "shape": "s259",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "9337045582340b8397cc5b7b44cf3bbacf406f65deeb4dd5b9302b3780d874ce",
-   "master": "ios/SaveIcon/Saved-Unfilled-NYDN.png",
-   "variants": 1
+   "master": "ios/SaveIcon/Saved-Unfilled-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -5985,13 +5983,13 @@
    "ink": [
     "#15919D"
    ],
-   "shape": "s290",
+   "shape": "s259",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "e9861c3f735dd446322aebb6c5dd1e5496ef2ed7fb61bdff6d73ee82fa71fdbe",
-   "master": "ios/SaveIcon/Saved-Unfilled-Orlando.png",
-   "variants": 1
+   "master": "ios/SaveIcon/Saved-Unfilled-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -6005,13 +6003,13 @@
    "ink": [
     "#761113"
    ],
-   "shape": "s291",
+   "shape": "s259",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "663ca39adf4b5ec8c18fa16cfd1cd5be772992623439bb9afd22743db12261cd",
-   "master": "ios/SaveIcon/Saved-Unfilled-SS.png",
-   "variants": 1
+   "master": "ios/SaveIcon/Saved-Unfilled-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -6026,13 +6024,13 @@
     "#005F7E",
     "#00607E"
    ],
-   "shape": "s292",
+   "shape": "s259",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "2f14db9c0e18d5b990eaab2de39d7ba759221aa6ec49126b15b315223bdb8e1e",
-   "master": "ios/SaveIcon/Saved-Unfilled-VP.png",
-   "variants": 1
+   "master": "ios/SaveIcon/Saved-Unfilled-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -6046,7 +6044,7 @@
    "ink": [
     "#0055FF"
    ],
-   "shape": "s293",
+   "shape": "s260",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -6066,7 +6064,7 @@
    "ink": [
     "#0055FF"
    ],
-   "shape": "s294",
+   "shape": "s261",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -6086,7 +6084,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s295",
+   "shape": "s262",
    "vector": "shipped-png",
    "note": null,
    "origin": null,
@@ -6106,7 +6104,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s296",
+   "shape": "s263",
    "vector": "shipped-png",
    "note": null,
    "origin": null,
@@ -6126,7 +6124,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s297",
+   "shape": "s264",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -6146,7 +6144,7 @@
    "ink": [
     "#DAA520"
    ],
-   "shape": "s298",
+   "shape": "s265",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -6166,7 +6164,7 @@
    "ink": [
     "#3674A9"
    ],
-   "shape": "s299",
+   "shape": "s266",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -6186,7 +6184,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s300",
+   "shape": "s267",
    "vector": "symbol",
    "note": "A phone outline; not listed in ICON-NAMES (no tab uses it per the Apps team tab list).",
    "origin": null,
@@ -6207,7 +6205,7 @@
     "#999999",
     "#A0A0A0"
    ],
-   "shape": "s301",
+   "shape": "s268",
    "vector": "shipped-png",
    "note": null,
    "origin": null,
@@ -6227,7 +6225,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s302",
+   "shape": "s269",
    "vector": "shipped-png",
    "note": null,
    "origin": null,
@@ -6248,7 +6246,7 @@
     "#1E1D1E",
     "#201F20"
    ],
-   "shape": "s303",
+   "shape": "s270",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -6269,7 +6267,7 @@
     "#4FA8D1",
     "#50A9D2"
    ],
-   "shape": "s304",
+   "shape": "s271",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -6289,7 +6287,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s305",
+   "shape": "s272",
    "vector": "redraw",
    "note": "The Chicago Tribune \"C\" (white): CT's market home icon, not the generic home.",
    "origin": null,
@@ -6309,7 +6307,7 @@
    "ink": [
     "#539CC4"
    ],
-   "shape": "s306",
+   "shape": "s273",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -6329,7 +6327,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s307",
+   "shape": "s274",
    "vector": "shipped-png",
    "note": "An open newspaper; never shown (Apps team, 2026-11-19: only an unused property refers to it). Not carried into the DS (Karl, 2026-11-25).",
    "origin": null,
@@ -6349,7 +6347,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s308",
+   "shape": "s275",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -6369,7 +6367,7 @@
    "ink": [
     "#15919D"
    ],
-   "shape": "s309",
+   "shape": "s276",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -6389,7 +6387,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s310",
+   "shape": "s277",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -6409,7 +6407,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s311",
+   "shape": "s278",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -6429,7 +6427,7 @@
    "ink": [
     "#761113"
    ],
-   "shape": "s312",
+   "shape": "s279",
    "vector": "redraw",
    "note": null,
    "origin": null,
@@ -6451,7 +6449,7 @@
     "#00607E",
     "#006080"
    ],
-   "shape": "s313",
+   "shape": "s280",
    "vector": "review",
    "note": null,
    "origin": null,
@@ -6471,13 +6469,13 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s314",
+   "shape": "s281",
    "vector": "shipped-png",
    "note": null,
    "origin": null,
    "sha256": "1c908c567f77778fb9a8d897a7314b76ef566f7a04e3314ea1ea689ec871826c",
    "master": "ios/Tab bar Your_news icons/YourNews-Black.png",
-   "variants": 1
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6491,13 +6489,13 @@
    "ink": [
     "#DAA520"
    ],
-   "shape": "s315",
+   "shape": "s281",
    "vector": "shipped-png",
    "note": null,
    "origin": null,
    "sha256": "5b82ed915d70093bee9670c7090a399f27f952538e5eddc39f9c2d5d588fb36f",
-   "master": "ios/Tab bar Your_news icons/YourNews-BS.png",
-   "variants": 1
+   "master": "ios/Tab bar Your_news icons/YourNews-Black.png",
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6511,13 +6509,13 @@
    "ink": [
     "#9DD1F6"
    ],
-   "shape": "s316",
+   "shape": "s281",
    "vector": "shipped-png",
    "note": null,
    "origin": null,
    "sha256": "4972dc229a653ded2b8c1c8ce4abf11f3ccfeefbd2a1829e201149c9bc3c5f56",
-   "master": "ios/Tab bar Your_news icons/YourNews-CT-Selected.png",
-   "variants": 1
+   "master": "ios/Tab bar Your_news icons/YourNews-Black.png",
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6531,13 +6529,13 @@
    "ink": [
     "#3674A9"
    ],
-   "shape": "s317",
+   "shape": "s281",
    "vector": "shipped-png",
    "note": null,
    "origin": null,
    "sha256": "c7db357d308211fde0072e4419bad1284ad780aed915ed538ca8a2023b305cf1",
-   "master": "ios/Tab bar Your_news icons/YourNews-DP.png",
-   "variants": 1
+   "master": "ios/Tab bar Your_news icons/YourNews-Black.png",
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6552,13 +6550,13 @@
     "#4FA8D1",
     "#50A9D1"
    ],
-   "shape": "s318",
+   "shape": "s281",
    "vector": "shipped-png",
    "note": null,
    "origin": null,
    "sha256": "6457e5fcb2dc54195bb1664293009b2278a0d25ed9a639f85762ae46b2291d9e",
-   "master": "ios/Tab bar Your_news icons/YourNews-Hart.png",
-   "variants": 1
+   "master": "ios/Tab bar Your_news icons/YourNews-Black.png",
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6572,13 +6570,13 @@
    "ink": [
     "#539CC4"
    ],
-   "shape": "s319",
+   "shape": "s281",
    "vector": "shipped-png",
    "note": null,
    "origin": null,
    "sha256": "772c35336efd9a4918a94fd9b41c703657d47543feb627ab27502eaefd5a2497",
-   "master": "ios/Tab bar Your_news icons/YourNews-MC.png",
-   "variants": 1
+   "master": "ios/Tab bar Your_news icons/YourNews-Black.png",
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6592,13 +6590,13 @@
    "ink": [
     "#4492E0"
    ],
-   "shape": "s320",
+   "shape": "s281",
    "vector": "shipped-png",
    "note": null,
    "origin": null,
    "sha256": "3413f5d6ec2aef9077e746016ec6d42603970973470ae4c1290dea60b391163a",
-   "master": "ios/Tab bar Your_news icons/YourNews-NYDN.png",
-   "variants": 1
+   "master": "ios/Tab bar Your_news icons/YourNews-Black.png",
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6612,13 +6610,13 @@
    "ink": [
     "#15919D"
    ],
-   "shape": "s321",
+   "shape": "s281",
    "vector": "shipped-png",
    "note": null,
    "origin": null,
    "sha256": "3eaf0e4862f7904e092382e76e17fcc5aa822e9978947004269463c0f9ee5b32",
-   "master": "ios/Tab bar Your_news icons/YourNews-OS.png",
-   "variants": 1
+   "master": "ios/Tab bar Your_news icons/YourNews-Black.png",
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6632,13 +6630,13 @@
    "ink": [
     "#761113"
    ],
-   "shape": "s322",
+   "shape": "s281",
    "vector": "shipped-png",
    "note": null,
    "origin": null,
    "sha256": "0aef64d7562823a228229f96b7d8b4bfd3673943dca3c36902f677d77cc50859",
-   "master": "ios/Tab bar Your_news icons/YourNews-SS.png",
-   "variants": 1
+   "master": "ios/Tab bar Your_news icons/YourNews-Black.png",
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6653,13 +6651,13 @@
     "#005F7E",
     "#00607F"
    ],
-   "shape": "s323",
+   "shape": "s281",
    "vector": "shipped-png",
    "note": null,
    "origin": null,
    "sha256": "ce43f7a8cccea8f5f914cd754c874e727879a5b85d242e13fcc839d5f1b55441",
-   "master": "ios/Tab bar Your_news icons/YourNews-VP.png",
-   "variants": 1
+   "master": "ios/Tab bar Your_news icons/YourNews-Black.png",
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6673,7 +6671,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s324",
+   "shape": "s282",
    "vector": "shipped-png",
    "note": null,
    "origin": null,
@@ -6693,13 +6691,13 @@
    "ink": [
     "#DAA520"
    ],
-   "shape": "s325",
+   "shape": "s283",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "649b2a526eed7910f27eaf6f97b1c09df25d80531c191ec7ebcc4cc1ee3afa62",
    "master": "ios/Tab bar save icons/Saved---BS.png",
-   "variants": 1
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6713,13 +6711,13 @@
    "ink": [
     "#4FA8D1"
    ],
-   "shape": "s326",
+   "shape": "s283",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "e88b423f0ba04635207aa6ffe3620ecea03a895b3d92f609aa6f4d2121b19be8",
-   "master": "ios/Tab bar save icons/Saved---Hart.png",
-   "variants": 1
+   "master": "ios/Tab bar save icons/Saved---BS.png",
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6733,13 +6731,13 @@
    "ink": [
     "#539CC4"
    ],
-   "shape": "s327",
+   "shape": "s283",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "0abeca7eaa3e9a66a70e914b035fdc8627bf201a0aaee61c325b58270d080cb8",
-   "master": "ios/Tab bar save icons/Saved---MC.png",
-   "variants": 1
+   "master": "ios/Tab bar save icons/Saved---BS.png",
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6753,13 +6751,13 @@
    "ink": [
     "#761113"
    ],
-   "shape": "s328",
+   "shape": "s283",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "43aafb2a23eacfcb3a6337b29529bb81571e5d87a0d2f14b6be7ece13fd55d52",
-   "master": "ios/Tab bar save icons/Saved---SS.png",
-   "variants": 1
+   "master": "ios/Tab bar save icons/Saved---BS.png",
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6773,7 +6771,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s329",
+   "shape": "s284",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -6793,13 +6791,13 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s330",
+   "shape": "s283",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "aa6b6a557f7e72dfc4b67d855f360cb9374212f360b81961faf3575ff3b34d16",
-   "master": "ios/Tab bar save icons/Saved--Black.png",
-   "variants": 1
+   "master": "ios/Tab bar save icons/Saved---BS.png",
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6813,13 +6811,13 @@
    "ink": [
     "#15919D"
    ],
-   "shape": "s331",
+   "shape": "s283",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "51da0425ea3b2586d67ae9b56c33e9fc7129b98cf204a051452dd9cf7a5147b9",
-   "master": "ios/Tab bar save icons/Saved--OS.png",
-   "variants": 1
+   "master": "ios/Tab bar save icons/Saved---BS.png",
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6833,13 +6831,13 @@
    "ink": [
     "#005F7E"
    ],
-   "shape": "s332",
+   "shape": "s283",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "34885ec8aa470d967aca5a4f8f66bca460472b8e6a7bd34ce9e6e07109de6a95",
-   "master": "ios/Tab bar save icons/Saved--VP.png",
-   "variants": 1
+   "master": "ios/Tab bar save icons/Saved---BS.png",
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6853,13 +6851,13 @@
    "ink": [
     "#9DD1F6"
    ],
-   "shape": "s333",
+   "shape": "s283",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "0d736b3eefe8e3c0585521976517afef0d76b67b471218a6e92061de012a62a3",
-   "master": "ios/Tab bar save icons/Saved-CT---Selected.png",
-   "variants": 1
+   "master": "ios/Tab bar save icons/Saved---BS.png",
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6873,13 +6871,13 @@
    "ink": [
     "#3674A9"
    ],
-   "shape": "s334",
+   "shape": "s283",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "bb5d0e1fb67ba10fb0ab254d68635c278a1f6d87bef84d955cb39eba99fe28db",
-   "master": "ios/Tab bar save icons/Saved--DP.png",
-   "variants": 1
+   "master": "ios/Tab bar save icons/Saved---BS.png",
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6893,13 +6891,13 @@
    "ink": [
     "#4492E0"
    ],
-   "shape": "s335",
+   "shape": "s283",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "08077fe3e95706f07b68280315982cf80171b2a23f0f907219b46714fa993eee",
-   "master": "ios/Tab bar save icons/Saved--NYDN.png",
-   "variants": 1
+   "master": "ios/Tab bar save icons/Saved---BS.png",
+   "variants": 10
   },
   {
    "platform": "ios",
@@ -6913,13 +6911,13 @@
    "ink": [
     "#1E4D82"
    ],
-   "shape": "s336",
+   "shape": "s285",
    "vector": "component",
    "note": null,
    "origin": null,
    "sha256": "2d6f22d505949b872c1262ef22fa6010e8ca8f8effdf38c5381da8aed701d2e5",
    "master": "ios/Topic Selection Button/ButtonWithCheckmark.png",
-   "variants": 1
+   "variants": 3
   },
   {
    "platform": "ios",
@@ -6933,13 +6931,13 @@
    "ink": [
     "#779DCF"
    ],
-   "shape": "s337",
+   "shape": "s286",
    "vector": "component",
    "note": null,
    "origin": null,
    "sha256": "53c6d41608c8a6713ecbf93fc1af84e9de2b19e69ddb4b28804bcc9f79b753dd",
    "master": "ios/Topic Selection Button/TopicSelection-BS.png",
-   "variants": 1
+   "variants": 4
   },
   {
    "platform": "ios",
@@ -6953,7 +6951,7 @@
    "ink": [
     "#C1C8CB"
    ],
-   "shape": "s338",
+   "shape": "s287",
    "vector": "component",
    "note": null,
    "origin": null,
@@ -6973,13 +6971,13 @@
    "ink": [
     "#4FA8D1"
    ],
-   "shape": "s339",
+   "shape": "s286",
    "vector": "component",
    "note": null,
    "origin": null,
    "sha256": "5aa93abef6b6e0ef4d705f39ebcd6c2084653ebe05cb03a1fec4592d92015a8b",
-   "master": "ios/Topic Selection Button/TopicSelection-Hart.png",
-   "variants": 1
+   "master": "ios/Topic Selection Button/TopicSelection-BS.png",
+   "variants": 4
   },
   {
    "platform": "ios",
@@ -6993,13 +6991,13 @@
    "ink": [
     "#539CC4"
    ],
-   "shape": "s340",
+   "shape": "s286",
    "vector": "component",
    "note": null,
    "origin": null,
    "sha256": "b0526124d22e051d79e2262efc1e773af68384dfaa5dfb4cacf465fb584c2783",
-   "master": "ios/Topic Selection Button/TopicSelection-MC.png",
-   "variants": 1
+   "master": "ios/Topic Selection Button/TopicSelection-BS.png",
+   "variants": 4
   },
   {
    "platform": "ios",
@@ -7013,13 +7011,13 @@
    "ink": [
     "#4492E0"
    ],
-   "shape": "s341",
+   "shape": "s286",
    "vector": "component",
    "note": null,
    "origin": null,
    "sha256": "00b80b12a27dca6a209e31b7435346320a76ef0db2c8ff495f5acc56257f7336",
-   "master": "ios/Topic Selection Button/TopicSelection-NYDN.png",
-   "variants": 1
+   "master": "ios/Topic Selection Button/TopicSelection-BS.png",
+   "variants": 4
   },
   {
    "platform": "ios",
@@ -7033,7 +7031,7 @@
    "ink": [
     "#15919D"
    ],
-   "shape": "s342",
+   "shape": "s288",
    "vector": "component",
    "note": null,
    "origin": null,
@@ -7053,13 +7051,13 @@
    "ink": [
     "#761113"
    ],
-   "shape": "s343",
+   "shape": "s285",
    "vector": "component",
    "note": null,
    "origin": null,
    "sha256": "fbb2055be9978013c7c0d4bee0c7f9d2181b039132331a2b9641e29540807188",
-   "master": "ios/Topic Selection Button/TopicSelection-SS.png",
-   "variants": 1
+   "master": "ios/Topic Selection Button/ButtonWithCheckmark.png",
+   "variants": 3
   },
   {
    "platform": "ios",
@@ -7073,7 +7071,7 @@
    "ink": [
     "#000000"
    ],
-   "shape": "s344",
+   "shape": "s289",
    "vector": "component",
    "note": null,
    "origin": null,
@@ -7093,13 +7091,13 @@
    "ink": [
     "#005F7E"
    ],
-   "shape": "s345",
+   "shape": "s285",
    "vector": "component",
    "note": null,
    "origin": null,
    "sha256": "4789bc244ff093bf5ea44b7ee770d05ab269e3e5fc4a2e855eef532e6531d67d",
-   "master": "ios/Topic Selection Button/TopicSelection-VP.png",
-   "variants": 1
+   "master": "ios/Topic Selection Button/ButtonWithCheckmark.png",
+   "variants": 3
   },
   {
    "platform": "ios",
@@ -7114,13 +7112,13 @@
     "#779DCF",
     "#789ED0"
    ],
-   "shape": "s346",
+   "shape": "s290",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "8d31ee46113cab0a8467beab57f4fe87697d4894b0296245f9d134e8ac097f42",
    "master": "ios/Uncheck/Uncheck-BS.png",
-   "variants": 1
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -7134,13 +7132,13 @@
    "ink": [
     "#C1C8CB"
    ],
-   "shape": "s347",
+   "shape": "s290",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "fe44a1de0b2caab543027e212858aec73940f145324842f1b99dceed7268dace",
-   "master": "ios/Uncheck/Uncheck-Grey.png",
-   "variants": 1
+   "master": "ios/Uncheck/Uncheck-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -7155,13 +7153,13 @@
     "#4FA8D1",
     "#50A9D2"
    ],
-   "shape": "s348",
+   "shape": "s290",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "8f9f2d3be5a64905414478f0c9bcc0dd2c8dc510222700d959d8d55babe6a040",
-   "master": "ios/Uncheck/Uncheck-Hart.png",
-   "variants": 1
+   "master": "ios/Uncheck/Uncheck-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -7175,13 +7173,13 @@
    "ink": [
     "#539CC4"
    ],
-   "shape": "s349",
+   "shape": "s290",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "0c14401eb84f3c33d878f1dfdd00c67bf3de8ac82d548f9adb24923d5d4483d8",
-   "master": "ios/Uncheck/Uncheck-MC.png",
-   "variants": 1
+   "master": "ios/Uncheck/Uncheck-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -7195,13 +7193,13 @@
    "ink": [
     "#4492E0"
    ],
-   "shape": "s350",
+   "shape": "s290",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "ca019e1a762b7d431ad9c4110dfd8d2ed7087d10b57fe89398da6396d862d271",
-   "master": "ios/Uncheck/Uncheck-NYDN.png",
-   "variants": 1
+   "master": "ios/Uncheck/Uncheck-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -7215,13 +7213,13 @@
    "ink": [
     "#15919D"
    ],
-   "shape": "s351",
+   "shape": "s290",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "a5a185532d7d949d55b4f256805a42bf96a81de5d9a87db5e12180d6e881e9d0",
-   "master": "ios/Uncheck/Uncheck-OS.png",
-   "variants": 1
+   "master": "ios/Uncheck/Uncheck-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -7235,13 +7233,13 @@
    "ink": [
     "#761113"
    ],
-   "shape": "s352",
+   "shape": "s290",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "6f172915ffb8d9ea74cee6e8581215efbd456f64e185f1258a7e44bb32206b2b",
-   "master": "ios/Uncheck/Uncheck-SS.png",
-   "variants": 1
+   "master": "ios/Uncheck/Uncheck-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -7256,13 +7254,13 @@
     "#005F7E",
     "#00607F"
    ],
-   "shape": "s353",
+   "shape": "s290",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "87cae6a83cfbfc4a366f91c0f6398e4b8834348c2e4e6a75d470950318dd678b",
-   "master": "ios/Uncheck/Uncheck-VP.png",
-   "variants": 1
+   "master": "ios/Uncheck/Uncheck-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -7276,13 +7274,13 @@
    "ink": [
     "#1E4D82"
    ],
-   "shape": "s354",
+   "shape": "s290",
    "vector": "symbol",
    "note": null,
    "origin": null,
    "sha256": "e59b65abfb9e98deb57d598c1e36c56b3d5744d16813c0f0d799b6306c55bc77",
-   "master": "ios/Uncheck/Unchecked.png",
-   "variants": 1
+   "master": "ios/Uncheck/Uncheck-BS.png",
+   "variants": 9
   },
   {
    "platform": "ios",
@@ -7296,7 +7294,7 @@
    "ink": [
     "#FFFFFF"
    ],
-   "shape": "s355",
+   "shape": "s291",
    "vector": "symbol",
    "note": null,
    "origin": null,
@@ -7319,7 +7317,7 @@
     "#CFCFCF",
     "#D0D0D0"
    ],
-   "shape": "s356",
+   "shape": "s292",
    "vector": "keep-raster",
    "note": null,
    "origin": null,

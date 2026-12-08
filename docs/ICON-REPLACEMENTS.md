@@ -76,13 +76,13 @@ SF weight (iOS files): Karl's choice (2026-11-30): Regular everywhere, the close
 | android | `ic_topic_selected.png` | `checked` | `check` | `checkmark` |  |  | 0.381 |
 | android | `radio_button_on.png` | `checked` | `radio_button_checked` | `smallcircle.filled.circle` |  |  | 0.805 |
 | ios | `Checked.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 | 0.943 |
-| ios | `Checkmark-BS.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 |  |
-| ios | `Checkmark-Hart.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 |  |
-| ios | `Checkmark-MC.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 |  |
-| ios | `Checkmark-NYDN.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 |  |
-| ios | `Checkmark-OS.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 |  |
-| ios | `Checkmark-SS.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 |  |
-| ios | `Checkmark-VP.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 |  |
+| ios | `Checkmark-BS.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 | 0.943 |
+| ios | `Checkmark-Hart.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 | 0.943 |
+| ios | `Checkmark-MC.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 | 0.943 |
+| ios | `Checkmark-NYDN.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 | 0.943 |
+| ios | `Checkmark-OS.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 | 0.943 |
+| ios | `Checkmark-SS.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 | 0.943 |
+| ios | `Checkmark-VP.png` | `checked` | `check_circle-fill` | `checkmark.circle.fill` | regular | close 0.979 | 0.943 |
 | ios | `GreyCheckmark.png` | `checked` | `check` | `checkmark` | regular | close 0.906 | 0.39 |
 | ios | `WhiteCheckmark.png` | `checked` | `check_circle` | `checkmark.circle` | regular | close 0.934 | 0.781 |
 | android | `close_player_button.png` | `close` | `close` | `xmark` |  |  | 0.667 |
@@ -91,7 +91,7 @@ SF weight (iOS files): Karl's choice (2026-11-30): Regular everywhere, the close
 | android | `ic_persistent_player_close.svg` | `close` | `close` | `xmark` |  |  | 0.775 |
 | android | `xbutton.png` | `close` | `close` | `xmark` |  |  | 0.376 |
 | ios | `BannerCloseLight.png` | `close` | `close` | `xmark` | regular | close 0.955 | 0.565 |
-| ios | `CloseButton.png` | `close` | `close` | `xmark` | regular | close 0.774 |  |
+| ios | `CloseButton.png` | `close` | `close` | `xmark` | regular | close 0.774 | 0.376 |
 | android | `ic_clear_search.svg` | `close-circle` | `cancel-fill` | `xmark.circle.fill` |  |  |  |
 | ios | `button-miniplayer-close-dark.png` | `close-circle` | `close` | `xmark` | regular | close 0.963 |  |
 | ios | `button-miniplayer-close.png` | `close-circle` | `close` | `xmark` | regular | close 0.963 |  |
@@ -149,7 +149,7 @@ SF weight (iOS files): Karl's choice (2026-11-30): Regular everywhere, the close
 | ios | `button-play.png` | `play` | `play_circle-fill` | `play.circle.fill` | regular | close 0.962 |  |
 | ios | `embed-play.png` | `play` | `play_circle-fill` | `play.circle.fill` | regular | differs 0.586 |  |
 | ios | `player-error-image.png` | `player-error` | `error-fill` | `exclamationmark.circle.fill` | regular | close 0.975 | 0.961 |
-| ios | `player-offline-image.png` | `player-error` | `error-fill` | `exclamationmark.circle.fill` | regular | close 0.975 |  |
+| ios | `player-offline-image.png` | `player-error` | `error-fill` | `exclamationmark.circle.fill` | regular | close 0.975 | 0.961 |
 | ios | `rating-star-empty.png` | `rating-star-empty` | `star` | `star` | regular | close 0.855 | 0.884 |
 | ios | `rating-star-full.png` | `rating-star-full` | `star-fill` | `star.fill` | regular | close 0.929 | 0.944 |
 | ios | `rating-star-half.png` | `rating-star-half` | `star_half-fill` | `star.leadinghalf.filled` | regular | close 0.888 | 0.921 |
@@ -158,14 +158,14 @@ SF weight (iOS files): Karl's choice (2026-11-30): Regular everywhere, the close
 | android | `ic_bookmark_outline.png` | `save` | `bookmark` | `bookmark` |  |  | 0.759 |
 | android | `ic_btn_unsave.png` | `save` | `bookmark` | `bookmark` |  |  | 0.349 |
 | ios | `Saved-Unfilled-BS.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 | 0.346 |
-| ios | `Saved-Unfilled-CT.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 |  |
-| ios | `Saved-Unfilled-DP.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 |  |
-| ios | `Saved-Unfilled-Hartford.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 |  |
-| ios | `Saved-Unfilled-MC.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 |  |
-| ios | `Saved-Unfilled-NYDN.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 |  |
-| ios | `Saved-Unfilled-Orlando.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 |  |
-| ios | `Saved-Unfilled-SS.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 |  |
-| ios | `Saved-Unfilled-VP.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 |  |
+| ios | `Saved-Unfilled-CT.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 | 0.346 |
+| ios | `Saved-Unfilled-DP.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 | 0.346 |
+| ios | `Saved-Unfilled-Hartford.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 | 0.346 |
+| ios | `Saved-Unfilled-MC.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 | 0.346 |
+| ios | `Saved-Unfilled-NYDN.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 | 0.346 |
+| ios | `Saved-Unfilled-Orlando.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 | 0.346 |
+| ios | `Saved-Unfilled-SS.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 | 0.346 |
+| ios | `Saved-Unfilled-VP.png` | `save` | `bookmark` | `bookmark` | regular | close 0.916 | 0.346 |
 | ios | `Unsaved-Article.png` | `save` | `bookmark` | `bookmark` | regular | close 0.874 | 0.388 |
 | ios | `nav-save-unfilled.png` | `save` | `bookmark` | `bookmark` | regular | close 0.817 | 0.253 |
 | android | `card_star_default.png` | `saved` | `star` | `star` |  |  | 0.76 |
@@ -243,14 +243,14 @@ SF weight (iOS files): Karl's choice (2026-11-30): Regular everywhere, the close
 | ios | `textsizesmall.png` | `text-size-smaller` | `text_decrease` | `textformat.size.smaller` | regular | close 0.768 | 0.147 |
 | android | `radio_button_off.png` | `unchecked` | `radio_button_unchecked` | `circle` |  |  | 0.727 |
 | ios | `Uncheck-BS.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 | 0.898 |
-| ios | `Uncheck-Grey.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 |  |
-| ios | `Uncheck-Hart.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 |  |
-| ios | `Uncheck-MC.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 |  |
-| ios | `Uncheck-NYDN.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 |  |
-| ios | `Uncheck-OS.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 |  |
-| ios | `Uncheck-SS.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 |  |
-| ios | `Uncheck-VP.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 |  |
-| ios | `Unchecked.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 |  |
+| ios | `Uncheck-Grey.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 | 0.898 |
+| ios | `Uncheck-Hart.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 | 0.898 |
+| ios | `Uncheck-MC.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 | 0.898 |
+| ios | `Uncheck-NYDN.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 | 0.898 |
+| ios | `Uncheck-OS.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 | 0.898 |
+| ios | `Uncheck-SS.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 | 0.898 |
+| ios | `Uncheck-VP.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 | 0.898 |
+| ios | `Unchecked.png` | `unchecked` | `radio_button_unchecked` | `circle` | regular | close 0.922 | 0.898 |
 | android | `ic_unfollow_topic.png` | `unfollow-topic` | — | — |  |  |  |
 | ios | `BTN_UnFollowTopic.png` | `unfollow-topic` | — | `text.badge.minus` | regular | differs 0.662 |  |
 | ios | `Minus-CT.png` | `unfollow-topic` | `do_not_disturb_on` | `minus.circle` | regular | close 0.921 | 0.849 |

@@ -1340,7 +1340,7 @@
    "name": "checked",
    "material": "check_circle-fill",
    "sf": "checkmark.circle.fill",
-   "shape_rank": null,
+   "shape_rank": 0.943,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.979
@@ -1352,7 +1352,7 @@
    "name": "checked",
    "material": "check_circle-fill",
    "sf": "checkmark.circle.fill",
-   "shape_rank": null,
+   "shape_rank": 0.943,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.979
@@ -1364,7 +1364,7 @@
    "name": "checked",
    "material": "check_circle-fill",
    "sf": "checkmark.circle.fill",
-   "shape_rank": null,
+   "shape_rank": 0.943,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.979
@@ -1376,7 +1376,7 @@
    "name": "checked",
    "material": "check_circle-fill",
    "sf": "checkmark.circle.fill",
-   "shape_rank": null,
+   "shape_rank": 0.943,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.979
@@ -1388,7 +1388,7 @@
    "name": "checked",
    "material": "check_circle-fill",
    "sf": "checkmark.circle.fill",
-   "shape_rank": null,
+   "shape_rank": 0.943,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.979
@@ -1400,7 +1400,7 @@
    "name": "checked",
    "material": "check_circle-fill",
    "sf": "checkmark.circle.fill",
-   "shape_rank": null,
+   "shape_rank": 0.943,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.979
@@ -1412,7 +1412,7 @@
    "name": "checked",
    "material": "check_circle-fill",
    "sf": "checkmark.circle.fill",
-   "shape_rank": null,
+   "shape_rank": 0.943,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.979
@@ -1628,7 +1628,7 @@
    "name": "close",
    "material": "close",
    "sf": "xmark",
-   "shape_rank": null,
+   "shape_rank": 0.376,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.774
@@ -2105,7 +2105,7 @@
    "name": "player-error",
    "material": "error-fill",
    "sf": "exclamationmark.circle.fill",
-   "shape_rank": null,
+   "shape_rank": 0.961,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.975
@@ -2321,7 +2321,7 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": null,
+   "shape_rank": 0.346,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.916
@@ -2333,7 +2333,7 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": null,
+   "shape_rank": 0.346,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.916
@@ -2345,7 +2345,7 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": null,
+   "shape_rank": 0.346,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.916
@@ -2357,7 +2357,7 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": null,
+   "shape_rank": 0.346,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.916
@@ -2369,7 +2369,7 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": null,
+   "shape_rank": 0.346,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.916
@@ -2381,7 +2381,7 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": null,
+   "shape_rank": 0.346,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.916
@@ -2393,7 +2393,7 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": null,
+   "shape_rank": 0.346,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.916
@@ -2405,7 +2405,7 @@
    "name": "save",
    "material": "bookmark",
    "sf": "bookmark",
-   "shape_rank": null,
+   "shape_rank": 0.346,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.916
@@ -2777,7 +2777,7 @@
    "name": "unchecked",
    "material": "radio_button_unchecked",
    "sf": "circle",
-   "shape_rank": null,
+   "shape_rank": 0.898,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.922
@@ -2789,7 +2789,7 @@
    "name": "unchecked",
    "material": "radio_button_unchecked",
    "sf": "circle",
-   "shape_rank": null,
+   "shape_rank": 0.898,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.922
@@ -2801,7 +2801,7 @@
    "name": "unchecked",
    "material": "radio_button_unchecked",
    "sf": "circle",
-   "shape_rank": null,
+   "shape_rank": 0.898,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.922
@@ -2813,7 +2813,7 @@
    "name": "unchecked",
    "material": "radio_button_unchecked",
    "sf": "circle",
-   "shape_rank": null,
+   "shape_rank": 0.898,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.922
@@ -2825,7 +2825,7 @@
    "name": "unchecked",
    "material": "radio_button_unchecked",
    "sf": "circle",
-   "shape_rank": null,
+   "shape_rank": 0.898,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.922
@@ -2837,7 +2837,7 @@
    "name": "unchecked",
    "material": "radio_button_unchecked",
    "sf": "circle",
-   "shape_rank": null,
+   "shape_rank": 0.898,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.922
@@ -2849,7 +2849,7 @@
    "name": "unchecked",
    "material": "radio_button_unchecked",
    "sf": "circle",
-   "shape_rank": null,
+   "shape_rank": 0.898,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.922
@@ -2861,7 +2861,7 @@
    "name": "unchecked",
    "material": "radio_button_unchecked",
    "sf": "circle",
-   "shape_rank": null,
+   "shape_rank": 0.898,
    "sf_weight": "regular",
    "sf_match": "close",
    "sf_score": 0.922

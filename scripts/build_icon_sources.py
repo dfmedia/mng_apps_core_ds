@@ -174,11 +174,15 @@ def colours(a):
 def shape_groups(assets):
     """Same drawing in another colour → same shape id. Compares the opaque mask and the light-ink mask
     (so a white glyph on different coloured buttons only matches when the glyph matches)."""
-    try:
-        from PIL import Image
-        import numpy as np
-    except ImportError:
-        return {}
+    # Needs every style-guide PNG on disk. Without them the grouping silently came out empty on 2026-12-07 (287 drawings
+    # became 355), so stop instead (DEC-36). Stage Karl's downloads/style-guides/ first (zip it on his Mac, stage, unzip).
+    from PIL import Image
+    import numpy as np
+    gone = [a['platform'] + '/' + a['folder'] + '/' + a['file'] for a in assets
+            if a['format'] == 'png' and not os.path.exists(os.path.join(SG, a['platform'], a['folder'], a['file']))]
+    if gone:
+        raise SystemExit(f'{len(gone)} style-guide PNGs missing in downloads/style-guides/ (e.g. {gone[0]}): '
+                         'stage Karl\'s copy first; the same-drawing groups need every file')
     def masks(a):
         p = os.path.join(SG, a['platform'], a['folder'], a['file'])
         if not os.path.exists(p):
