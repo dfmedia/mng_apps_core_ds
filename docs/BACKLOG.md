@@ -21,7 +21,7 @@ Built = done everywhere except the code is not used in an app yet. Generated cod
 
 ## Suggested order
 
-1. Apps team: DREAMT-4753 1.1, 1.2, 1.4 (then update the three design systems and refresh the bug report Google Doc)
+1. Nothing left to build: all 121 items built or done, libraries published 2026-12-08
 
 ## Foundations
 
