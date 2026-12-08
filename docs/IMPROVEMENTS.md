@@ -18,8 +18,8 @@ Source: iOS TroncKit @ `e30ad2585` (via the App iOS Design System artifact). Dat
 | CLR-03 | Color | Selected tab icon contrast | 34 markets | PROPOSED |
 | CLR-04 | Color | White label on primary button; iOS text link on white | 15 + 9 markets | REQUIRED (DEC-07) |
 | CLR-05 | Color | White text on section header band | 6 markets | PROPOSED |
-| CLR-06 | Color | Merge near-duplicate brand hexes | 59 → ~45 unique values | PROPOSED |
-| CLR-07 | Color | Collapse identical market palettes into shared themes | 77 markets → 45 palettes | PROPOSED |
+| CLR-06 | Color | Merge near-duplicate brand hexes | 59 → ~45 unique values | DONE (DEC-37, 2026-12-08): pursued; 2 merged, the rest kept |
+| CLR-07 | Color | Collapse identical market palettes into shared themes | 77 markets → 45 palettes | DONE (DEC-37, 2026-12-08): pursued; no palettes merged |
 | CTRL-01 | Controls | Bring touch targets to 44 pt | Checkbox (30), social icons (24) | PROPOSED |
 | CTRL-02 | Buttons | Add Secondary, Text, Disabled and Loading button states | All markets | NOT PURSUED (2026-11-10; pilot built Disabled and Text link, DEC-07) |
 | BTN-01 | Buttons | One primary button height for both apps (iOS 44 provisional, Android 60) | All markets | FUTURE (DEC-07) |
@@ -142,7 +142,7 @@ The first pass (iOS shipped values, 2026-10-16) found 22 markets. Since then DEC
 | OS | `#15919d` · 21, 145, 157 | 3.77:1 | `#00838f` · 0, 131, 143 | 4.52:1 | 5.57:1 |
 | SGVT | `#ff6900` · 255, 105, 0 | 2.89:1 | `#d64200` · 214, 66, 0 | 4.53:1 | 7.27:1 |
 | TDB | `#9dd1f5` · 157, 209, 245 | 1.63:1 | `#4b7c9d` · 75, 124, 157 | 4.5:1 | 12.87:1 |
-| TDCD | `#5b9bc8` · 91, 155, 200 | 3.01:1 | `#3c7ca8` · 60, 124, 168 | 4.53:1 | 6.97:1 |
+| TDCD | `#539cc4` · 83, 156, 196 | 3.03:1 | `#337ea5` · 51, 126, 165 | 4.5:1 | 6.92:1 |
 | TDF | `#9dd1f5` · 157, 209, 245 | 1.63:1 | `#4b7c9d` · 75, 124, 157 | 4.5:1 | 12.87:1 |
 | TDLW | `#1591b7` · 21, 145, 183 | 3.64:1 | `#0080a6` · 0, 128, 166 | 4.53:1 | 5.77:1 |
 | TDP | `#f7a430` · 247, 164, 48 | 2.04:1 | `#b16300` · 177, 99, 0 | 4.51:1 | 10.31:1 |
@@ -262,7 +262,9 @@ DEC-15 (2026-11-05): `header` now follows `navbar`, so these markets are covered
 
 ## Color — consolidation
 
-### CLR-06 · Merge near-duplicate hexes — `PROPOSED`
+### CLR-06 · Merge near-duplicate hexes — `DONE` (DEC-37)
+
+**Outcome (Karl, 2026-12-08):** pursued and closed. Re-run on the resolved brand colors (scripts/find_palette_merges.py, docs/PALETTE-MERGES.md): 49 unique hexes, 6 invisible pairs (ΔE < 0.012), 3 close pairs. Invisible differences take the source-of-truth hex where one value has no source: Delaware County Daily Times (TDCD) navbar, tab bar and action `#5b9bc8` → `#539cc4` (Morning Call's migration-sheet value) and NYDN selected tab `#4591e0` → `#4492e0` (NYDN's Cluster Audit web color). Kept: TCHW `#353f8a`, TSAR `#00919e` / OS `#15919d` and TBCP `#3f51b5` (each is its own market's source), TBHS `#b01e35` / SGVT `#b01f36` (no source either side). Close pairs kept as intentionally different: OCR vs TLADN group, TDLW vs TVR, TGT vs TMCH. Nothing else was done. The table below is the October analysis, kept as written.
 
 The 539 brand tokens use 59 unique hex values. Several are visually identical (ΔE OKLab < 0.01) and look like typos or rounding:
 
@@ -280,7 +282,9 @@ The 539 brand tokens use 59 unique hex values. Several are visually identical (�
 
 **Decision 2026-10-16:** keep shipped values as-is for now; merges not applied. Revisit when building the color variables.
 
-### CLR-07 · Shared themes instead of 77 one-off palettes — `PROPOSED`
+### CLR-07 · Shared themes instead of 77 one-off palettes — `DONE` (DEC-37)
+
+**Outcome (Karl, 2026-12-08):** pursued and closed. Today 78 markets use 44 distinct palettes (11 groups share one exactly). No palettes were merged: the near-duplicates are separate brands, and even merging all of them (39 palettes) stays above the 20-mode Figma limit, which DEC-06 already handles. Nothing else was done.
 
 77 markets use only **45 unique 7-color palettes** (the largest shared by 7 markets). Figma allows 20 modes per collection on our plan, so grouping markets into shared themes is also what makes variable modes workable. **Decision 2026-10-16:** revisit later.
 

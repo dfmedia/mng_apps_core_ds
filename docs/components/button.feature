@@ -89,8 +89,7 @@ Feature: Primary button and text link
         | BS           | #daa520 | 2.24  |
         | HC           | #4fa8d1 | 2.67  |
         | SGVT         | #ff6900 | 2.89  |
-        | TDCD         | #5b9bc8 | 3.01  |
-        | MC           | #539cc4 | 3.03  |
+        | MC, TDCD     | #539cc4 | 3.03  |
         | NYDN         | #4492e0 | 3.26  |
         | TVR          | #408fcb | 3.49  |
         | TDLW         | #1591b7 | 3.64  |

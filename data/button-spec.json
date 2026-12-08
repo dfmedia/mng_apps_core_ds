@@ -820,15 +820,15 @@
   {
    "code": "TDCD",
    "market": "Delaware County Daily Times",
-   "action": "#5b9bc8",
+   "action": "#539cc4",
    "action_rgb": [
-    91,
-    155,
-    200
+    83,
+    156,
+    196
    ],
-   "label_contrast": 3.01,
+   "label_contrast": 3.03,
    "label_pass": false,
-   "suggested_action": "#3c7ca8",
+   "suggested_action": "#337ea5",
    "ios_link": "#5b9bc8",
    "ios_link_rgb": [
     91,

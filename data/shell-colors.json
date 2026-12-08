@@ -155,7 +155,7 @@
     "sectiontabtext": "#333333",
     "sectiontabselected": "#333333",
     "sectiontabindicator": "#333333",
-    "tablabelactive": "#4591e0",
+    "tablabelactive": "#4492e0",
     "tablabelinactive": "#333333"
    },
    "android_follows": {
@@ -676,7 +676,7 @@
     "sectiontabindicator": "#333333"
    },
    "android": {
-    "sectiontabbar": "#5b9bc8",
+    "sectiontabbar": "#539cc4",
     "sectiontabtext": "#ffffff",
     "sectiontabselected": "#ffffff",
     "sectiontabindicator": "#ffffff",
@@ -2525,15 +2525,6 @@
    "source": "sectionBarSelectedTextColor",
    "shipped": "#000000",
    "built": "#333333"
-  },
-  {
-   "platform": "Android",
-   "code": "nydn",
-   "market": "New York Daily News",
-   "role": "tablabelactive",
-   "source": "bottom_nav_selected_text_color",
-   "shipped": "#4492e0",
-   "built": "#4591e0"
   },
   {
    "platform": "Android",

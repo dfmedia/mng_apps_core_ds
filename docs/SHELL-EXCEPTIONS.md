@@ -17,7 +17,6 @@ DEC-14 (Karl, 2026-11-04): the app shell is built with the majority value for ev
 | Android | Daily Press (DP) | tablabelactive | `bottom_nav_selected_text_color` | `#3674a9` · 54, 116, 169 | `#005f7e` · 0, 95, 126 |
 | iOS | New York Daily News (NYDN) | sectiontabtext | `sectionBarTextColor` | `#2c2d2d` · 44, 45, 45 | `#333333` · 51, 51, 51 |
 | iOS | New York Daily News (NYDN) | sectiontabselected | `sectionBarSelectedTextColor` | `#000000` · 0, 0, 0 | `#333333` · 51, 51, 51 |
-| Android | New York Daily News (NYDN) | tablabelactive | `bottom_nav_selected_text_color` | `#4492e0` · 68, 146, 224 | `#4591e0` · 69, 145, 224 |
 | Android | New York Daily News (NYDN) | tablabelinactive | `bottom_nav_deselected_text_color` | `#000000` · 0, 0, 0 | `#333333` · 51, 51, 51 |
 | Android | Saratogian (TSAR) | tablabelactive | `bottom_nav_selected_text_color` | `#000000` · 0, 0, 0 | `#00919e` · 0, 145, 158 |
 

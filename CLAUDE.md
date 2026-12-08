@@ -159,6 +159,7 @@ python3 scripts/apply_web_alignment.py data/brand-color-resolution.json data/sou
 python3 scripts/apply_ios_default.py data/brand-color-resolution.json data/color-platform-comparison.json   # DEC-03
 python3 scripts/apply_core_alert.py data/brand-color-resolution.json data/source/markets.json   # DEC-05 (fails if below WCAG AA)
 python3 scripts/apply_new_markets.py data/brand-color-resolution.json data/source/new-markets.json   # provisional markets (TDH)
+python3 scripts/apply_invisible_merges.py data/brand-color-resolution.json   # DEC-37: an unsourced color invisibly different (ΔE < 0.012) from a sourced hex takes that hex
 python3 scripts/build_tokens.py     # tokens/*.tokens.json + docs/BRAND-COLORS.md
 python3 scripts/find_palette_merges.py   # CLR-06/07 review: near-duplicate brand hexes and market palettes from the resolved brand colors → data/palette-merges.json, docs/PALETTE-MERGES.md (changes no token)
 python3 scripts/build_shell_colors.py   # DEC-13/15: app shell colors (tokens/*/shell.tokens.json, data/shell-colors.json incl. header/statusbar exceptions)

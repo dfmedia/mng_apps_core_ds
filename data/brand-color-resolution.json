@@ -3451,17 +3451,17 @@
      "ios": "#5b9bc8",
      "android": "#4891b3",
      "sheet": null,
-     "value": "#5b9bc8",
-     "evidence": "ios-default",
+     "value": "#539cc4",
+     "evidence": "invisible-merge",
      "fix": "android",
      "previous": {
       "value": null,
       "evidence": "unresolved"
      },
      "value_rgb": [
-      91,
-      155,
-      200
+      83,
+      156,
+      196
      ],
      "ios_rgb": [
       91,
@@ -3473,23 +3473,34 @@
       145,
       179
      ],
-     "sheet_rgb": null
+     "sheet_rgb": null,
+     "merge_source": {
+      "hex": "#539cc4",
+      "markets": [
+       "MC"
+      ],
+      "dE": 0.0106
+     },
+     "merged_from": {
+      "value": "#5b9bc8",
+      "evidence": "ios-default"
+     }
     },
     "action": {
      "ios": "#5b9bc8",
      "android": "#4891b3",
      "sheet": null,
-     "value": "#5b9bc8",
-     "evidence": "ios-default",
+     "value": "#539cc4",
+     "evidence": "invisible-merge",
      "fix": "android",
      "previous": {
       "value": null,
       "evidence": "unresolved"
      },
      "value_rgb": [
-      91,
-      155,
-      200
+      83,
+      156,
+      196
      ],
      "ios_rgb": [
       91,
@@ -3501,7 +3512,18 @@
       145,
       179
      ],
-     "sheet_rgb": null
+     "sheet_rgb": null,
+     "merge_source": {
+      "hex": "#539cc4",
+      "markets": [
+       "MC"
+      ],
+      "dE": 0.0106
+     },
+     "merged_from": {
+      "value": "#5b9bc8",
+      "evidence": "ios-default"
+     }
     },
     "tabactive": {
      "ios": "#000000",
@@ -3531,13 +3553,13 @@
      "ios": "#5b9bc8",
      "android": "#4891b3",
      "sheet": null,
-     "value": "#5b9bc8",
+     "value": "#539cc4",
      "evidence": "follows-navbar",
      "fix": "android",
      "value_rgb": [
-      91,
-      155,
-      200
+      83,
+      156,
+      196
      ],
      "ios_rgb": [
       91,
@@ -7647,12 +7669,12 @@
      "ios": "#4591e0",
      "android": "#4591e0",
      "sheet": null,
-     "value": "#4591e0",
-     "evidence": "agree",
+     "value": "#4492e0",
+     "evidence": "invisible-merge",
      "fix": null,
      "value_rgb": [
-      69,
-      145,
+      68,
+      146,
       224
      ],
      "ios_rgb": [
@@ -7665,7 +7687,18 @@
       145,
       224
      ],
-     "sheet_rgb": null
+     "sheet_rgb": null,
+     "merge_source": {
+      "hex": "#4492e0",
+      "markets": [
+       "NYDN"
+      ],
+      "dE": 0.0027
+     },
+     "merged_from": {
+      "value": "#4591e0",
+      "evidence": "agree"
+     }
     },
     "tabbar": {
      "ios": "#ffffff",
@@ -18270,5 +18303,38 @@
   "value": "#cf000e",
   "text": "#ffffff",
   "ratio": 5.74
+ },
+ "invisible_merges": {
+  "rule": "DEC-37",
+  "threshold": 0.012,
+  "changes": [
+   {
+    "market": "TDCD",
+    "role": "navbar",
+    "from": "#5b9bc8",
+    "to": "#539cc4",
+    "source_markets": [
+     "MC"
+    ]
+   },
+   {
+    "market": "TDCD",
+    "role": "action",
+    "from": "#5b9bc8",
+    "to": "#539cc4",
+    "source_markets": [
+     "MC"
+    ]
+   },
+   {
+    "market": "NYDN",
+    "role": "tabactive",
+    "from": "#4591e0",
+    "to": "#4492e0",
+    "source_markets": [
+     "NYDN"
+    ]
+   }
+  ]
  }
 }

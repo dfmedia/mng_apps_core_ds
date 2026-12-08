@@ -9,7 +9,7 @@ Palette = the 8 brand roles (navbar, navtext, tabbar, tabactive, tabinactive, ac
 | | Count |
 |---|---|
 | Markets | 78 |
-| Unique brand hexes | 49 |
+| Unique brand hexes | 47 |
 | Hexes if invisible duplicates merge | 43 |
 | Hexes if close ones merge too | 32 |
 | Distinct palettes today | 44 |
@@ -71,8 +71,6 @@ Every role within ΔE 0.05: visible side by side, hard to tell apart alone. Merg
 | `#15919d` | `#00919e` | 0.004 | `#00919e`: TSAR tabactive |
 | `#32408f` | `#353f8a` | 0.0091 | `#353f8a`: TCHW navbar, TCHW tabbar, TCHW action |
 | `#4351af` | `#3f51b5` | 0.0107 | `#3f51b5`: TBCP navbar, TBCP tabbar, TBCP action |
-| `#4591e0` | `#4492e0` | 0.0027 | `#4492e0`: NYDN action |
-| `#5b9bc8` | `#539cc4` | 0.0106 | `#539cc4`: MC tabactive, MC action |
 | `#b01f36` | `#b01e35` | 0.0013 | `#b01e35`: TBHS action |
 
 ## Brand hexes: close (CLR-06, brand decision)
@@ -84,8 +82,8 @@ Every role within ΔE 0.05: visible side by side, hard to tell apart alone. Merg
 | `#007cba` | `#0072b4`, `#0f73a9` | 0.0331 | `#0072b4`: TDH navbar, TDH tabbar; `#0f73a9`: SIT navbar, SIT tabbar, SIT action |
 | `#1591b7` | `#00919e`, `#15919d` | 0.041 | `#00919e`: TSAR tabactive; `#15919d`: OS tabactive, OS action |
 | `#44687f` | `#3c6292` | 0.041 | `#3c6292`: TMCH navbar, TMCH tabbar, TMCH action |
-| `#408fcb` | `#4492e0`, `#4591e0` | 0.0323 | `#4492e0`: NYDN action; `#4591e0`: NYDN tabactive |
-| `#5b9bc8` | `#4fa8d1`, `#539cc4` | 0.0351 | `#4fa8d1`: HC tabactive, HC action; `#539cc4`: MC tabactive, MC action |
+| `#408fcb` | `#4492e0` | 0.0322 | `#4492e0`: NYDN tabactive, NYDN action |
+| `#539cc4` | `#4fa8d1` | 0.0341 | `#4fa8d1`: HC tabactive, HC action |
 | `#b93611` | `#b04f0f` | 0.0476 | `#b04f0f`: OCR navbar, OCR tabbar, OCR action |
 | `#f7a430` | `#daa520` | 0.0498 | `#daa520`: BS tabactive, BS action |
 | `#ffffff` | `#f5f5f5` | 0.0298 | `#f5f5f5`: TSAR navbar, TSAR tabbar |

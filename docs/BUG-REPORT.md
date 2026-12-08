@@ -53,7 +53,7 @@ Priority: **ADA** = an accessibility failure (WCAG 2.1 AA: contrast, text that c
 
 ## Proposed improvements
 
-16 changes we suggest to the apps (not bugs: what ships works). Each is explained in full in docs/IMPROVEMENTS.md under its ID. "In the bug list" points to the bug item that already asks for the same fix.
+14 changes we suggest to the apps (not bugs: what ships works). Each is explained in full in docs/IMPROVEMENTS.md under its ID. "In the bug list" points to the bug item that already asks for the same fix.
 
 | # | Ref | Area | Improvement | Impact | Status | In the bug list |
 |---|---|---|---|---|---|---|
@@ -64,13 +64,11 @@ Priority: **ADA** = an accessibility failure (WCAG 2.1 AA: contrast, text that c
 | 5 | CLR-02 | Color | Nav bar title contrast | 6 markets | PROPOSED | Both apps 2 |
 | 6 | CLR-03 | Color | Selected tab icon contrast | 34 markets | PROPOSED | Both apps 2 |
 | 7 | CLR-05 | Color | White text on section header band | 6 markets | PROPOSED | Both apps 2 |
-| 8 | CLR-06 | Color | Merge near-duplicate brand hexes | 59 → ~45 unique values | PROPOSED | — |
-| 9 | CLR-07 | Color | Collapse identical market palettes into shared themes | 77 markets → 45 palettes | PROPOSED | — |
-| 10 | CTRL-01 | Controls | Bring touch targets to 44 pt | Checkbox (30), social icons (24) | PROPOSED | — |
-| 11 | CLR-09 | Color | Saratogian (TSAR) Android 15+ status bar: white icons on #F5F5F5 (1.09:1) because the app only switches to dark icons for exactly #FFFFFF | 1 market (Android) | PROPOSED (Apps team, 2026-11-19: production still shows white icons on #F5F5F5; the 2026-11-10 correction is removed) | Android 3 |
-| 12 | CLR-10 | Color | Android savings label text on its white pill (target 4.5:1) | 16 markets (Android) | PROPOSED (DEC-25) | Android 2 |
-| 13 | TYPE-01 | Type | Retire the legacy Style.json template (7 markets) | BS, DP, HC, MC, OS, SS, VP | PROPOSED | — |
-| 14 | TYPE-02 | Type | Remove font fallbacks that change size (e.g. 12 → 10) | `AppThemeable.swift:630` | PROPOSED | — |
-| 15 | TYPE-06 | Type | Android font file names that never load: NYDN `.ttff`; MC unused `OpenSans-Semibold.ttf` strings | NYDN, MC (Android) | PROPOSED | Android 10 |
-| 16 | TYPE-07 | Type | Android article text size: saved choice lost after a cold start; Settings text-size entry not wired | All Android markets | PROPOSED | Android 4 |
+| 8 | CTRL-01 | Controls | Bring touch targets to 44 pt | Checkbox (30), social icons (24) | PROPOSED | — |
+| 9 | CLR-09 | Color | Saratogian (TSAR) Android 15+ status bar: white icons on #F5F5F5 (1.09:1) because the app only switches to dark icons for exactly #FFFFFF | 1 market (Android) | PROPOSED (Apps team, 2026-11-19: production still shows white icons on #F5F5F5; the 2026-11-10 correction is removed) | Android 3 |
+| 10 | CLR-10 | Color | Android savings label text on its white pill (target 4.5:1) | 16 markets (Android) | PROPOSED (DEC-25) | Android 2 |
+| 11 | TYPE-01 | Type | Retire the legacy Style.json template (7 markets) | BS, DP, HC, MC, OS, SS, VP | PROPOSED | — |
+| 12 | TYPE-02 | Type | Remove font fallbacks that change size (e.g. 12 → 10) | `AppThemeable.swift:630` | PROPOSED | — |
+| 13 | TYPE-06 | Type | Android font file names that never load: NYDN `.ttff`; MC unused `OpenSans-Semibold.ttf` strings | NYDN, MC (Android) | PROPOSED | Android 10 |
+| 14 | TYPE-07 | Type | Android article text size: saved choice lost after a cold start; Settings text-size entry not wired | All Android markets | PROPOSED | Android 4 |
 

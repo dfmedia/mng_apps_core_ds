@@ -985,18 +985,18 @@
      }
     },
     "tabactive": {
-     "$value": "#4591e0",
+     "$value": "#4492e0",
      "$type": "color",
      "$description": "Selected tab icon/label (on tabbar)",
      "$extensions": {
       "mng": {
        "rgb": [
-        69,
-        145,
+        68,
+        146,
         224
        ],
        "market": "New York Daily News",
-       "evidence": "agree",
+       "evidence": "invisible-merge",
        "shipped": {
         "ios": "#4591e0",
         "android": "#4591e0"
@@ -4762,18 +4762,18 @@
    },
    "tdcd": {
     "navbar": {
-     "$value": "#5b9bc8",
+     "$value": "#539cc4",
      "$type": "color",
      "$description": "Top bar background",
      "$extensions": {
       "mng": {
        "rgb": [
-        91,
-        155,
-        200
+        83,
+        156,
+        196
        ],
        "market": "Delaware County Daily Times",
-       "evidence": "ios-default",
+       "evidence": "invisible-merge",
        "shipped": {
         "ios": "#5b9bc8",
         "android": "#4891b3"
@@ -4806,15 +4806,15 @@
      }
     },
     "tabbar": {
-     "$value": "#5b9bc8",
+     "$value": "#539cc4",
      "$type": "color",
      "$description": "Bottom tab bar background",
      "$extensions": {
       "mng": {
        "rgb": [
-        91,
-        155,
-        200
+        83,
+        156,
+        196
        ],
        "market": "Delaware County Daily Times",
        "evidence": "follows-navbar",
@@ -4872,18 +4872,18 @@
      }
     },
     "action": {
-     "$value": "#5b9bc8",
+     "$value": "#539cc4",
      "$type": "color",
      "$description": "Primary button fill (white label); buy (Core) and continue (Android only, DEC-21) alias this",
      "$extensions": {
       "mng": {
        "rgb": [
-        91,
-        155,
-        200
+        83,
+        156,
+        196
        ],
        "market": "Delaware County Daily Times",
-       "evidence": "ios-default",
+       "evidence": "invisible-merge",
        "shipped": {
         "ios": "#5b9bc8",
         "android": "#4891b3"

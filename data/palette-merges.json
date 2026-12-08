@@ -23,7 +23,7 @@
  },
  "summary": {
   "markets": 78,
-  "unique_hexes": 49,
+  "unique_hexes": 47,
   "hexes_after_merging_same": 43,
   "hexes_after_merging_close": 32,
   "palettes_identical": 44,
@@ -115,39 +115,6 @@
      "TB navbar",
      "TB tabbar",
      "TB action"
-    ]
-   }
-  },
-  {
-   "keep": "#4591e0",
-   "merge": [
-    "#4492e0"
-   ],
-   "max_dE": 0.0027,
-   "uses": {
-    "#4492e0": [
-     "NYDN action"
-    ],
-    "#4591e0": [
-     "NYDN tabactive"
-    ]
-   }
-  },
-  {
-   "keep": "#5b9bc8",
-   "merge": [
-    "#539cc4"
-   ],
-   "max_dE": 0.0106,
-   "uses": {
-    "#539cc4": [
-     "MC tabactive",
-     "MC action"
-    ],
-    "#5b9bc8": [
-     "TDCD navbar",
-     "TDCD tabbar",
-     "TDCD action"
     ]
    }
   },
@@ -310,10 +277,9 @@
   {
    "keep": "#408fcb",
    "merge": [
-    "#4492e0",
-    "#4591e0"
+    "#4492e0"
    ],
-   "max_dE": 0.0323,
+   "max_dE": 0.0322,
    "uses": {
     "#408fcb": [
      "TVR navbar",
@@ -321,33 +287,28 @@
      "TVR action"
     ],
     "#4492e0": [
+     "NYDN tabactive",
      "NYDN action"
-    ],
-    "#4591e0": [
-     "NYDN tabactive"
     ]
    }
   },
   {
-   "keep": "#5b9bc8",
+   "keep": "#539cc4",
    "merge": [
-    "#4fa8d1",
-    "#539cc4"
+    "#4fa8d1"
    ],
-   "max_dE": 0.0351,
+   "max_dE": 0.0341,
    "uses": {
     "#4fa8d1": [
      "HC tabactive",
      "HC action"
     ],
     "#539cc4": [
-     "MC tabactive",
-     "MC action"
-    ],
-    "#5b9bc8": [
      "TDCD navbar",
      "TDCD tabbar",
-     "TDCD action"
+     "TDCD action",
+     "MC tabactive",
+     "MC action"
     ]
    }
   },
