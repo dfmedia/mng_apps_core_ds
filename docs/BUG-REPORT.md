@@ -51,3 +51,26 @@ Priority: **ADA** = an accessibility failure (WCAG 2.1 AA: contrast, text that c
 | 2 | ADA | Nav bar title, selected tab and section header fail contrast in some iOS markets | Nav title under 4.5:1 in 6 (TDCD, TDLW, TDPS, TEBT, TUDJ, TVR); selected tab under 3:1 in 34; header text under 4.5:1 in 6. | Export (iOS values; Android mostly the same colors). | Darken those market colors. | CLR-02, CLR-03, CLR-05 |
 | 3 | Low | Icons are raster images from several sources | iOS mixes Font Awesome glyphs, PNG image sets (many copied once per market in a different color) and a few SF Symbols; Android mixes PNGs (copied per market) with a few vector drawables. Neither app has vector masters, so icons blur at some sizes and every color change means new images. | Both style guides (icon inventory: docs/ICON-SOURCES.md). | Use the design system icons: SF Symbols on iOS and Material Symbols on Android under the shared names (docs/ICON-REPLACEMENTS.md), Karl's vectors for the custom ones, tinted with the color tokens. Remove Font Awesome and the per-market PNG copies. | DEC-26, DEC-29 |
 
+## Proposed improvements
+
+16 changes we suggest to the apps (not bugs: what ships works). Each is explained in full in docs/IMPROVEMENTS.md under its ID. "In the bug list" points to the bug item that already asks for the same fix.
+
+| # | Ref | Area | Improvement | Impact | Status | In the bug list |
+|---|---|---|---|---|---|---|
+| 1 | ICON-01 | Icons | Consolidate three icon systems (Font Awesome, TroncKit PNGs, SF Symbols) into one semantic icon set | All 77 apps, ~250 icon files | PROPOSED (step 4, retire Font Awesome: APPROVED, DEC-26) | Both apps 3 |
+| 2 | ICON-02 | Icons | Replace per-market recolored icon copies with one tinted icon | ~60 duplicate PNGs | PROPOSED | Both apps 3 |
+| 3 | ICON-03 | Icons | Remove dead `"saved"` SF Symbol reference | 1 call site | PROPOSED | iOS 12 |
+| 4 | ICON-04 | Icons | iOS Manage Subscription modal: the 100 pt logo (`ManageSubscriptionIcon`) has no image, so the area ships blank | All iOS markets | PROPOSED | iOS 7 |
+| 5 | CLR-02 | Color | Nav bar title contrast | 6 markets | PROPOSED | Both apps 2 |
+| 6 | CLR-03 | Color | Selected tab icon contrast | 34 markets | PROPOSED | Both apps 2 |
+| 7 | CLR-05 | Color | White text on section header band | 6 markets | PROPOSED | Both apps 2 |
+| 8 | CLR-06 | Color | Merge near-duplicate brand hexes | 59 → ~45 unique values | PROPOSED | — |
+| 9 | CLR-07 | Color | Collapse identical market palettes into shared themes | 77 markets → 45 palettes | PROPOSED | — |
+| 10 | CTRL-01 | Controls | Bring touch targets to 44 pt | Checkbox (30), social icons (24) | PROPOSED | — |
+| 11 | CLR-09 | Color | Saratogian (TSAR) Android 15+ status bar: white icons on #F5F5F5 (1.09:1) because the app only switches to dark icons for exactly #FFFFFF | 1 market (Android) | PROPOSED (Apps team, 2026-11-19: production still shows white icons on #F5F5F5; the 2026-11-10 correction is removed) | Android 3 |
+| 12 | CLR-10 | Color | Android savings label text on its white pill (target 4.5:1) | 16 markets (Android) | PROPOSED (DEC-25) | Android 2 |
+| 13 | TYPE-01 | Type | Retire the legacy Style.json template (7 markets) | BS, DP, HC, MC, OS, SS, VP | PROPOSED | — |
+| 14 | TYPE-02 | Type | Remove font fallbacks that change size (e.g. 12 → 10) | `AppThemeable.swift:630` | PROPOSED | — |
+| 15 | TYPE-06 | Type | Android font file names that never load: NYDN `.ttff`; MC unused `OpenSans-Semibold.ttf` strings | NYDN, MC (Android) | PROPOSED | Android 10 |
+| 16 | TYPE-07 | Type | Android article text size: saved choice lost after a cold start; Settings text-size entry not wired | All Android markets | PROPOSED | Android 4 |
+

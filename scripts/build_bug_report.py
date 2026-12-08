@@ -5,6 +5,7 @@ Reads:  data/source/markets.json (iOS f79fe3339), data/source/android-markets.js
 Writes: docs/BUG-REPORT.md (written for the Apps team: no internal file paths in the rows; our IDs only in the last column)
 Every number is computed here from the data; the wording of each bug is hand-written below.
 """
+import re
 import json
 
 def load(fn):
@@ -104,6 +105,10 @@ BUGS = {'iOS': [
 ]}
 # Style guides: both errors we found (savings label text, log-in link) are corrected in the Android guide (Apps team, 2026-11-23 and 2026-11-24).
 
+# Improvements a bug item covers though its ref column names something else.
+COVERED_BY_TITLE = {'ICON-03': 'Unused code and assets', 'ICON-01': 'Icons are raster images from several sources',
+                    'ICON-02': 'Icons are raster images from several sources'}
+
 # ADA (accessibility) items go first in every section (Karl, 2026-12-08): contrast failures, marks or text that can't be seen,
 # and text size that can't be changed (WCAG 2.1 AA 1.4.3, 1.4.11, 1.4.4).
 ADA_WORDS = ('contrast', 'white on white', 'hard to see', 'invisible', 'text size', 'breaking-news text is black')
@@ -119,6 +124,7 @@ L = ['# Bug report: what the design-system work found in the apps', '',
      + ', '.join(f"{sum(1 for v in BUGS.values() for b in v if b[0] == s and not is_ada(b))} {s.lower()}" for s in (S, M, L_)) + '.', '',
      'Priority: **ADA** = an accessibility failure (WCAG 2.1 AA: contrast, text that can\'t be seen, text size that can\'t be changed); fix these first (Karl, 2026-12-08) · '
      '**High** = can\'t be read or used · **Medium** = misbehaves · **Low** = data or naming, no visible harm.', '']
+where = {}   # improvement ID -> the bug item that already covers it, e.g. 'Android 2'
 for app, bugs in BUGS.items():
     bugs = sorted(bugs, key=lambda b: (0 if is_ada(b) else 1, (S, M, L_).index(b[0])))
     L += [f'## {app}', '', '| # | Priority | Bug | Details | Evidence | Suggested fix | Our ref |', '|---|---|---|---|---|---|---|']
@@ -126,6 +132,26 @@ for app, bugs in BUGS.items():
     for b in bugs:
         pr, title, det, ev, fix, ref = b
         n += 1; L.append(f"| {n} | {'ADA' if is_ada(b) else pr} | {title} | {det} | {ev} | {fix} | {ref or '—'} |")
+        for r in re.findall(r'[A-Z]+-\d+', ref or ''):
+            where.setdefault(r, []).append(f'{app} {n}')
+        for r, t in COVERED_BY_TITLE.items():
+            if title == t:
+                where.setdefault(r, []).append(f'{app} {n}')
     L.append('')
+
+# Proposed improvements (Karl, 2026-12-08): every PROPOSED row of docs/IMPROVEMENTS.md, so the Apps team sees them beside
+# the bugs. Not bugs: changes we suggest. Full reasoning per item stays in docs/IMPROVEMENTS.md.
+imp = []
+for line in open('docs/IMPROVEMENTS.md'):
+    c = [x.strip() for x in line.strip().strip('|').split('|')]
+    if len(c) == 5 and re.match(r'^[A-Z]+-\d+$', c[0]) and c[4].startswith('PROPOSED'):
+        imp.append(c)
+L += ['## Proposed improvements', '',
+      f'{len(imp)} changes we suggest to the apps (not bugs: what ships works). Each is explained in full in docs/IMPROVEMENTS.md under its ID. '
+      '"In the bug list" points to the bug item that already asks for the same fix.', '',
+      '| # | Ref | Area | Improvement | Impact | Status | In the bug list |', '|---|---|---|---|---|---|---|']
+for i, (rid, area, text, impact, status) in enumerate(imp, 1):
+    L.append(f"| {i} | {rid} | {area} | {text} | {impact} | {status} | {', '.join(where.get(rid, [])) or '—'} |")
+L.append('')
 open('docs/BUG-REPORT.md', 'w').write('\n'.join(L) + '\n')
 print(f"{sum(len(v) for v in BUGS.values())} bugs; white nav {len(white_nav)}, alert {len(alert_ff)}, android link low {len(alink_low)}, spinner low {spin_low}")
