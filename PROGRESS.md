@@ -12,7 +12,7 @@ Item-level to-do list (every element and component from the iOS and Android styl
 
 **Apps team:** all questions answered. DREAMT-4753 1.1, 1.2, 1.4 answered by Ameer 2026-12-08 (gif-play, menu-line, embed-3d not used: dropped, DEC-35); docs/MISSING-ASSETS.md has no open questions. The "Newspaper Logos" sentence is gone from the iOS guide. Style guides last seen: iOS 1796768639-5abe, Android 1796683101-f4a4. DREAMT-4753 is still In Progress in Jira until Karl closes it.
 
-**Next:** nothing is blocked or open: backlog 121 of 121 built or done (26 done, 95 built; built = code not used in an app yet). Bug report Google Doc (https://docs.google.com/document/d/1Pl-U1vZNHfCaq6mc-qQ9DHUowqq86FEeT13ix_FmSf8/edit) refreshed for DEC-35; it is not sent and not linked in Jira (DEC-33). Icon inventory rebuilt (DEC-36): it had lost its same-drawing groups on 2026-12-07; build_icon_sources.py now refuses to run without the style-guide images, so stage Karl's downloads/style-guides first.
+**Next:** Phase 5, QA & publish (the only phase left). Everything else is done: backlog 121/121 built or done, no open Apps team questions, ownership approved (DEC-21), merges closed (DEC-37). Bug report Google Doc (https://docs.google.com/document/d/1Pl-U1vZNHfCaq6mc-qQ9DHUowqq86FEeT13ix_FmSf8/edit): not sent, not in Jira (DEC-33). build_icon_sources.py needs Karl's downloads/style-guides staged (DEC-36).
 
 **Done 2026-12-08:** brand marks and the For You tab (DEC-34); the last three icon questions (DEC-35).
 
@@ -27,7 +27,7 @@ Item-level to-do list (every element and component from the iOS and Android styl
 | Missing-assets list started (icons first) | ✅ | docs/MISSING-ASSETS.md · contacts: Jess Navaro, Patrick Carr |
 | Cover page | ✅ | Figma Cover page + file thumbnail |
 
-## Phase 1 — Foundations (tokens)  🔄
+## Phase 1 — Foundations (tokens)  ✅
 
 | Step | Status | Notes |
 |------|--------|-------|
@@ -38,32 +38,32 @@ Item-level to-do list (every element and component from the iOS and Android styl
 | 1.5 Typography: text styles | ✅ DEC-09/10: tokens, code, Figma (iOS 56, Android 26) | Open Sans Light installed (assets/fonts). Android subhead PT Serif Regular 14sp, NYDN Open Sans Regular (DREAMT-4719, applied 2026-11-18) |
 | 1.6 Spacing, radius, size, breakpoint variables | ✅ DEC-11/12: spacing, touch targets, breakpoints, component metrics | docs/SCALES-COMPARISON.md |
 | 1.7 Icons page: system comparison grid | ✅ | Figma page **Icons · System Comparison**: 59 purposes × SF Symbols / Material Symbols / Font Awesome 5.15.1, gaps flagged. SF Symbols column filled from PNG export (scripts/export_sf_symbols.swift → assets/sf-symbols/) |
-| 1.8 Icons: decide semantic icon list + build Icon component | 🔄 | Names approved (DEC-17, 2026-11-11, docs/ICON-NAMES.md); glyphs and the Icon component after MISSING-ASSETS §1 (asked 2026-11-11) |
+| 1.8 Icons: decide semantic icon list + build Icon component | ✅ | Names (DEC-17), vectors (DEC-29), Icon components in all three files (2026-12-07), brand marks and For You (DEC-34), last questions answered (DEC-35) |
 
-## Phase 1A — Platform ownership (Core vs iOS vs Android)  ⏸ review
+## Phase 1A — Platform ownership (Core vs iOS vs Android)  ✅ (approved 2026-11-19, DEC-21)
 
 | Step | Status | Notes |
 |------|--------|-------|
 | Android source received | ✅ | MNG Android Style Guide artifact, android-tribpub @ 1cfb069a6 → data/source/android-markets.json |
 | iOS + Android Figma files created | ✅ | MNG iOS Design System, MNG Android Design System (created empty 2026-10-20; now hold the platform components, text styles and variables) |
-| Icons: who uses each purpose | ⏸ | Figma Icons page → **04 · Platform ownership**: 32 Core, 2 Core + variant, 25 iOS only, 2 Android only |
-| Colors: iOS vs Android per market | ⏸ | Figma Color page → **05 · iOS vs Android**: 7 Core roles, 2 aliases, 1 iOS-only, 2 Android-only; 43 markets aligned, 34 differ |
-| Decisions PLAT-01 … PLAT-10 | ⏸ | docs/PLATFORM-OWNERSHIP.md. All closed (2026-11-10): 01, 08 approved and 09 rejected → DEC-17; 04 and 10 settled by DEC-14 |
+| Icons: who uses each purpose | ✅ DEC-21 | Figma Icons page → **04 · Platform ownership**: 32 Core, 2 Core + variant, 25 iOS only, 2 Android only |
+| Colors: iOS vs Android per market | ✅ DEC-21 | Figma Color page → **05 · iOS vs Android**: 7 Core roles, 2 aliases, 1 iOS-only, 2 Android-only; 43 markets aligned, 34 differ |
+| Decisions PLAT-01 … PLAT-10 | ✅ DEC-21 | docs/PLATFORM-OWNERSHIP.md. All closed (2026-11-10): 01, 08 approved and 09 rejected → DEC-17; 04 and 10 settled by DEC-14 |
 | Palette cleanup by brand | ✅ | DEC-01 sheet + drift, DEC-02 Cluster Audit when close, DEC-03 iOS default: all 77 brands have all 7 Core roles. Final: iOS default confirmed by Karl (DEC-08, 2026-10-26) |
 | Figma color variables | ✅ | Core file: Brand colors (624 vars, 78 markets) + Brand theme (20 modes); page Color · Brand Theme (DEC-06) |
 | Design tokens | ✅ v1 | DEC-04: tokens/ (DTCG) → Style Dictionary → Swift (iOS repo), Kotlin + 77 flavor XML (Android repo); hex + RGB in docs/BRAND-COLORS.md | (Figma Color page **06 · Brand color source of truth**; MISSING-ASSETS 3.3) |
 | Discrepancy tracker | ✅ | docs/DISCREPANCIES.md: DSC-01…31 |
 | Architecture | ✅ | docs/ARCHITECTURE.md: registry, variables, wayfinding, rollout |
 | Registry | ✅ | data/registry.json + docs/REGISTRY.md: 99 items (12 color roles, 61 icons, 20 components, 6 layout rules) |
-| Components + layout: who owns what | ⏸ | New Figma page **Components · Platform Ownership**: 9 Core, 13 Core + variant, 2 iOS only, 2 Android only |
+| Components + layout: who owns what | ✅ DEC-21 | New Figma page **Components · Platform Ownership**: 9 Core, 13 Core + variant, 2 iOS only, 2 Android only |
 | Type comparison | ✅ | docs/TYPE-COMPARISON.md → DEC-09/10 |
 | Pilot: button system end-to-end in all three files | ✅ reviewed 2026-10-26 | DEC-07. Tokens, docs/components/BUTTON.md, Swift + Android View code generated/written; Core Figma page **Components · Button** (01–04) + Button variable collection; iOS and Android files: page Components · Button with Button/Primary (instances of Core Button + platform overrides) and Button/Text link |
 
-## Phase 2 — Core atoms  ⬜
-## Phase 3 — iOS file & iOS atoms  ⬜
-## Phase 4 — Molecules / organisms  ⬜
-## Phase 5 — QA & publish  ⬜
-## Phase 6 — Move platform-only items into the iOS and Android files  🔄 (platform-only components are built in the platform files as they are made; icons next)
+## Phase 2 — Core atoms  ✅ (tokens, Button, controls, icons in Core; backlog 121/121 built or done, 2026-12-08)
+## Phase 3 — iOS file & iOS atoms  ✅ (iOS buttons, text styles, controls, app shell, SF Symbol icons, shipped artwork)
+## Phase 4 — Molecules / organisms  ✅ (app shell: top bar, section tabs, tab bar, breaking-news banner, header band; Android widget, ad slots)
+## Phase 5 — QA & publish  ⬜ next: check every generated Figma section against the repo data, then Karl publishes Core, the platform files accept the update and publish
+## Phase 6 — Move platform-only items into the iOS and Android files  ✅ (color roles moved 2026-11-19; platform-only icons and components built directly in their own files, DEC-21)
 
 ## Log
 
@@ -212,3 +212,4 @@ Item-level to-do list (every element and component from the iOS and Android styl
 - **2026-12-08** — DREAMT-4753: thank-you comment posted and moved to Done (Karl). DEC-36: icon inventory rebuilt from Karl's style-guide files (all 356 match the 2026-11-25 checksums). The 2026-12-07 cloud re-run without the images had silently dropped the same-drawing groups (287 → 355) and 25 shape ranks; data/icon-sources.json and icon-replacements.json now equal the 2026-11-30 baseline plus DEC-35. Guard added to build_icon_sources.py; build_brand_marks.py reads files by their own path.
 - **2026-12-08** — Bug report: new section Proposed improvements (Karl): the 16 PROPOSED rows of docs/IMPROVEMENTS.md, each pointing to the bug item that already covers it (9 of 16); repo (scripts/build_bug_report.py) and the Google Doc, same link.
 - **2026-12-08** — DEC-37 (Karl): near-duplicate brand colors (scripts/find_palette_merges.py, docs/PALETTE-MERGES.md). Invisible differences with a source of truth merged: TDCD navbar/tabbar/action #5b9bc8 → #539cc4 (MC sheet), NYDN tabactive #4591e0 → #4492e0 (NYDN web). Close pairs kept (OCR, TLADN, TDLW, TVR, TGT, TMCH). CLR-06/07 DONE, nothing else done. Tokens, Swift, Kotlin, NYDN/TDCD flavor XML regenerated (iOS and Android repos); Core Figma Brand colors variables updated.
+- **2026-12-08** — Tracker tidied (Karl): ownership pages were approved 2026-11-19 (DEC-21) but still showed ⏸; Phases 1, 1A, 2, 3, 4 and 6 marked done. Color ownership page notes fixed (alert approved DEC-05, buy alias DEC-21, continue chip). Next: Phase 5 QA & publish.
