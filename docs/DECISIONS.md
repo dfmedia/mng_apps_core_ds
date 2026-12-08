@@ -524,3 +524,9 @@ All 77 markets differ (Android `#cf000e` everywhere). By DEC-03 the Core value i
 - **Notification icons (follow-up to DEC-31):** the 12 white-tile and tinted icons ship as they are and are in the bug report.
 - **Follow-up (Karl, 2026-12-08):** "I'd prefer SVGs if we have them … if we don't already have an SVG made, keep the PNGs." So: the delivered iOS SVGs stay (main logo + lettermark in 31 markets, checked: clean vector drawings, not traces); every other market keeps its shipped PNG. The Illustrator masters in Downloads are not converted. Possible bug for the review: the TRR lettermark R sits small in the lower left of its frame.
 - **TRR lettermark (Karl, 2026-12-08):** fine as it ships (the small R in the lower left of its frame); not a bug.
+
+## DEC-33 · Bug report: ADA items first; shared as a Google Doc (2026-12-08)
+
+- **Rule:** every item in the bug report stays. Accessibility (ADA) failures (WCAG 2.1 AA 1.4.3 text contrast, 1.4.11 graphics contrast, marks that can't be seen, 1.4.4 text size) get their own top priority, **ADA**, above High, and come first in each section (iOS, Android, Both apps).
+- **Changed:** `scripts/build_bug_report.py` (ADA tier and sort), `docs/BUG-REPORT.md` (11 ADA: iOS 5, Android 4, both 2; 26 items in all).
+- **Shared:** a Google Doc snapshot made from `docs/BUG-REPORT.md`: https://docs.google.com/document/d/1Pl-U1vZNHfCaq6mc-qQ9DHUowqq86FEeT13ix_FmSf8/edit . The repo file stays the source; when items change, regenerate and refresh the doc. Linked at the top of the Core Figma file (Cover page, a banner above the cover frame).
