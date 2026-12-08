@@ -1,0 +1,1697 @@
+{
+ "generated_by": "scripts/find_palette_merges.py",
+ "source": "data/brand-color-resolution.json (resolved brand token values)",
+ "roles": [
+  "navbar",
+  "navtext",
+  "tabbar",
+  "tabactive",
+  "tabinactive",
+  "action",
+  "alert",
+  "alerttext"
+ ],
+ "thresholds": {
+  "same": 0.012,
+  "close": 0.05
+ },
+ "excluded_markets": {
+  "BS": "decommissioned Nov 1 2026",
+  "TB": "decommissioned Dec 2024",
+  "TBCP": "not using",
+  "TROT": "not using"
+ },
+ "summary": {
+  "markets": 78,
+  "unique_hexes": 49,
+  "hexes_after_merging_same": 43,
+  "hexes_after_merging_close": 32,
+  "palettes_identical": 44,
+  "palettes_if_invisible_merged": 42,
+  "palettes_if_close_merged": 39
+ },
+ "hex_same": [
+  {
+   "keep": "#15919d",
+   "merge": [
+    "#00919e"
+   ],
+   "max_dE": 0.004,
+   "uses": {
+    "#00919e": [
+     "TSAR tabactive"
+    ],
+    "#15919d": [
+     "OS tabactive",
+     "OS action"
+    ]
+   }
+  },
+  {
+   "keep": "#32408f",
+   "merge": [
+    "#353f8a"
+   ],
+   "max_dE": 0.0091,
+   "uses": {
+    "#32408f": [
+     "TCCDR navbar",
+     "TCCDR tabbar",
+     "TCCDR action",
+     "TCE navbar",
+     "TCE tabbar",
+     "TCE action",
+     "TEPTG navbar",
+     "TEPTG tabbar",
+     "TEPTG action",
+     "TETS navbar",
+     "TETS tabbar",
+     "TETS action",
+     "TFMT navbar",
+     "TFMT tabbar",
+     "TFMT action",
+     "TJA navbar",
+     "TJA tabbar",
+     "TJA action",
+     "TLBPT navbar",
+     "TLBPT tabbar",
+     "TLBPT action",
+     "TMI navbar",
+     "TMI tabbar",
+     "TMI action",
+     "TRDF navbar",
+     "TRDF tabbar",
+     "TRDF action",
+     "TSCS navbar",
+     "TSCS tabbar",
+     "TSCS action",
+     "TUDJ navbar",
+     "TUDJ tabbar",
+     "TUDJ action"
+    ],
+    "#353f8a": [
+     "TCHW navbar",
+     "TCHW tabbar",
+     "TCHW action"
+    ]
+   }
+  },
+  {
+   "keep": "#4351af",
+   "merge": [
+    "#3f51b5"
+   ],
+   "max_dE": 0.0107,
+   "uses": {
+    "#3f51b5": [
+     "TBCP navbar",
+     "TBCP tabbar",
+     "TBCP action"
+    ],
+    "#4351af": [
+     "TBE navbar",
+     "TBE tabbar",
+     "TBE action",
+     "TB navbar",
+     "TB tabbar",
+     "TB action"
+    ]
+   }
+  },
+  {
+   "keep": "#4591e0",
+   "merge": [
+    "#4492e0"
+   ],
+   "max_dE": 0.0027,
+   "uses": {
+    "#4492e0": [
+     "NYDN action"
+    ],
+    "#4591e0": [
+     "NYDN tabactive"
+    ]
+   }
+  },
+  {
+   "keep": "#5b9bc8",
+   "merge": [
+    "#539cc4"
+   ],
+   "max_dE": 0.0106,
+   "uses": {
+    "#539cc4": [
+     "MC tabactive",
+     "MC action"
+    ],
+    "#5b9bc8": [
+     "TDCD navbar",
+     "TDCD tabbar",
+     "TDCD action"
+    ]
+   }
+  },
+  {
+   "keep": "#b01f36",
+   "merge": [
+    "#b01e35"
+   ],
+   "max_dE": 0.0013,
+   "uses": {
+    "#b01e35": [
+     "TBHS action"
+    ],
+    "#b01f36": [
+     "TBHS navbar",
+     "TBHS tabbar",
+     "SGVT navbar",
+     "SGVT tabbar"
+    ]
+   }
+  }
+ ],
+ "hex_close": [
+  {
+   "keep": "#004e87",
+   "merge": [
+    "#00538a"
+   ],
+   "max_dE": 0.0152,
+   "uses": {
+    "#004e87": [
+     "TBAN navbar",
+     "TBAN tabbar",
+     "TBAN action",
+     "TBHS tabactive",
+     "CT navbar",
+     "CT tabbar",
+     "TDB navbar",
+     "TDB tabbar",
+     "TDF navbar",
+     "TDF tabbar",
+     "TIVDB navbar",
+     "TIVDB tabbar",
+     "TIVDB action",
+     "TRE tabactive",
+     "TRE action",
+     "TSAR action",
+     "TSV tabactive",
+     "TSV action",
+     "TSPPP navbar",
+     "TSPPP tabbar",
+     "TSPPP action",
+     "TMN navbar",
+     "TMN tabbar",
+     "TMN action",
+     "TOP tabactive",
+     "TOP action",
+     "TT navbar",
+     "TT tabbar",
+     "TT action"
+    ],
+    "#00538a": [
+     "TBH navbar",
+     "TBH tabbar",
+     "TBH action"
+    ]
+   }
+  },
+  {
+   "keep": "#3a527a",
+   "merge": [
+    "#005f7e"
+   ],
+   "max_dE": 0.0493,
+   "uses": {
+    "#005f7e": [
+     "DP tabactive",
+     "DP action",
+     "VP tabactive",
+     "VP action"
+    ],
+    "#3a527a": [
+     "TMD navbar",
+     "TMD tabbar",
+     "TMD action",
+     "TMS navbar",
+     "TMS tabbar",
+     "TMS action"
+    ]
+   }
+  },
+  {
+   "keep": "#007cba",
+   "merge": [
+    "#0072b4",
+    "#0f73a9"
+   ],
+   "max_dE": 0.0331,
+   "uses": {
+    "#0072b4": [
+     "TDH navbar",
+     "TDH tabbar"
+    ],
+    "#007cba": [
+     "TLTC navbar",
+     "TLTC tabbar",
+     "TLTC action",
+     "TR navbar",
+     "TR tabbar",
+     "TR action"
+    ],
+    "#0f73a9": [
+     "SIT navbar",
+     "SIT tabbar",
+     "SIT action"
+    ]
+   }
+  },
+  {
+   "keep": "#1591b7",
+   "merge": [
+    "#00919e",
+    "#15919d"
+   ],
+   "max_dE": 0.041,
+   "uses": {
+    "#00919e": [
+     "TSAR tabactive"
+    ],
+    "#15919d": [
+     "OS tabactive",
+     "OS action"
+    ],
+    "#1591b7": [
+     "TDLW navbar",
+     "TDLW tabbar",
+     "TDLW action"
+    ]
+   }
+  },
+  {
+   "keep": "#44687f",
+   "merge": [
+    "#3c6292"
+   ],
+   "max_dE": 0.041,
+   "uses": {
+    "#3c6292": [
+     "TMCH navbar",
+     "TMCH tabbar",
+     "TMCH action"
+    ],
+    "#44687f": [
+     "TGT navbar",
+     "TGT tabbar",
+     "TGT action"
+    ]
+   }
+  },
+  {
+   "keep": "#408fcb",
+   "merge": [
+    "#4492e0",
+    "#4591e0"
+   ],
+   "max_dE": 0.0323,
+   "uses": {
+    "#408fcb": [
+     "TVR navbar",
+     "TVR tabbar",
+     "TVR action"
+    ],
+    "#4492e0": [
+     "NYDN action"
+    ],
+    "#4591e0": [
+     "NYDN tabactive"
+    ]
+   }
+  },
+  {
+   "keep": "#5b9bc8",
+   "merge": [
+    "#4fa8d1",
+    "#539cc4"
+   ],
+   "max_dE": 0.0351,
+   "uses": {
+    "#4fa8d1": [
+     "HC tabactive",
+     "HC action"
+    ],
+    "#539cc4": [
+     "MC tabactive",
+     "MC action"
+    ],
+    "#5b9bc8": [
+     "TDCD navbar",
+     "TDCD tabbar",
+     "TDCD action"
+    ]
+   }
+  },
+  {
+   "keep": "#b93611",
+   "merge": [
+    "#b04f0f"
+   ],
+   "max_dE": 0.0476,
+   "uses": {
+    "#b04f0f": [
+     "OCR navbar",
+     "OCR tabbar",
+     "OCR action"
+    ],
+    "#b93611": [
+     "TLADN navbar",
+     "TLADN tabbar",
+     "TLADN action",
+     "TLS navbar",
+     "TLS tabbar",
+     "TLS action",
+     "TOD navbar",
+     "TOD tabbar",
+     "TOD action",
+     "PSN navbar",
+     "PSN tabbar",
+     "PSN action",
+     "TSEB navbar",
+     "TSEB tabbar",
+     "TSEB action",
+     "TMJ navbar",
+     "TMJ tabbar",
+     "TMJ action",
+     "TNH navbar",
+     "TNH tabbar",
+     "TNH action",
+     "TPM navbar",
+     "TPM tabbar",
+     "TPM action",
+     "TPE navbar",
+     "TPE tabbar",
+     "TPE action",
+     "TSBS navbar",
+     "TSBS tabbar",
+     "TSBS action",
+     "TTH navbar",
+     "TTH tabbar",
+     "TTH action",
+     "TRR navbar",
+     "TRR tabbar",
+     "TRR action",
+     "TWDN navbar",
+     "TWDN tabbar",
+     "TWDN action"
+    ]
+   }
+  },
+  {
+   "keep": "#f7a430",
+   "merge": [
+    "#daa520"
+   ],
+   "max_dE": 0.0498,
+   "uses": {
+    "#daa520": [
+     "BS tabactive",
+     "BS action"
+    ],
+    "#f7a430": [
+     "TDP tabactive",
+     "TDP action"
+    ]
+   }
+  },
+  {
+   "keep": "#ffffff",
+   "merge": [
+    "#f5f5f5"
+   ],
+   "max_dE": 0.0298,
+   "uses": {
+    "#f5f5f5": [
+     "TSAR navbar",
+     "TSAR tabbar"
+    ],
+    "#ffffff": [
+     "BS navtext",
+     "BS tabbar",
+     "BS alerttext",
+     "TBAN navtext",
+     "TBAN tabinactive",
+     "TBAN alerttext",
+     "TBH navtext",
+     "TBH tabinactive",
+     "TBH alerttext",
+     "TBHS navtext",
+     "TBHS tabinactive",
+     "TBHS alerttext",
+     "TBCP navtext",
+     "TBCP tabinactive",
+     "TBCP alerttext",
+     "TBE navtext",
+     "TBE tabinactive",
+     "TBE alerttext",
+     "TB navtext",
+     "TB tabinactive",
+     "TB alerttext",
+     "TCCDR navtext",
+     "TCCDR tabinactive",
+     "TCCDR alerttext",
+     "CT navtext",
+     "CT tabinactive",
+     "CT alerttext",
+     "TCE navtext",
+     "TCE tabinactive",
+     "TCE alerttext",
+     "TCHW navtext",
+     "TCHW tabinactive",
+     "TCHW alerttext",
+     "TDB navtext",
+     "TDB tabinactive",
+     "TDB alerttext",
+     "TDF navtext",
+     "TDF tabinactive",
+     "TDF alerttext",
+     "TDLW navtext",
+     "TDLW tabinactive",
+     "TDLW alerttext",
+     "DP navbar",
+     "DP tabbar",
+     "DP alerttext",
+     "TDCD navtext",
+     "TDCD tabinactive",
+     "TDCD alerttext",
+     "TDPS navtext",
+     "TDPS tabinactive",
+     "TDPS alerttext",
+     "TEPTG navtext",
+     "TEPTG tabinactive",
+     "TEPTG alerttext",
+     "TETS navtext",
+     "TETS tabinactive",
+     "TETS alerttext",
+     "TFMT navtext",
+     "TFMT tabinactive",
+     "TFMT alerttext",
+     "TGT navtext",
+     "TGT tabinactive",
+     "TGT alerttext",
+     "HC navtext",
+     "HC tabinactive",
+     "HC alerttext",
+     "TIVDB alerttext",
+     "TJA navtext",
+     "TJA tabinactive",
+     "TJA alerttext",
+     "TLBPT navtext",
+     "TLBPT tabinactive",
+     "TLBPT alerttext",
+     "TLTC navtext",
+     "TLTC tabinactive",
+     "TLTC alerttext",
+     "TLADN navtext",
+     "TLADN tabinactive",
+     "TLADN alerttext",
+     "TLR navtext",
+     "TLR tabinactive",
+     "TLR alerttext",
+     "TLS navtext",
+     "TLS tabinactive",
+     "TLS alerttext",
+     "TMD navtext",
+     "TMD tabinactive",
+     "TMD alerttext",
+     "TMI navtext",
+     "TMI tabinactive",
+     "TMI alerttext",
+     "TMCH navtext",
+     "TMCH tabinactive",
+     "TMCH alerttext",
+     "MC navbar",
+     "MC tabbar",
+     "MC alerttext",
+     "NYDN navbar",
+     "NYDN tabbar",
+     "NYDN alerttext",
+     "TOD navtext",
+     "TOD tabinactive",
+     "TOD alerttext",
+     "OCR navtext",
+     "OCR tabinactive",
+     "OCR alerttext",
+     "OS navbar",
+     "OS tabbar",
+     "OS alerttext",
+     "PSN navtext",
+     "PSN tabinactive",
+     "PSN alerttext",
+     "PAC navtext",
+     "PAC tabinactive",
+     "PAC alerttext",
+     "TRE navtext",
+     "TRE tabinactive",
+     "TRE alerttext",
+     "TRDF navtext",
+     "TRDF tabinactive",
+     "TRDF alerttext",
+     "TRH navtext",
+     "TRH tabinactive",
+     "TRH alerttext",
+     "TROT navtext",
+     "TROT tabinactive",
+     "TROT alerttext",
+     "SGVT navtext",
+     "SGVT tabinactive",
+     "SGVT alerttext",
+     "TSCS navtext",
+     "TSCS tabinactive",
+     "TSCS alerttext",
+     "TSAR alerttext",
+     "TSEB navtext",
+     "TSEB tabinactive",
+     "TSEB alerttext",
+     "TSV navtext",
+     "TSV tabinactive",
+     "TSV alerttext",
+     "SIT navtext",
+     "SIT tabinactive",
+     "SIT alerttext",
+     "TSPPP navtext",
+     "TSPPP tabinactive",
+     "TSPPP alerttext",
+     "SS navbar",
+     "SS tabbar",
+     "SS alerttext",
+     "TCV navtext",
+     "TCV tabinactive",
+     "TCV alerttext",
+     "TDC navtext",
+     "TDC tabinactive",
+     "TDC alerttext",
+     "TDP navtext",
+     "TDP alerttext",
+     "TEBT navtext",
+     "TEBT tabinactive",
+     "TEBT alerttext",
+     "TMN navtext",
+     "TMN tabinactive",
+     "TMN alerttext",
+     "TMJ navtext",
+     "TMJ tabinactive",
+     "TMJ alerttext",
+     "TMS navtext",
+     "TMS tabinactive",
+     "TMS alerttext",
+     "TNH navtext",
+     "TNH tabinactive",
+     "TNH alerttext",
+     "TOP navtext",
+     "TOP tabinactive",
+     "TOP alerttext",
+     "TPM navtext",
+     "TPM tabinactive",
+     "TPM alerttext",
+     "TPD navtext",
+     "TPD tabinactive",
+     "TPD alerttext",
+     "TPE navtext",
+     "TPE tabinactive",
+     "TPE alerttext",
+     "TR navtext",
+     "TR tabinactive",
+     "TR alerttext",
+     "TSBS navtext",
+     "TSBS tabinactive",
+     "TSBS alerttext",
+     "SDUT navtext",
+     "SDUT tabactive",
+     "SDUT tabinactive",
+     "SDUT alerttext",
+     "TSS navtext",
+     "TSS tabinactive",
+     "TSS alerttext",
+     "TTH navtext",
+     "TTH tabinactive",
+     "TTH alerttext",
+     "TT navtext",
+     "TT tabinactive",
+     "TT alerttext",
+     "TRR navtext",
+     "TRR tabinactive",
+     "TRR alerttext",
+     "TTT navtext",
+     "TTT tabinactive",
+     "TTT alerttext",
+     "TUDJ navtext",
+     "TUDJ tabinactive",
+     "TUDJ alerttext",
+     "TVR navtext",
+     "TVR tabinactive",
+     "TVR alerttext",
+     "TVTH navtext",
+     "TVTH tabinactive",
+     "TVTH alerttext",
+     "VP navbar",
+     "VP tabbar",
+     "VP alerttext",
+     "TWDN navtext",
+     "TWDN tabinactive",
+     "TWDN alerttext",
+     "TWDD navtext",
+     "TWDD tabinactive",
+     "TWDD alerttext",
+     "TDH navtext",
+     "TDH tabinactive",
+     "TDH alerttext"
+    ]
+   }
+  }
+ ],
+ "palettes_identical": [
+  [
+   "TCCDR",
+   "TCE",
+   "TEPTG",
+   "TETS",
+   "TFMT",
+   "TJA",
+   "TLBPT",
+   "TMI",
+   "TSCS",
+   "TUDJ"
+  ],
+  [
+   "TLADN",
+   "TLS",
+   "TMJ",
+   "TNH",
+   "TOD",
+   "TPM",
+   "TRR",
+   "TSEB",
+   "TTH"
+  ],
+  [
+   "PSN",
+   "TPE",
+   "TSBS",
+   "TWDN"
+  ],
+  [
+   "TBAN",
+   "TMN",
+   "TSPPP",
+   "TT"
+  ],
+  [
+   "TCV",
+   "TRH",
+   "TSS",
+   "TTT"
+  ],
+  [
+   "CT",
+   "TDB",
+   "TDF"
+  ],
+  [
+   "DP",
+   "VP"
+  ],
+  [
+   "TB",
+   "TBE"
+  ],
+  [
+   "TDC",
+   "TWDD"
+  ],
+  [
+   "TLTC",
+   "TR"
+  ],
+  [
+   "TMD",
+   "TMS"
+  ],
+  [
+   "TRE",
+   "TSV"
+  ]
+ ],
+ "palettes_invisible": [
+  {
+   "markets": [
+    "TCCDR",
+    "TCE",
+    "TCHW",
+    "TEPTG",
+    "TETS",
+    "TFMT",
+    "TJA",
+    "TLBPT",
+    "TMI",
+    "TSCS",
+    "TUDJ"
+   ],
+   "names": {
+    "TCCDR": "Canon City Daily Record",
+    "TCE": "Chico Enterprise Record",
+    "TCHW": "Colorado Hometown Weekly",
+    "TEPTG": "Estes Park Trail Gazette",
+    "TETS": "Eureka Times Standard",
+    "TFMT": "Fort Morgan Times",
+    "TJA": "Journal Advocate",
+    "TLBPT": "Long Beach Press-Telegram",
+    "TMI": "Marin Independent Journal News",
+    "TSCS": "Santa Cruz Sentinel",
+    "TUDJ": "Ukiah Daily Journal"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "TCCDR",
+     "TCE",
+     "TEPTG",
+     "TETS",
+     "TFMT",
+     "TJA",
+     "TLBPT",
+     "TMI",
+     "TSCS",
+     "TUDJ"
+    ]
+   ],
+   "differs": [
+    {
+     "role": "navbar",
+     "hexes": {
+      "#32408f": [
+       "TCCDR",
+       "TCE",
+       "TEPTG",
+       "TETS",
+       "TFMT",
+       "TJA",
+       "TLBPT",
+       "TMI",
+       "TSCS",
+       "TUDJ"
+      ],
+      "#353f8a": [
+       "TCHW"
+      ]
+     },
+     "max_dE": 0.0091
+    },
+    {
+     "role": "tabbar",
+     "hexes": {
+      "#32408f": [
+       "TCCDR",
+       "TCE",
+       "TEPTG",
+       "TETS",
+       "TFMT",
+       "TJA",
+       "TLBPT",
+       "TMI",
+       "TSCS",
+       "TUDJ"
+      ],
+      "#353f8a": [
+       "TCHW"
+      ]
+     },
+     "max_dE": 0.0091
+    },
+    {
+     "role": "action",
+     "hexes": {
+      "#32408f": [
+       "TCCDR",
+       "TCE",
+       "TEPTG",
+       "TETS",
+       "TFMT",
+       "TJA",
+       "TLBPT",
+       "TMI",
+       "TSCS",
+       "TUDJ"
+      ],
+      "#353f8a": [
+       "TCHW"
+      ]
+     },
+     "max_dE": 0.0091
+    }
+   ]
+  },
+  {
+   "markets": [
+    "TLADN",
+    "TLS",
+    "TMJ",
+    "TNH",
+    "TOD",
+    "TPM",
+    "TRR",
+    "TSEB",
+    "TTH"
+   ],
+   "names": {
+    "TLADN": "Los Angeles Daily News",
+    "TLS": "Lowell Sun News for Mobile",
+    "TMJ": "The Morning Journal",
+    "TNH": "The News Herald",
+    "TOD": "Oneida Daily Dispatch",
+    "TPM": "The Pottstown Mercury",
+    "TRR": "The Troy Record",
+    "TSEB": "Sentinel and Enterprise",
+    "TTH": "The Times Herald"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "TLADN",
+     "TLS",
+     "TMJ",
+     "TNH",
+     "TOD",
+     "TPM",
+     "TRR",
+     "TSEB",
+     "TTH"
+    ]
+   ],
+   "differs": []
+  },
+  {
+   "markets": [
+    "PSN",
+    "TPE",
+    "TSBS",
+    "TWDN"
+   ],
+   "names": {
+    "PSN": "Pasadena Star News",
+    "TPE": "The Press-Enterprise",
+    "TSBS": "The San Bernardino Sun",
+    "TWDN": "Whittier Daily News"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "PSN",
+     "TPE",
+     "TSBS",
+     "TWDN"
+    ]
+   ],
+   "differs": []
+  },
+  {
+   "markets": [
+    "TBAN",
+    "TMN",
+    "TSPPP",
+    "TT"
+   ],
+   "names": {
+    "TBAN": "Bay Area News",
+    "TMN": "The Mercury News",
+    "TSPPP": "St. Paul Pioneer Press",
+    "TT": "The Trentonian"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "TBAN",
+     "TMN",
+     "TSPPP",
+     "TT"
+    ]
+   ],
+   "differs": []
+  },
+  {
+   "markets": [
+    "TCV",
+    "TRH",
+    "TSS",
+    "TTT"
+   ],
+   "names": {
+    "TCV": "The Citizens' Voice",
+    "TRH": "Republican-Herald",
+    "TSS": "The Standard-Speaker",
+    "TTT": "Times-Tribune"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "TCV",
+     "TRH",
+     "TSS",
+     "TTT"
+    ]
+   ],
+   "differs": []
+  },
+  {
+   "markets": [
+    "CT",
+    "TDB",
+    "TDF"
+   ],
+   "names": {
+    "CT": "Chicago Tribune",
+    "TDB": "Daily Breeze",
+    "TDF": "Daily Freeman"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "CT",
+     "TDB",
+     "TDF"
+    ]
+   ],
+   "differs": []
+  },
+  {
+   "markets": [
+    "TB",
+    "TBCP",
+    "TBE"
+   ],
+   "names": {
+    "TB": "Buffzone",
+    "TBCP": "Boulder County Preps",
+    "TBE": "Broomfield Enterprise News"
+   },
+   "excluded": {
+    "TB": "decommissioned Dec 2024",
+    "TBCP": "not using"
+   },
+   "identical_subgroups": [
+    [
+     "TB",
+     "TBE"
+    ]
+   ],
+   "differs": [
+    {
+     "role": "navbar",
+     "hexes": {
+      "#3f51b5": [
+       "TBCP"
+      ],
+      "#4351af": [
+       "TB",
+       "TBE"
+      ]
+     },
+     "max_dE": 0.0107
+    },
+    {
+     "role": "tabbar",
+     "hexes": {
+      "#3f51b5": [
+       "TBCP"
+      ],
+      "#4351af": [
+       "TB",
+       "TBE"
+      ]
+     },
+     "max_dE": 0.0107
+    },
+    {
+     "role": "action",
+     "hexes": {
+      "#3f51b5": [
+       "TBCP"
+      ],
+      "#4351af": [
+       "TB",
+       "TBE"
+      ]
+     },
+     "max_dE": 0.0107
+    }
+   ]
+  },
+  {
+   "markets": [
+    "DP",
+    "VP"
+   ],
+   "names": {
+    "DP": "Daily Press",
+    "VP": "Virginian Pilot"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "DP",
+     "VP"
+    ]
+   ],
+   "differs": []
+  },
+  {
+   "markets": [
+    "TDC",
+    "TWDD"
+   ],
+   "names": {
+    "TDC": "The Daily Camera",
+    "TWDD": "Woodland Daily Democrat"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "TDC",
+     "TWDD"
+    ]
+   ],
+   "differs": []
+  },
+  {
+   "markets": [
+    "TLTC",
+    "TR"
+   ],
+   "names": {
+    "TLTC": "Longmont Times-Call for Mobile",
+    "TR": "The Reporter for Mobile"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "TLTC",
+     "TR"
+    ]
+   ],
+   "differs": []
+  },
+  {
+   "markets": [
+    "TMD",
+    "TMS"
+   ],
+   "names": {
+    "TMD": "Macomb Daily",
+    "TMS": "The Morning Sun"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "TMD",
+     "TMS"
+    ]
+   ],
+   "differs": []
+  },
+  {
+   "markets": [
+    "TRE",
+    "TSV"
+   ],
+   "names": {
+    "TRE": "Reading Eagle",
+    "TSV": "Silicon Valley"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "TRE",
+     "TSV"
+    ]
+   ],
+   "differs": []
+  }
+ ],
+ "palettes_close": [
+  {
+   "markets": [
+    "TCCDR",
+    "TCE",
+    "TCHW",
+    "TEPTG",
+    "TETS",
+    "TFMT",
+    "TJA",
+    "TLBPT",
+    "TMI",
+    "TSCS",
+    "TUDJ"
+   ],
+   "names": {
+    "TCCDR": "Canon City Daily Record",
+    "TCE": "Chico Enterprise Record",
+    "TCHW": "Colorado Hometown Weekly",
+    "TEPTG": "Estes Park Trail Gazette",
+    "TETS": "Eureka Times Standard",
+    "TFMT": "Fort Morgan Times",
+    "TJA": "Journal Advocate",
+    "TLBPT": "Long Beach Press-Telegram",
+    "TMI": "Marin Independent Journal News",
+    "TSCS": "Santa Cruz Sentinel",
+    "TUDJ": "Ukiah Daily Journal"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "TCCDR",
+     "TCE",
+     "TEPTG",
+     "TETS",
+     "TFMT",
+     "TJA",
+     "TLBPT",
+     "TMI",
+     "TSCS",
+     "TUDJ"
+    ]
+   ],
+   "differs": [
+    {
+     "role": "navbar",
+     "hexes": {
+      "#32408f": [
+       "TCCDR",
+       "TCE",
+       "TEPTG",
+       "TETS",
+       "TFMT",
+       "TJA",
+       "TLBPT",
+       "TMI",
+       "TSCS",
+       "TUDJ"
+      ],
+      "#353f8a": [
+       "TCHW"
+      ]
+     },
+     "max_dE": 0.0091
+    },
+    {
+     "role": "tabbar",
+     "hexes": {
+      "#32408f": [
+       "TCCDR",
+       "TCE",
+       "TEPTG",
+       "TETS",
+       "TFMT",
+       "TJA",
+       "TLBPT",
+       "TMI",
+       "TSCS",
+       "TUDJ"
+      ],
+      "#353f8a": [
+       "TCHW"
+      ]
+     },
+     "max_dE": 0.0091
+    },
+    {
+     "role": "action",
+     "hexes": {
+      "#32408f": [
+       "TCCDR",
+       "TCE",
+       "TEPTG",
+       "TETS",
+       "TFMT",
+       "TJA",
+       "TLBPT",
+       "TMI",
+       "TSCS",
+       "TUDJ"
+      ],
+      "#353f8a": [
+       "TCHW"
+      ]
+     },
+     "max_dE": 0.0091
+    }
+   ]
+  },
+  {
+   "markets": [
+    "OCR",
+    "TLADN",
+    "TLS",
+    "TMJ",
+    "TNH",
+    "TOD",
+    "TPM",
+    "TRR",
+    "TSEB",
+    "TTH"
+   ],
+   "names": {
+    "OCR": "Orange County Register",
+    "TLADN": "Los Angeles Daily News",
+    "TLS": "Lowell Sun News for Mobile",
+    "TMJ": "The Morning Journal",
+    "TNH": "The News Herald",
+    "TOD": "Oneida Daily Dispatch",
+    "TPM": "The Pottstown Mercury",
+    "TRR": "The Troy Record",
+    "TSEB": "Sentinel and Enterprise",
+    "TTH": "The Times Herald"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "TLADN",
+     "TLS",
+     "TMJ",
+     "TNH",
+     "TOD",
+     "TPM",
+     "TRR",
+     "TSEB",
+     "TTH"
+    ]
+   ],
+   "differs": [
+    {
+     "role": "navbar",
+     "hexes": {
+      "#b04f0f": [
+       "OCR"
+      ],
+      "#b93611": [
+       "TLADN",
+       "TLS",
+       "TMJ",
+       "TNH",
+       "TOD",
+       "TPM",
+       "TRR",
+       "TSEB",
+       "TTH"
+      ]
+     },
+     "max_dE": 0.0476
+    },
+    {
+     "role": "tabbar",
+     "hexes": {
+      "#b04f0f": [
+       "OCR"
+      ],
+      "#b93611": [
+       "TLADN",
+       "TLS",
+       "TMJ",
+       "TNH",
+       "TOD",
+       "TPM",
+       "TRR",
+       "TSEB",
+       "TTH"
+      ]
+     },
+     "max_dE": 0.0476
+    },
+    {
+     "role": "action",
+     "hexes": {
+      "#b04f0f": [
+       "OCR"
+      ],
+      "#b93611": [
+       "TLADN",
+       "TLS",
+       "TMJ",
+       "TNH",
+       "TOD",
+       "TPM",
+       "TRR",
+       "TSEB",
+       "TTH"
+      ]
+     },
+     "max_dE": 0.0476
+    }
+   ]
+  },
+  {
+   "markets": [
+    "PSN",
+    "TPE",
+    "TSBS",
+    "TWDN"
+   ],
+   "names": {
+    "PSN": "Pasadena Star News",
+    "TPE": "The Press-Enterprise",
+    "TSBS": "The San Bernardino Sun",
+    "TWDN": "Whittier Daily News"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "PSN",
+     "TPE",
+     "TSBS",
+     "TWDN"
+    ]
+   ],
+   "differs": []
+  },
+  {
+   "markets": [
+    "TBAN",
+    "TMN",
+    "TSPPP",
+    "TT"
+   ],
+   "names": {
+    "TBAN": "Bay Area News",
+    "TMN": "The Mercury News",
+    "TSPPP": "St. Paul Pioneer Press",
+    "TT": "The Trentonian"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "TBAN",
+     "TMN",
+     "TSPPP",
+     "TT"
+    ]
+   ],
+   "differs": []
+  },
+  {
+   "markets": [
+    "TCV",
+    "TRH",
+    "TSS",
+    "TTT"
+   ],
+   "names": {
+    "TCV": "The Citizens' Voice",
+    "TRH": "Republican-Herald",
+    "TSS": "The Standard-Speaker",
+    "TTT": "Times-Tribune"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "TCV",
+     "TRH",
+     "TSS",
+     "TTT"
+    ]
+   ],
+   "differs": []
+  },
+  {
+   "markets": [
+    "CT",
+    "TDB",
+    "TDF"
+   ],
+   "names": {
+    "CT": "Chicago Tribune",
+    "TDB": "Daily Breeze",
+    "TDF": "Daily Freeman"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "CT",
+     "TDB",
+     "TDF"
+    ]
+   ],
+   "differs": []
+  },
+  {
+   "markets": [
+    "TB",
+    "TBCP",
+    "TBE"
+   ],
+   "names": {
+    "TB": "Buffzone",
+    "TBCP": "Boulder County Preps",
+    "TBE": "Broomfield Enterprise News"
+   },
+   "excluded": {
+    "TB": "decommissioned Dec 2024",
+    "TBCP": "not using"
+   },
+   "identical_subgroups": [
+    [
+     "TB",
+     "TBE"
+    ]
+   ],
+   "differs": [
+    {
+     "role": "navbar",
+     "hexes": {
+      "#3f51b5": [
+       "TBCP"
+      ],
+      "#4351af": [
+       "TB",
+       "TBE"
+      ]
+     },
+     "max_dE": 0.0107
+    },
+    {
+     "role": "tabbar",
+     "hexes": {
+      "#3f51b5": [
+       "TBCP"
+      ],
+      "#4351af": [
+       "TB",
+       "TBE"
+      ]
+     },
+     "max_dE": 0.0107
+    },
+    {
+     "role": "action",
+     "hexes": {
+      "#3f51b5": [
+       "TBCP"
+      ],
+      "#4351af": [
+       "TB",
+       "TBE"
+      ]
+     },
+     "max_dE": 0.0107
+    }
+   ]
+  },
+  {
+   "markets": [
+    "DP",
+    "VP"
+   ],
+   "names": {
+    "DP": "Daily Press",
+    "VP": "Virginian Pilot"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "DP",
+     "VP"
+    ]
+   ],
+   "differs": []
+  },
+  {
+   "markets": [
+    "TDC",
+    "TWDD"
+   ],
+   "names": {
+    "TDC": "The Daily Camera",
+    "TWDD": "Woodland Daily Democrat"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "TDC",
+     "TWDD"
+    ]
+   ],
+   "differs": []
+  },
+  {
+   "markets": [
+    "TDLW",
+    "TVR"
+   ],
+   "names": {
+    "TDLW": "Daily Local Weschester",
+    "TVR": "Vacaville Reporter"
+   },
+   "excluded": {},
+   "identical_subgroups": [],
+   "differs": [
+    {
+     "role": "navbar",
+     "hexes": {
+      "#1591b7": [
+       "TDLW"
+      ],
+      "#408fcb": [
+       "TVR"
+      ]
+     },
+     "max_dE": 0.0411
+    },
+    {
+     "role": "tabbar",
+     "hexes": {
+      "#1591b7": [
+       "TDLW"
+      ],
+      "#408fcb": [
+       "TVR"
+      ]
+     },
+     "max_dE": 0.0411
+    },
+    {
+     "role": "action",
+     "hexes": {
+      "#1591b7": [
+       "TDLW"
+      ],
+      "#408fcb": [
+       "TVR"
+      ]
+     },
+     "max_dE": 0.0411
+    }
+   ]
+  },
+  {
+   "markets": [
+    "TGT",
+    "TMCH"
+   ],
+   "names": {
+    "TGT": "Greeley Tribune",
+    "TMCH": "Monterey County Herald"
+   },
+   "excluded": {},
+   "identical_subgroups": [],
+   "differs": [
+    {
+     "role": "navbar",
+     "hexes": {
+      "#3c6292": [
+       "TMCH"
+      ],
+      "#44687f": [
+       "TGT"
+      ]
+     },
+     "max_dE": 0.041
+    },
+    {
+     "role": "tabbar",
+     "hexes": {
+      "#3c6292": [
+       "TMCH"
+      ],
+      "#44687f": [
+       "TGT"
+      ]
+     },
+     "max_dE": 0.041
+    },
+    {
+     "role": "action",
+     "hexes": {
+      "#3c6292": [
+       "TMCH"
+      ],
+      "#44687f": [
+       "TGT"
+      ]
+     },
+     "max_dE": 0.041
+    }
+   ]
+  },
+  {
+   "markets": [
+    "TLTC",
+    "TR"
+   ],
+   "names": {
+    "TLTC": "Longmont Times-Call for Mobile",
+    "TR": "The Reporter for Mobile"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "TLTC",
+     "TR"
+    ]
+   ],
+   "differs": []
+  },
+  {
+   "markets": [
+    "TMD",
+    "TMS"
+   ],
+   "names": {
+    "TMD": "Macomb Daily",
+    "TMS": "The Morning Sun"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "TMD",
+     "TMS"
+    ]
+   ],
+   "differs": []
+  },
+  {
+   "markets": [
+    "TRE",
+    "TSV"
+   ],
+   "names": {
+    "TRE": "Reading Eagle",
+    "TSV": "Silicon Valley"
+   },
+   "excluded": {},
+   "identical_subgroups": [
+    [
+     "TRE",
+     "TSV"
+    ]
+   ],
+   "differs": []
+  }
+ ]
+}

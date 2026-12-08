@@ -123,6 +123,7 @@ docs/LEGACY-TEMPLATE.md           generated: iOS legacy-template values, acknowl
 tokens/                           DTCG design tokens (generated; the source for Swift, Kotlin and Figma)
 style-dictionary.config.mjs       builds Swift / Kotlin / Android XML from tokens/
 docs/BRAND-COLORS.md              every brand color as hex and RGB (generated)
+docs/PALETTE-MERGES.md            generated: near-duplicate brand hexes and market palettes, for review (CLR-06, CLR-07)
 data/source/                      raw exports from each app (don't edit)
 downloads/                        Karl's local copies of ticket attachments (logos, fonts, screenshots); git-ignored
 data/*.json                       generated analysis
@@ -159,6 +160,7 @@ python3 scripts/apply_ios_default.py data/brand-color-resolution.json data/color
 python3 scripts/apply_core_alert.py data/brand-color-resolution.json data/source/markets.json   # DEC-05 (fails if below WCAG AA)
 python3 scripts/apply_new_markets.py data/brand-color-resolution.json data/source/new-markets.json   # provisional markets (TDH)
 python3 scripts/build_tokens.py     # tokens/*.tokens.json + docs/BRAND-COLORS.md
+python3 scripts/find_palette_merges.py   # CLR-06/07 review: near-duplicate brand hexes and market palettes from the resolved brand colors → data/palette-merges.json, docs/PALETTE-MERGES.md (changes no token)
 python3 scripts/build_shell_colors.py   # DEC-13/15: app shell colors (tokens/*/shell.tokens.json, data/shell-colors.json incl. header/statusbar exceptions)
 python3 scripts/figma_role_exceptions.py ios|android   # DEC-15 Figma samples (Components · App shell › 01) from data/shell-colors.json; prints JS for figma_execute
 python3 scripts/build_control_tokens.py   # DEC-14: control colors, majority values (tokens/*/controls.tokens.json, docs/CONTROL-EXCEPTIONS.md)
