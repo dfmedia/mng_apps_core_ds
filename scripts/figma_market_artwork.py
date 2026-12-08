@@ -109,7 +109,7 @@ for (const r of ROWS) {
   row.strokes = [hex('#e6e6e6')]; row.strokeBottomWeight = 1; row.strokeTopWeight = row.strokeLeftWeight = row.strokeRightWeight = 0;
   const mc = frame('cell', 'HORIZONTAL'); mc.primaryAxisSizingMode = 'FIXED'; mc.resize(W.m, 10); mc.counterAxisSizingMode = 'AUTO'; mc.appendChild(text(r.m, 13, 'SemiBold')); row.appendChild(mc);
   r.cells.forEach((c, i) => {
-    const cell = frame('cell', 'VERTICAL', 4); cell.primaryAxisSizingMode = 'AUTO'; cell.counterAxisSizingMode = 'FIXED'; cell.resize(W.col[i], 10);
+    const cell = frame('cell', 'VERTICAL', 4); cell.resize(W.col[i], 10); cell.primaryAxisSizingMode = 'AUTO'; cell.counterAxisSizingMode = 'FIXED';   // resize() resets sizing: set AUTO after it
     if (c.f) {
       const tileW = W.col[i] - 16, tileH = i === 3 ? 72 : (i === 4 ? 72 : 64);
       const tile = figma.createFrame(); tile.name = 'tile'; tile.resize(i === 3 ? tileW : Math.min(tileW, 96), tileH); tile.fills = [hex('#808080')]; tile.cornerRadius = 4;

@@ -115,7 +115,7 @@ Built = done everywhere except the code is not used in an app yet. Generated cod
 |---|---|---|---|---|---|
 | Home-screen widget | Android | ✅ done | ✅ done | 📝 written, compile-checked, not in an app yet | Day colors are System colors · Android tokens (widget-*); night colors color.android-system.widget-night.* (Apps team, DREAMT-4719, 2026-11-19); size and layout documented. Android Layout · Ads, widget, eEdition › 02 2026-12-07: Android Layout · Ads, widget, eEdition › 04, Widget Day / Night component; layout sizes are tokens. |
 | eEdition (PageSuite) colors | Android | ✅ done | ✅ done | 📝 written, compile-checked, not in an app yet | color.android-system.eedition.* (4 fixed colors), Android Layout · Ads, widget, eEdition › 03; docs/GUIDE-EXTRAS.md |
-| Non-icon images (logos, onboarding, placeholders) | Core + iOS + Android | — n/a | — n/a | 📝 written, compile-checked, not in an app yet | DEC-32: market home-tab marks and logos shipped as the apps ship them (PNG; delivered SVG where an iOS set has only a vector): mng_apps_ios_ds/assets/markets (476 image sets, 78 markets), mng_apps_ios_ds/icons/home-tab, mng_apps_android_ds/icons/home-tab; docs/MARKET-ARTWORK.md. Figma: Core Brand · Market marks and logos (needs the Desktop Bridge). |
+| Non-icon images (logos, onboarding, placeholders) | Core + iOS + Android | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | DEC-32: market home-tab marks and logos shipped as the apps ship them (PNG; delivered SVG where an iOS set has only a vector): mng_apps_ios_ds/assets/markets (476 image sets, 78 markets), mng_apps_ios_ds/icons/home-tab, mng_apps_android_ds/icons/home-tab; docs/MARKET-ARTWORK.md. Figma: Core Brand · Market marks and logos › 01 (2026-12-08). |
 
 ## Layout
 
