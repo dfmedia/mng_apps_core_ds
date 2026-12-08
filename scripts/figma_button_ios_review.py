@@ -33,8 +33,10 @@ elif MODE == '4':
     rows.append({'group': 'Asked the Apps team (MISSING-ASSETS 5.10); no rebuild until they answer'})
     for i, q in enumerate(D['questions'], 1):
         rows.append([{'t': f'5.10 · {i}', 'b': True}, q, '—', {'chip': 'Open'}, '—'])
-    T = {'name': '04 · Primary button: our spec vs what ships', 'title': 'Primary button: our spec vs what ships (review)',
-         'intro': 'Compares the iOS primary button spec in 01 with the closest button iOS actually shows, the meter paywall purchase button. '
+    T = {'name': '04 · Primary button: our spec vs what ships', 'title': 'Primary button: our spec vs what ships (review, settled by DEC-22)',
+         'intro': 'Settled 2026-11-19 (DEC-22): the Apps team answered MISSING-ASSETS 5.10 and 01 now matches the purchase button (45 pt, radius 8, 0.7 pt border, '
+                  'always uppercase, white; link underlined). This review is kept as the record. '
+                  'Compares the iOS primary button spec in 01 with the closest button iOS actually shows, the meter paywall purchase button. '
                   f"Screenshot check, {D['screenshot']}. Nothing is rebuilt until the Apps team answers the questions below (Karl, 2026-11-19). " + SRC,
          'columns': [{'name': 'Property', 'w': 180}, {'name': 'Our spec (01)', 'w': 360}, {'name': 'Shipped purchase button', 'w': 380}, {'name': 'Same?', 'w': 110}, {'name': 'Note', 'w': 380}],
          'rows': rows}

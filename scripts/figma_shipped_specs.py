@@ -35,7 +35,7 @@ elif MODE == 'controls':
     PAGE = 'Components · Controls'
     T = {'name': '01 · Other controls (as shipped)', 'title': 'Other controls and buttons, iOS vs Android (as shipped)',
          'intro': ('Controls and small buttons that are not built as Core components yet, each app as it ships (DEC-09), with its owner bucket. '
-                   'Open questions are numbered as in MISSING-ASSETS. ' + D['rule'].replace('Documented as shipped (DEC-09). ', '') + ' ' + SRC),
+                   + D['rule'].replace('Documented as shipped (DEC-09). ', '') + ' ' + SRC),
          'columns': [{'name': 'Control', 'w': 220}, {'name': 'Owner', 'w': 200}, {'name': 'iOS', 'w': 520}, {'name': 'Android', 'w': 560}],
          'rows': [[{'t': r['what'], 'b': True}, {'chip': r['bucket']}, hexrgb(r['ios']), hexrgb(r['android'])] for r in D['controls']]}
 else:

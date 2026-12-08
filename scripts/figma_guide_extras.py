@@ -57,7 +57,7 @@ elif MODE == 'core-ads':
     rows.append({'group': 'Sizes · iOS pt, Android dp'})
     for s in A['slots']:
         andr = f"{sz(s['phone'])} phone · {sz(s['tablet'])} tablet" if s['phone'] != s['tablet'] else f"{sz(s['phone'])} phone and tablet"
-        toks = ' / '.join(dict.fromkeys(f"component.android.ad.{k}" for k in (s['phone'], s['tablet'])))
+        toks = ' / '.join(dict.fromkeys(f"component.ad.{k}" for k in (s['phone'], s['tablet'])))   # Core tokens since 2026-11-19
         if s['id'] == 'sticky-footer':
             ios, chip = 'None: iOS has no adhesion (sticky) banner (Apps team, 2026-11-18)', 'Android only'
         else:
@@ -74,7 +74,8 @@ elif MODE == 'core-ads':
     T = {'name': '02 · Ad slots', 'title': 'Ad slots (as shipped)',
          'intro': ('Both apps show ads. The two ad colors are Core tokens. Android sets its slot sizes in code (first slot and sticky footer: banner, '
                    'other slots: 300 × 250); iOS uses the same sizes and has no sticky banner (Apps team, 2026-11-18). The Android slots are drawn from their tokens in the '
-                   f'Android file ({AP} › 01). Documented as shipped, nothing new designed. ' + SRC),
+                   f'Android file ({AP} › 01). Documented as shipped, nothing new designed. ' + SRC
+                   + ' Since 2026-11-19 the sizes are Core tokens component.ad.* (Core variables: Ad slots collection; Swift MNGScale.componentAd…, Android @dimen/mng_component_ad_…).'),
          'columns': [{'name': 'Item', 'w': 220}, {'name': 'iOS', 'w': 380}, {'name': 'Android', 'w': 380}, {'name': 'Token', 'w': 280}, {'name': 'Ownership', 'w': 180}],
          'rows': rows}
     print(table('Layout · iOS vs Android', T))

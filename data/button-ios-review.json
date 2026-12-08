@@ -106,7 +106,7 @@
   },
   {
    "property": "Label color",
-   "spec": "#ffffff (paywallPrimaryTextColor, white in all 77 markets)",
+   "spec": "#ffffff (paywallPrimaryTextColor, white in all 78 markets)",
    "shipped": "Not stated",
    "verdict": "Unclear",
    "note": "Probably white; to confirm"
