@@ -377,9 +377,9 @@
   "component/images": {
    "figma": "na",
    "tokens": "na",
-   "code": "na",
+   "code": "written",
    "blocked_by": "",
-   "note": "Listed as shipped in docs/GUIDE-EXTRAS.md; per-market artwork, not drawn in Figma. iOS logo files for all 78 markets received 2026-11-19 (DREAMT-4718; 81 vectors, otherwise PNG), kept in Karl's local downloads/market-logos."
+   "note": "DEC-32: market home-tab marks and logos shipped as the apps ship them (PNG; delivered SVG where an iOS set has only a vector): mng_apps_ios_ds/assets/markets (476 image sets, 78 markets), mng_apps_ios_ds/icons/home-tab, mng_apps_android_ds/icons/home-tab; docs/MARKET-ARTWORK.md. Figma: Core Brand · Market marks and logos (needs the Desktop Bridge)."
   },
   "component/text-size-ios": {
    "figma": "done",
@@ -729,7 +729,7 @@
   }
  },
  "next": [
-  "Icons: build the Icon component in Figma from the chosen vectors (Material Symbols, SF Symbols, Karl's drawings; docs/ICON-REPLACEMENTS.md), then export the vectors to the platform repos",
-  "Market home-tab marks and logos: find or make vectors (about 75 marks, 27 logos)"
+  "Bug report: review docs/BUG-REPORT.md with Karl (25 items) and send it",
+  "Apps team: DREAMT-4753 1.1, 1.2, 1.4"
  ]
 }

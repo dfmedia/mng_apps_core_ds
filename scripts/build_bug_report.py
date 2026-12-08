@@ -42,6 +42,8 @@ tsar15 = next(e['android15'] for e in SH['role_exceptions'] if e['code'] == 'tsa
 
 S, M, L_ = 'High', 'Medium', 'Low'
 NOTI = json.load(open('data/source/android-notification-icons.json'))['facts']
+NM = json.load(open('data/notification-icons.json'))['markets']   # DEC-31 alpha measurements
+NOTI_TILE = [r['market'] for r in NM if r['shows_as'] == 'tile']; NOTI_TINT = [r['market'] for r in NM if r['shows_as'] == 'tinted']
 BUGS = {'iOS': [
   (S, 'Manage App Subscription button is white on white', f"In the {len(white_nav)} markets with a white nav bar ({lst(white_nav)}) the button is filled with the nav bar color and has white text, so it can't be read.",
    'Apps team answer (code, not checked on a device).', 'Use a fill that gives white text 4.5:1 in every market (for example the market action color), or dark text on white.', 'DSC-34'),
@@ -84,6 +86,10 @@ BUGS = {'iOS': [
    'Android style guide (Notification icon by market, 2026-12-07; Apps team, DREAMT-4753).', 'Ship a white-on-transparent mark for these markets (vector drawable), like the other markets.', 'DREAMT-4753'),
   (S, 'SDUT has no notification icon', 'SDUT has no notification_icon, so pushes fall back to the full-color launcher icon (@mipmap/ic_launcher), which shows as a solid white shape in the status bar.',
    'Android style guide (Notification icon by market, 2026-12-07; Apps team, DREAMT-4753).', 'Add a white-on-transparent SDUT notification icon (vector drawable).', 'DREAMT-4753'),
+  (M, f'Notification icon is a white tile in {len(NOTI_TILE)} markets', f"{lst(NOTI_TILE)} ship the mark as dark letters on an opaque tile. Android draws the icon from the alpha channel only, so it shows as a white square with the letters cut out, not as the mark.",
+   'Android style guide PNGs, alpha measured (docs/NOTIFICATION-ICONS.md, DEC-31).', 'Ship the letters themselves, white on transparent (vector drawable), with no tile behind them.', 'DEC-31'),
+  (M, f'Notification icon has a tinted background in {len(NOTI_TINT)} markets', f"{lst(NOTI_TINT)} ship a photo or gradient behind the mark in which every pixel is partly transparent. Android draws the icon from the alpha channel, so the whole square shows as grey haze around the mark (in TFMT and TJA the ducks and wind turbines show).",
+   'Android style guide PNGs, alpha measured (docs/NOTIFICATION-ICONS.md, DEC-31).', 'Remove the background: ship the mark alone, white on transparent (vector drawable).', 'DEC-31'),
 ], 'Both apps': [
   (L_, 'Icons are raster images from several sources', 'iOS mixes Font Awesome glyphs, PNG image sets (many copied once per market in a different color) and a few SF Symbols; Android mixes PNGs (copied per market) with a few vector drawables. Neither app has vector masters, so icons blur at some sizes and every color change means new images.',
    'Both style guides (icon inventory: docs/ICON-SOURCES.md).', 'Use the design system icons: SF Symbols on iOS and Material Symbols on Android under the shared names (docs/ICON-REPLACEMENTS.md), Karl\'s vectors for the custom ones, tinted with the color tokens. Remove Font Awesome and the per-market PNG copies.', 'DEC-26, DEC-29'),
