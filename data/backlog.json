@@ -782,19 +782,6 @@
    "overall": "done"
   },
   {
-   "id": "icon/3d-embed",
-   "area": "Icons",
-   "group": "Icons · Media",
-   "name": "3D embed",
-   "owner": "ios",
-   "figma": "todo",
-   "tokens": "na",
-   "code": "todo",
-   "blocked_by": "Apps team: where it shows (MISSING-ASSETS 1.4)",
-   "note": "`embed-3d`: open (Material deployed_code; SF cube). Shipped: a wireframe cube with \"VIEW IN 3D\" under it, in the PostKit (Washington Post SDK) image set; where it shows is asked (MISSING-ASSETS 1.4). Material deployed_code / SF cube is the cube alone.",
-   "overall": "todo"
-  },
-  {
    "id": "icon/tournament-sport-symbols-6",
    "area": "Icons",
    "group": "Icons · Media",
@@ -1039,19 +1026,6 @@
    "code": "na",
    "blocked_by": "",
    "note": "`player-error`: symbol (Material error-fill; SF exclamationmark.circle.fill) Figma 2026-12-07: Icon/player-error in ios (Icons · Components).",
-   "overall": "done"
-  },
-  {
-   "id": "icon/coach-mark-arrow",
-   "area": "Icons",
-   "group": "Icons · eNewspaper",
-   "name": "Coach-mark arrow",
-   "owner": "ios",
-   "figma": "done",
-   "tokens": "na",
-   "code": "na",
-   "blocked_by": "",
-   "note": "`enews-coach-arrow`: redraw (vector enews-coach-arrow.svg). Redrawn: a clean dotted curve with an arrowhead (approved by Karl, 2026-11-25; where it is used: MISSING-ASSETS 1.2). Figma 2026-12-07: Icon/enews-coach-arrow in ios (Icons · Components).",
    "overall": "done"
   },
   {

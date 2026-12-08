@@ -46,12 +46,13 @@ Files whose name misleads, or that need a decision. Decisions: DEC-28 (2026-11-2
 | Platform | File | Name | Note | Vector |
 |---|---|---|---|---|
 | android | `ic_amazon.png` | — | Never shown on either app (Apps team, 2026-11-23): not carried into the DS. | drop |
-| ios | `menu-line.png` | `enews-coach-arrow` | A dotted curved arrow, not a menu icon. Own name enews-coach-arrow; to be redrawn cleanly (no stock symbol); where and how it is applied is asked (DEC-28). | redraw |
-| ios | `overlay-close.png` | `close` | An X with the word "Close" baked into the image (text in a PNG). | symbol |
+| ios | `menu-line.png` | — | A dotted curved arrow, not a menu icon: it pointed at the menu button in the old eNewspaper reader's first-launch tutorial overlay, deleted in December 2023 (Apps team, DREAMT-4753, 2026-12-08). Not used; not carried into the DS (DEC-35). | redraw |
+| ios | `overlay-close.png` | — | An X with the word "Close" baked into the image (text in a PNG). Part of the old eNewspaper reader's first-launch tutorial overlay, deleted in December 2023 (Apps team, DREAMT-4753, 2026-12-08). Not used; not carried into the DS (DEC-35). | symbol |
 | ios | `Chevron---Up.png` | `expand` | Named Up but drawn pointing right. Replaced by SF chevron.up, which points up (Karl, 2026-11-30, DSC-36). | symbol |
 | ios | `button-fastforward.png` | `skip-forward-15` | PostKit player: a clockwise arrow with "15", not a fast-forward glyph. Named skip-forward-15, iOS only; vector SF goforward.15 (DEC-29). | symbol |
 | ios | `button-rewind.png` | `skip-back-15` | PostKit player: a counter-clockwise arrow with "15", not a rewind glyph. Named skip-back-15, iOS only; vector SF gobackward.15 (DEC-29). | symbol |
-| ios | `gif-play.png` | — | A "GIF" badge, not a play button. Not carried into the DS; reported as a bug to delete; where it shows is asked (DEC-28). | symbol |
+| ios | `embed-3d.png` | — | A wireframe cube with "VIEW IN 3D": the tap target of a 3D-model article embed whose code was deleted in December 2019 (Apps team, DREAMT-4753, 2026-12-08). Not used; not carried into the DS (DEC-35). | symbol |
+| ios | `gif-play.png` | — | A "GIF" badge, not a play button. Not used: its only layout is an animated-video article embed that has been switched off since April 2025 (Apps team, DREAMT-4753, 2026-12-08). Not carried into the DS; reported as a bug to delete (DEC-35). | symbol |
 | ios | `player-error-image.png` | `player-error` | Exclamation in a dark circle. Same drawing as player-offline-image: one icon, player-error, for both (DEC-28): Material error-fill / SF exclamationmark.circle.fill (DEC-29). | symbol |
 | ios | `player-offline-image.png` | `player-error` | Same drawing as player-error-image: uses player-error (DEC-28). | symbol |
 | ios | `video-fullscreen-close.png` | `exit-full-screen` | Two arrows pointing inward (exit full screen), not an X. Own name exit-full-screen; vector Material close_fullscreen / SF arrow.down.right.and.arrow.up.left (DEC-29). | symbol |
@@ -189,7 +190,6 @@ Each line is one vector plus a colour per file: the colours become tokens, the f
 | android | Close and arrows | `ic_ad_close.png` | 90x90 | multi | #232020 #FFFFFF | s108 | symbol |
 | android | Close and arrows | `ic_close_white_36dp.png` | 144x144 | mono | #FFFFFF | s110 | symbol |
 | android | Close and arrows | `xbutton.png` | 36x39 | mono | #FFFFFF | s114 | symbol |
-| ios | ENewspaper | `overlay-close.png` | 216x120 | mono | #333333 | s178 | symbol |
 | ios | General | `BannerCloseLight.png` | 44x44 | mono | #FFFFFF | s183 | symbol |
 | ios | General | `CloseButton.png` | 36x39 | mono | #FFFFFF | s188 | symbol |
 
@@ -231,18 +231,6 @@ Each line is one vector plus a colour per file: the colours become tokens, the f
 | Platform | Folder | File | Size | Colours | Ink | Shape | Vector |
 |---|---|---|---|---|---|---|---|
 | android | Social | `ic_email.png` | 96x96 | mono | #000000 | s133 | symbol |
-
-### `embed-3d`
-
-| Platform | Folder | File | Size | Colours | Ink | Shape | Vector |
-|---|---|---|---|---|---|---|---|
-| ios | PostKit | `embed-3d.png` | 345x360 | two-tone | #EEEEEE #FFFFFF | s251 | symbol |
-
-### `enews-coach-arrow`
-
-| Platform | Folder | File | Size | Colours | Ink | Shape | Vector |
-|---|---|---|---|---|---|---|---|
-| ios | ENewspaper | `menu-line.png` | 294x333 | mono | #004E87 | s177 | redraw |
 
 ### `enews-expand-page`
 
@@ -679,6 +667,8 @@ Each line is one vector plus a colour per file: the colours become tokens, the f
 
 | Platform | Folder | File | Size | Colours | Ink | Shape | Vector |
 |---|---|---|---|---|---|---|---|
+| ios | ENewspaper | `overlay-close.png` | 216x120 | mono | #333333 | s178 | symbol |
+| ios | PostKit | `embed-3d.png` | 345x360 | two-tone | #EEEEEE #FFFFFF | s251 | symbol |
 | ios | PostKit | `gif-play.png` | 132x132 | mono | #0076FF | s253 | symbol |
 | ios | Tab Bar | `tab-digital.png` | 61x69 | mono | #000000 | s300 | symbol |
 
@@ -689,6 +679,7 @@ Each line is one vector plus a colour per file: the colours become tokens, the f
 | ios | Ads | `ad-bigbox-offline-250.jpg` | 900x750 | multi | #000000 #161618 | s139 | keep-raster |
 | ios | ENewspaper | `cover-placeholder.png` | 824x1077 | two-tone | #FEFEFE #E6E6E6 | s171 | redraw |
 | ios | ENewspaper | `eNewspaper-overlay.png` | 1125x2436 | mono | #FFFFFF | s172 | redraw |
+| ios | ENewspaper | `menu-line.png` | 294x333 | mono | #004E87 | s177 | redraw |
 | ios | General | `AccountDeletionImage.png` | 236x182 | multi | #FFFFFF #3A3A3C | s181 | keep-raster |
 | ios | Onboarding | `BS.png` | 1125x564 | multi | #040404 #1C1B1F | s212 | keep-raster |
 | ios | Onboarding | `CT.png` | 1125x564 | multi | #000001 #1B1711 | s213 | keep-raster |

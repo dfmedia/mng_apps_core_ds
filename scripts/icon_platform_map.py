@@ -82,7 +82,9 @@ ANDROID_ONLY = [
  ('Ratings & social', 'Save star (special sections)', 'card_star_default · star_on_card_saved_state', 'android-only', 'Same meaning as Saved. iOS equivalent: the Saved bookmark (shared name saved, DEC-17, PLAT-09 rejected).'),
 ]
 # Purposes left out of the design system: never shown in either app (they stay in icon-comparison.json as reference)
-DROPPED = {'Amazon (sign-in)': 'Never shown on either app: iOS has no Amazon icon (only a text-only button on the native login screen, which never opens because Auth0 is on in all 78 markets); Android never shows ic_amazon (Apps team, DREAMT-4718 / 4719, 2026-11-23, MISSING-ASSETS 1.12).'}
+DROPPED = {'Amazon (sign-in)': 'Never shown on either app: iOS has no Amazon icon (only a text-only button on the native login screen, which never opens because Auth0 is on in all 78 markets); Android never shows ic_amazon (Apps team, DREAMT-4718 / 4719, 2026-11-23, MISSING-ASSETS 1.12).',
+           'Coach-mark arrow': 'Never shown: menu-line belonged to the first-launch tutorial overlay of the old in-house eNewspaper reader, deleted in December 2023 with the move to the PageSuite reader; only the layout files and the ENewspaper/Overlay images are left (Apps team, DREAMT-4753, 2026-12-08, question 1.2).',
+           '3D embed': 'Never shown: embed-3d was the tap target of a "view in 3D" article embed whose code was deleted in December 2019; only the image and an unused layout file are left (Apps team, DREAMT-4753, 2026-12-08, question 1.4).'}
 res = []
 for g, purpose, ios_today, sf, mat, fa, rec in rows:
     if purpose in DROPPED: continue

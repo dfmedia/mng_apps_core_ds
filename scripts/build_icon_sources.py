@@ -119,9 +119,10 @@ NOTES = {
     'button-fastforward.png': 'PostKit player: a clockwise arrow with "15", not a fast-forward glyph. Named skip-forward-15, iOS only; vector SF goforward.15 (DEC-29).',
     'button-rewind.png': 'PostKit player: a counter-clockwise arrow with "15", not a rewind glyph. Named skip-back-15, iOS only; vector SF gobackward.15 (DEC-29).',
     'video-fullscreen-close.png': 'Two arrows pointing inward (exit full screen), not an X. Own name exit-full-screen; vector Material close_fullscreen / SF arrow.down.right.and.arrow.up.left (DEC-29).',
-    'gif-play.png': 'A "GIF" badge, not a play button. Not carried into the DS; reported as a bug to delete; where it shows is asked (DEC-28).',
-    'menu-line.png': 'A dotted curved arrow, not a menu icon. Own name enews-coach-arrow; to be redrawn cleanly (no stock symbol); where and how it is applied is asked (DEC-28).',
-    'overlay-close.png': 'An X with the word "Close" baked into the image (text in a PNG).',
+    'gif-play.png': 'A "GIF" badge, not a play button. Not used: its only layout is an animated-video article embed that has been switched off since April 2025 (Apps team, DREAMT-4753, 2026-12-08). Not carried into the DS; reported as a bug to delete (DEC-35).',
+    'embed-3d.png': 'A wireframe cube with "VIEW IN 3D": the tap target of a 3D-model article embed whose code was deleted in December 2019 (Apps team, DREAMT-4753, 2026-12-08). Not used; not carried into the DS (DEC-35).',
+    'menu-line.png': 'A dotted curved arrow, not a menu icon: it pointed at the menu button in the old eNewspaper reader\'s first-launch tutorial overlay, deleted in December 2023 (Apps team, DREAMT-4753, 2026-12-08). Not used; not carried into the DS (DEC-35).',
+    'overlay-close.png': 'An X with the word "Close" baked into the image (text in a PNG). Part of the old eNewspaper reader\'s first-launch tutorial overlay, deleted in December 2023 (Apps team, DREAMT-4753, 2026-12-08). Not used; not carried into the DS (DEC-35).',
     'player-error-image.png': 'Exclamation in a dark circle. Same drawing as player-offline-image: one icon, player-error, for both (DEC-28): Material error-fill / SF exclamationmark.circle.fill (DEC-29).',
     'player-offline-image.png': 'Same drawing as player-error-image: uses player-error (DEC-28).',
     'Chevron---Up.png': 'Named Up but drawn pointing right. Replaced by SF chevron.up, which points up (Karl, 2026-11-30, DSC-36).',
@@ -130,7 +131,7 @@ NOTES = {
     'ic_amazon.png': 'Never shown on either app (Apps team, 2026-11-23): not carried into the DS.',
     'tab-newspaper.png': 'An open newspaper; never shown (Apps team, 2026-11-19: only an unused property refers to it). Not carried into the DS (Karl, 2026-11-25).',
 }
-DROP = {'ic_amazon.png', 'gif-play.png', 'tab-newspaper.png'}
+DROP = {'ic_amazon.png', 'gif-play.png', 'tab-newspaper.png', 'menu-line.png', 'embed-3d.png', 'overlay-close.png'}   # DEC-35: last three not used (Apps team, 2026-12-08)
 # Names with no style-guide file: where their SVG comes from (DEC-28). SF Symbol SVGs come from Karl's Mac
 # (scripts/sf_symbols_vectors.swift → assets/sf-symbols/vector/, git-ignored while the repos are public: Apple licence).
 SF = 'SF Symbol SVG from scripts/sf_symbols_vectors.swift (Karl\'s Mac; git-ignored while the repos are public)'
@@ -148,7 +149,7 @@ NO_FILE_SVG = {
 WAPO = re.compile(r'^(Masthead|twp-slogan|paywall-logo|player-placeholder|recirculationPlaceholder|ad-bigbox)')
 
 def name_of(a):
-    if a['file'] in ('tab-home.png', 'ic_amazon.png', 'tab-digital.png', 'gif-play.png'):
+    if a['file'] in ('tab-home.png', 'ic_amazon.png', 'tab-digital.png', 'gif-play.png', 'menu-line.png', 'embed-3d.png', 'overlay-close.png'):
         return None
     if a['folder'] == 'Home tab by market' or a['file'] in IOS_MARKET_TABS:
         return 'tab-home'

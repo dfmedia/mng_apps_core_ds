@@ -9,11 +9,11 @@ glyphs (mockup licence only), Android holds Material Symbols, named to match"):
   core     custom vectors shared by both apps: Karl's drawings (icons/drawn/), the redraws that are not iOS only
            (icons/redrawn/), and the brand marks both apps ship as SVG (author profile: Bluesky, Facebook, Instagram, X)
   ios      SF Symbols (assets/sf-symbols/vector/, Karl's export, git-ignored) at the weight Karl chose
-           (data/icon-sf-weights.json: Regular, light for the eNewspaper menus), plus iOS-only redraws (enews-coach-arrow)
+           (data/icon-sf-weights.json: Regular, light for the eNewspaper menus), plus iOS-only redraws (none since DEC-35)
   android  Material Symbols (@material-symbols/svg-400 outlined, Apache-2.0) for every name Android ships
 Names: `Icon/<name>` with the DEC-17 name (docs/ICON-NAMES.md), so a mockup swaps between the iOS and Android libraries.
 A name drawn with more than one glyph on a platform gets extra components `Icon/<name> · <symbol>` (e.g. play · circle).
-Not built: names with no vector yet (tab-for-you: shipped PNG; notification: asked 1.3; embed-3d: asked 1.4) and logos.
+Not built: names with no vector (tab-for-you: shipped PNG, DEC-34; notification: shipped PNGs, DEC-31) and logos. embed-3d and enews-coach-arrow are dropped (DEC-35).
 Glyphs are black (#000000); color comes from the screen that uses the icon. Each component is 24 x 24 (Material grid);
 SF Symbols are placed at 20 pt, centred, so their optical sizes stay as Apple draws them.
 Re-running replaces only the section this script made (tagged with plugin data, rule 4).

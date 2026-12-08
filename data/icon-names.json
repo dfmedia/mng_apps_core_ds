@@ -8,8 +8,8 @@
  "rule": "One name per icon purpose, glyphs as each app ships them. Lowercase, hyphens, named for the job. Prefixes tab-, enews-, brand-.",
  "status": "names approved by Karl 2026-11-11 (DEC-17); glyphs documented as shipped",
  "summary": {
-  "purposes": 65,
-  "names": 62,
+  "purposes": 63,
+  "names": 60,
   "shared_names": {
    "saved": [
     "Saved",
@@ -27,7 +27,7 @@
   "by_bucket": {
    "Core": 31,
    "Core, per-platform value": 0,
-   "iOS only": 29,
+   "iOS only": 27,
    "Android only": 5
   }
  },
@@ -657,22 +657,6 @@
    }
   },
   {
-   "name": "embed-3d",
-   "purpose": "3D embed",
-   "group": "Media",
-   "bucket": "iOS only",
-   "ios": "embed-3d",
-   "android": null,
-   "note": "",
-   "apps_team": "1.4: where does embed-3d show, if anywhere?",
-   "reference": {
-    "sf_symbol": "cube",
-    "material": "view_in_ar",
-    "recommendation": "Native on both platforms",
-    "ownership_note": "PostKit image set; where it shows is asked (MISSING-ASSETS 1.4). Android equivalent: none in the Android guide."
-   }
-  },
-  {
    "name": "tournament-sport",
    "purpose": "Tournament sport symbols (6)",
    "group": "Media",
@@ -974,22 +958,6 @@
     "material": "error",
     "recommendation": "Native on both platforms",
     "ownership_note": "PostKit player error and offline states: one drawing for both (DEC-28). Android equivalent: none in the Android guide."
-   }
-  },
-  {
-   "name": "enews-coach-arrow",
-   "purpose": "Coach-mark arrow",
-   "group": "eNewspaper",
-   "bucket": "iOS only",
-   "ios": "menu-line",
-   "android": null,
-   "note": "No stock symbol: redraw cleanly (DEC-29). Where and how it is applied: asked of the Apps team (DEC-28).",
-   "apps_team": "1.2: where does menu-line show, and how is it placed?",
-   "reference": {
-    "sf_symbol": null,
-    "material": null,
-    "recommendation": "Custom vector needed — see Missing Assets",
-    "ownership_note": "eNewspaper (DEC-28; was filed under Sections / menu). Where it shows is asked of the Apps team (MISSING-ASSETS 1.2). Android equivalent: the PageSuite SDK draws its own."
    }
   },
   {

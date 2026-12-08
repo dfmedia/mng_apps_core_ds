@@ -5,7 +5,7 @@
  },
  "summary": {
   "core": 31,
-  "ios-only": 29,
+  "ios-only": 27,
   "android-only": 5
  },
  "purposes": [
@@ -440,17 +440,6 @@
   },
   {
    "group": "Media",
-   "purpose": "3D embed",
-   "ios_today": "embed-3d",
-   "android_today": null,
-   "sf_symbol": "cube",
-   "material": "view_in_ar",
-   "bucket": "ios-only",
-   "note": "PostKit image set; where it shows is asked (MISSING-ASSETS 1.4). Android equivalent: none in the Android guide.",
-   "ios_recommendation": "Native on both platforms"
-  },
-  {
-   "group": "Media",
    "purpose": "Tournament sport symbols (6)",
    "ios_today": "SF soccerball.inverse \u00b7 american.football.fill \u00b7 baseball.fill \u00b7 basketball.fill \u00b7 hockey.puck.fill (fallback sportscourt.fill), 72 pt",
    "android_today": null,
@@ -659,17 +648,6 @@
    "ios_recommendation": "Native on both platforms"
   },
   {
-   "group": "eNewspaper",
-   "purpose": "Coach-mark arrow",
-   "ios_today": "menu-line",
-   "android_today": null,
-   "sf_symbol": null,
-   "material": null,
-   "bucket": "ios-only",
-   "note": "eNewspaper (DEC-28; was filed under Sections / menu). Where it shows is asked of the Apps team (MISSING-ASSETS 1.2). Android equivalent: the PageSuite SDK draws its own.",
-   "ios_recommendation": "Custom vector needed \u2014 see Missing Assets"
-  },
-  {
    "group": "Navigation & UI",
    "purpose": "Text size",
    "ios_today": null,
@@ -729,6 +707,14 @@
   {
    "purpose": "Amazon (sign-in)",
    "why": "Never shown on either app: iOS has no Amazon icon (only a text-only button on the native login screen, which never opens because Auth0 is on in all 78 markets); Android never shows ic_amazon (Apps team, DREAMT-4718 / 4719, 2026-11-23, MISSING-ASSETS 1.12)."
+  },
+  {
+   "purpose": "Coach-mark arrow",
+   "why": "Never shown: menu-line belonged to the first-launch tutorial overlay of the old in-house eNewspaper reader, deleted in December 2023 with the move to the PageSuite reader; only the layout files and the ENewspaper/Overlay images are left (Apps team, DREAMT-4753, 2026-12-08, question 1.2)."
+  },
+  {
+   "purpose": "3D embed",
+   "why": "Never shown: embed-3d was the tap target of a \"view in 3D\" article embed whose code was deleted in December 2019; only the image and an unused layout file are left (Apps team, DREAMT-4753, 2026-12-08, question 1.4)."
   }
  ]
 }

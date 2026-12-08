@@ -76,12 +76,9 @@ SF_BY_NAME = {'skip-back-15': 'gobackward.15', 'skip-forward-15': 'goforward.15'
               'tournament-sport': 'soccerball.inverse · american.football.fill · baseball.fill · basketball.fill · hockey.puck.fill · sportscourt.fill'}
 # Karl's review of the picks (2026-11-25)
 OPEN = {   # still to decide
-    'embed-3d': 'Shipped: a wireframe cube with "VIEW IN 3D" under it, in the PostKit (Washington Post SDK) image set; where it shows is asked (MISSING-ASSETS 1.4). '
-                'Material deployed_code / SF cube is the cube alone.',
-}
+}   # embed-3d dropped 2026-12-08 (DEC-35): never shown
 REDRAW = {   # no good stock symbol: redraw cleanly in vector (the shipped PNG is only a guide)
     'filter': 'Redrawn: three sliders with round knobs (approved by Karl, 2026-11-25).',
-    'enews-coach-arrow': 'Redrawn: a clean dotted curve with an arrowhead (approved by Karl, 2026-11-25; where it is used: MISSING-ASSETS 1.2).',
     'tab-home': 'Market home icons (mastheads) are marks, not symbols: redraw per market. home is the generic icon.',
 }
 SHIPPED = {   # Karl, 2026-11-30: the DS uses the shipped artwork itself, per platform (no stock symbol, no redraw)
@@ -155,6 +152,8 @@ def main():
     # per name
     rows = []
     for n in sorted(MATERIAL):
+        if n not in names:   # dropped names (e.g. embed-3d, enews-coach-arrow: DEC-35) keep their entry above for reference only
+            continue
         fs = [f for f in files if f['name'] == n]
         mats = sorted({f['material'] for f in fs if f['material']} | ({MATERIAL[n]} if MATERIAL[n] else set()))
         sfs = sorted({f['sf'] for f in fs if f['sf']} | ({SF.get(MATERIAL[n]) or SF_BY_NAME.get(n)} - {None}))
@@ -219,7 +218,7 @@ def write_md(out):
     L += ['', '## By shipped file', '', 'Which symbol replaces each shipped file. Shape rank: how close the Material Symbol is to the shipped '
           'drawing (soft IoU of the ink, 0–1; blank where the pick was not in the top 5, e.g. a white glyph on a colored circle).', '',
           'SF weight (iOS files): Karl\'s choice (2026-11-30): Regular everywhere, the closest weight for the two eNewspaper menus, '
-          'embed-3d pending. SF match: how close the closest weight is to the shipped drawing '
+          'embed-3d dropped (DEC-35). SF match: how close the closest weight is to the shipped drawing '
           '(scripts/pick_sf_weights.py: close = matches once the weight is right; differs = same idea, different style; '
           'different = a different drawing, Karl decides).', '',
           '| Platform | File | Name | Material | SF | SF weight | SF match | Shape rank |', '|---|---|---|---|---|---|---|---|']

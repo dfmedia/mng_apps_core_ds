@@ -8,7 +8,7 @@
   },
   "icon": {
    "core": 31,
-   "ios": 29,
+   "ios": 27,
    "android": 5
   },
   "component": {
@@ -1022,26 +1022,6 @@
    }
   },
   {
-   "id": "icon/3d-embed",
-   "type": "icon",
-   "group": "Icons \u00b7 Media",
-   "name": "3D embed",
-   "owner": "ios",
-   "ios": {
-    "source": "embed-3d",
-    "native": "cube"
-   },
-   "android": {
-    "source": null,
-    "native": "view_in_ar"
-   },
-   "note": "PostKit image set; where it shows is asked (MISSING-ASSETS 1.4). Android equivalent: none in the Android guide.",
-   "core": {
-    "figma": null,
-    "spec": null
-   }
-  },
-  {
    "id": "icon/tournament-sport-symbols-6",
    "type": "icon",
    "group": "Icons \u00b7 Media",
@@ -1416,26 +1396,6 @@
     "native": "error"
    },
    "note": "PostKit player error and offline states: one drawing for both (DEC-28). Android equivalent: none in the Android guide.",
-   "core": {
-    "figma": null,
-    "spec": null
-   }
-  },
-  {
-   "id": "icon/coach-mark-arrow",
-   "type": "icon",
-   "group": "Icons \u00b7 eNewspaper",
-   "name": "Coach-mark arrow",
-   "owner": "ios",
-   "ios": {
-    "source": "menu-line",
-    "native": null
-   },
-   "android": {
-    "source": null,
-    "native": null
-   },
-   "note": "eNewspaper (DEC-28; was filed under Sections / menu). Where it shows is asked of the Apps team (MISSING-ASSETS 1.2). Android equivalent: the PageSuite SDK draws its own.",
    "core": {
     "figma": null,
     "spec": null

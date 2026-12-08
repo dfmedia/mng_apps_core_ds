@@ -16,8 +16,8 @@ Built = done everywhere except the code is not used in an app yet. Generated cod
 | Color roles | 12 | 0 | 12 | 0 | 0 | 0 |
 | Components | 26 | 0 | 26 | 0 | 0 | 0 |
 | Layout | 12 | 3 | 9 | 0 | 0 | 0 |
-| Icons | 65 | 23 | 41 | 0 | 1 | 0 |
-| **Total** | **123** | **27** | **95** | **0** | **1** | **0** |
+| Icons | 63 | 22 | 41 | 0 | 0 | 0 |
+| **Total** | **121** | **26** | **95** | **0** | **0** | **0** |
 
 ## Suggested order
 
@@ -185,7 +185,6 @@ Built = done everywhere except the code is not used in an app yet. Generated cod
 | Fit to screen | iOS | ✅ done | — n/a | — n/a | `enews-fit-to-screen`: symbol (Material close_fullscreen; SF arrow.down.left.and.arrow.up.right, arrow.down.right.and.arrow.up.left) Figma 2026-12-07: Icon/enews-fit-to-screen in ios (Icons · Components). |
 | Previous page | iOS | ✅ done | — n/a | — n/a | `enews-previous-page`: symbol (Material arrow_back_ios_new; SF chevron.left) Figma 2026-12-07: Icon/enews-previous-page in ios (Icons · Components). |
 | Next page | iOS | ✅ done | — n/a | — n/a | `enews-next-page`: symbol (Material arrow_forward_ios; SF chevron.right) Figma 2026-12-07: Icon/enews-next-page in ios (Icons · Components). |
-| Coach-mark arrow | iOS | ✅ done | — n/a | — n/a | `enews-coach-arrow`: redraw (vector enews-coach-arrow.svg). Redrawn: a clean dotted curve with an arrowhead (approved by Karl, 2026-11-25; where it is used: MISSING-ASSETS 1.2). Figma 2026-12-07: Icon/enews-coach-arrow in ios (Icons · Components). |
 
 ### Icons · Media
 
@@ -197,7 +196,6 @@ Built = done everywhere except the code is not used in an app yet. Generated cod
 | Skip forward 15 s | iOS | ✅ done | — n/a | — n/a | `skip-forward-15`: symbol (SF goforward.15). iOS only: SF goforward.15 (Material has 5, 10 and 30 only). Figma 2026-12-07: Icon/skip-forward-15 in ios (Icons · Components). |
 | Rewind | iOS | ✅ done | — n/a | — n/a | `skip-back-15`: symbol (SF gobackward.15). iOS only: SF gobackward.15 (Material has 5, 10 and 30 only). Figma 2026-12-07: Icon/skip-back-15 in ios (Icons · Components). |
 | Fast forward | iOS | ✅ done | — n/a | — n/a | `skip-forward-15`: symbol (SF goforward.15). iOS only: SF goforward.15 (Material has 5, 10 and 30 only). Figma 2026-12-07: Icon/skip-forward-15 in ios (Icons · Components). |
-| 3D embed | iOS | ⬜ to do | — n/a | ⬜ to do | ⛔ Apps team: where it shows (MISSING-ASSETS 1.4) · `embed-3d`: open (Material deployed_code; SF cube). Shipped: a wireframe cube with "VIEW IN 3D" under it, in the PostKit (Washington Post SDK) image set; where it shows is asked (MISSING-ASSETS 1.4). Material deployed_code / SF cube is the cube alone. |
 | Tournament sport symbols (6) | iOS | ✅ done | — n/a | — n/a | `tournament-sport`: symbol (SF soccerball.inverse · american.football.fill · baseball.fill · basketball.fill · hockey.puck.fill · sportscourt.fill). iOS only: SF Symbols as shipped. Figma 2026-12-07: Icon/tournament-sport in ios (Icons · Components). |
 | Player error | iOS | ✅ done | — n/a | — n/a | `player-error`: symbol (Material error-fill; SF exclamationmark.circle.fill) Figma 2026-12-07: Icon/player-error in ios (Icons · Components). |
 | Skip back 10 s | Android | ✅ done | — n/a | 📝 written, compile-checked, not in an app yet | `skip-back-10`: symbol (Material replay_10) Figma 2026-12-07: Icon/skip-back-10 in android (Icons · Components). Android: @drawable/mng_ic_replay_10 (icons/res/drawable); iOS: SF Symbol name in code. |

@@ -9,13 +9,6 @@
    "svg": "mng_apps_core_ds/icons/redrawn/filter.svg",
    "guide": "android/Toolbar/ic_filter.png",
    "note": ""
-  },
-  {
-   "name": "enews-coach-arrow",
-   "owner": "ios",
-   "svg": "mng_apps_ios_ds/icons/redrawn/enews-coach-arrow.svg",
-   "guide": "ios/ENewspaper/menu-line.png",
-   "note": ""
   }
  ],
  "karl_draws": []

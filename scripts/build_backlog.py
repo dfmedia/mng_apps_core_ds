@@ -32,8 +32,7 @@ def icon_note(rid):
     if r['sf']: src.append('SF ' + ', '.join(r['sf']))
     if r['redrawn']: src.append('vector ' + ', '.join(x.split('/')[-1] for x in r['redrawn']))
     return n, f"`{n}`: {r['status']}" + (f" ({'; '.join(src)})" if src else '') + (f". {r['note']}" if r['note'] else '')
-BLOCKED = {'embed-3d': 'Apps team: where it shows (MISSING-ASSETS 1.4)',
-           'enews-coach-arrow': ''}
+BLOCKED = {}   # nothing waits on the Apps team (DEC-35, 2026-12-08)
 
 rows = []
 for f in S['foundations']:

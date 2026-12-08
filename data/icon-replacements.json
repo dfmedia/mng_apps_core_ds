@@ -3,13 +3,13 @@
  "decision": "DEC-29",
  "material": "@material-symbols/svg-400@0.49.0",
  "summary": {
-  "names": 52,
+  "names": 50,
   "by_status": {
    "symbol": 45,
    "shipped": 3,
    "partly-redraw": 1,
-   "redraw": 2,
-   "open": 1,
+   "redraw": 1,
+   "open": 0,
    "ask": 0,
    "decide": 0
   },
@@ -17,8 +17,8 @@
    "core": 30,
    "android": 3
   },
-  "sf_symbols": 57,
-  "shipped_files": 188
+  "sf_symbols": 56,
+  "shipped_files": 186
  },
  "sf_symbols_needed": [
   "american.football.fill",
@@ -44,7 +44,6 @@
   "chevron.right",
   "chevron.up",
   "circle",
-  "cube",
   "envelope.fill",
   "exclamationmark.circle.fill",
   "exclamationmark.triangle.fill",
@@ -103,7 +102,6 @@
   "chevron.right",
   "chevron.up",
   "circle",
-  "cube",
   "envelope.fill",
   "exclamationmark.circle.fill",
   "exclamationmark.triangle.fill",
@@ -201,7 +199,7 @@
    "status": "symbol",
    "note": "",
    "redrawn": [],
-   "shipped_files": 8
+   "shipped_files": 7
   },
   {
    "name": "close-circle",
@@ -260,32 +258,6 @@
    "note": "",
    "redrawn": [],
    "shipped_files": 1
-  },
-  {
-   "name": "embed-3d",
-   "bucket": "iOS only",
-   "material": [
-    "deployed_code"
-   ],
-   "sf": [
-    "cube"
-   ],
-   "status": "open",
-   "note": "Shipped: a wireframe cube with \"VIEW IN 3D\" under it, in the PostKit (Washington Post SDK) image set; where it shows is asked (MISSING-ASSETS 1.4). Material deployed_code / SF cube is the cube alone.",
-   "redrawn": [],
-   "shipped_files": 1
-  },
-  {
-   "name": "enews-coach-arrow",
-   "bucket": "iOS only",
-   "material": [],
-   "sf": [],
-   "status": "redraw",
-   "note": "Redrawn: a clean dotted curve with an arrowhead (approved by Karl, 2026-11-25; where it is used: MISSING-ASSETS 1.2).",
-   "redrawn": [
-    "mng_apps_ios_ds/icons/redrawn/enews-coach-arrow.svg"
-   ],
-   "shipped_files": 0
   },
   {
    "name": "enews-expand-page",
@@ -1568,18 +1540,6 @@
   {
    "platform": "ios",
    "folder": "ENewspaper",
-   "file": "overlay-close.png",
-   "name": "close",
-   "material": "close",
-   "sf": "xmark",
-   "shape_rank": 0.044,
-   "sf_weight": "regular",
-   "sf_match": "different",
-   "sf_score": 0.108
-  },
-  {
-   "platform": "ios",
-   "folder": "ENewspaper",
    "file": "right-arrow.png",
    "name": "enews-next-page",
    "material": "arrow_forward_ios",
@@ -2113,18 +2073,6 @@
    "sf_weight": "regular",
    "sf_match": "differs",
    "sf_score": 0.528
-  },
-  {
-   "platform": "ios",
-   "folder": "PostKit",
-   "file": "embed-3d.png",
-   "name": "embed-3d",
-   "material": "deployed_code",
-   "sf": "cube",
-   "shape_rank": null,
-   "sf_weight": "pending",
-   "sf_match": "different",
-   "sf_score": 0.36
   },
   {
    "platform": "ios",

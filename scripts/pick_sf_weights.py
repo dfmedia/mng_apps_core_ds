@@ -24,7 +24,7 @@ N, FIT, BLUR = 48, 40, 2   # 2 px blur: thin-line icons (menu) are scored on sha
 # Karl's call (2026-11-30): Regular weight for every icon, except the two eNewspaper menus, which take the closest weight.
 # embed-3d waits until Karl sees it in context.
 CLOSEST = {'black_menu.png', 'menu.png'}
-PENDING = {'embed-3d.png': 'Karl decides once he sees it in context (MISSING-ASSETS 1.4)'}
+PENDING = {}   # embed-3d dropped: never shown (DEC-35, 2026-12-08)
 # Chevron - Up (drawn pointing right) takes SF chevron.up, Regular, like every other chevron (Karl, 2026-11-30, DSC-36).
 CLOSE, DIFFERS = 0.75, 0.4   # verdict thresholds (soft IoU), set by eye on the 2026-11-30 sheets
 
