@@ -42,9 +42,13 @@ tsar15 = next(e['android15'] for e in SH['role_exceptions'] if e['code'] == 'tsa
 
 S, M, L_ = 'High', 'Medium', 'Low'
 NOTI = json.load(open('data/source/android-notification-icons.json'))['facts']
+MA = json.load(open('data/market-artwork.json'))['markets']   # DEC-32
+NO_LOGO = sorted(m for m, r in MA.items() if not any(x['role'] in ('main-logo', 'lettermark') for x in r['ios_sets']))
 NM = json.load(open('data/notification-icons.json'))['markets']   # DEC-31 alpha measurements
 NOTI_TILE = [r['market'] for r in NM if r['shows_as'] == 'tile']; NOTI_TINT = [r['market'] for r in NM if r['shows_as'] == 'tinted']
 BUGS = {'iOS': [
+  (M, f'No main logo or lettermark in {len(NO_LOGO)} markets', f"{lst(NO_LOGO)} have no Main logo and no Lettermark image set in their asset catalog (every other market has both). They ship only the app icon, the paywall meter logo and black / white logos, so wherever the app shows the main logo or lettermark these markets have nothing to show.",
+   'iOS logo delivery (DREAMT-4718, TroncKit f79fe3339), all 78 markets checked (docs/MARKET-ARTWORK.md).', 'Add Main logo and Lettermark image sets for these markets, like the others (vector where one exists).', 'DEC-32'),
   (S, 'Manage App Subscription button is white on white', f"In the {len(white_nav)} markets with a white nav bar ({lst(white_nav)}) the button is filled with the nav bar color and has white text, so it can't be read.",
    'Apps team answer (code, not checked on a device).', 'Use a fill that gives white text 4.5:1 in every market (for example the market action color), or dark text on white.', 'DSC-34'),
   (M, 'Breaking-news banner text fails contrast', f"White on #ff0000 is {ratio('#ffffff', '#ff0000')}:1 (needs 4.5:1) in {len(alert_ff)} markets. Android uses #cf000e ({ratio('#ffffff', '#cf000e')}:1).",
