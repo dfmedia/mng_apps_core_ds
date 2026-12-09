@@ -42,6 +42,43 @@ SAVF = sorted(((m['code'], h6(m['values'][_bi]), ratio(h6(m['values'][_bi]), '#f
 tsar15 = next(e['android15'] for e in SH['role_exceptions'] if e['code'] == 'tsar' and e.get('android15'))
 
 S, M, L_ = 'High', 'Medium', 'Low'
+
+# ---- brand color changes per market (DSC log combined into this report, Karl 2026-12-08): every role where an app ships
+# something other than the design-system value. Breaking-news red is its own item (DSC-15, DSC-19).
+RES = json.load(open('data/brand-color-resolution.json'))
+ROLE = {'navbar': 'nav bar', 'action': 'button', 'tabactive': 'selected tab', 'tabinactive': 'unselected tab',
+        'tabbar': 'tab bar', 'navtext': 'nav bar text'}
+WHY = {'sheet': 'migration sheet', 'sheet+drift': 'migration sheet; iOS rounding', 'web-close': 'web theme color',
+       'ios-default': 'iOS value', 'ios-close': 'iOS value', 'invisible-merge': 'source hex, invisible change',
+       'follows-navbar': None}
+CHG = {'ios': {}, 'android': {}}   # platform -> market -> [(role, ships, value, evidence)]
+for m in RES['markets']:
+    for role, r in m['roles'].items():
+        if role not in ROLE or not r['value']:
+            continue
+        for p in ('ios', 'android'):
+            if r.get(p) and r[p] != r['value']:
+                CHG[p].setdefault(m['code'], []).append((role, r[p], r['value'], r['evidence']))
+def chg_text(rows, platform='ios'):
+    """'nav bar, button and tab bar #0070b8 → #4351af (migration sheet)'; the tab bar takes the nav bar's reason."""
+    nav_ev = next((e for ro, a, b, e in rows if ro == 'navbar'), None)
+    g = {}
+    for ro, a, b, e in rows:
+        e = nav_ev if e == 'follows-navbar' and nav_ev else e
+        g.setdefault((a, b, e), []).append(ROLE[ro])
+    out = []
+    for (a, b, e), roles in g.items():
+        rs = roles[0] if len(roles) == 1 else ', '.join(roles[:-1]) + ' and ' + roles[-1]
+        why = 'migration sheet' if (e == 'sheet+drift' and platform == 'android') else WHY.get(e)   # the rounding is iOS's
+        out.append(f"{rs} {a} → {b}" + (f" ({why})" if why else ''))
+    return '; '.join(out)
+by_ev = lambda p, evs: sorted(c for c, rows in CHG[p].items() if any(e in evs for _, _, _, e in rows))
+I_SHEET, I_DRIFT = by_ev('ios', {'sheet'}), by_ev('ios', {'sheet+drift'})
+A_SHEET = by_ev('android', {'sheet', 'sheet+drift'})
+A_IOS = by_ev('android', {'ios-default', 'ios-close'})
+WEB_I, WEB_A = by_ev('ios', {'web-close'}), by_ev('android', {'web-close'})
+MERGE = sorted(set(by_ev('ios', {'invisible-merge'})) | set(by_ev('android', {'invisible-merge'})))
+SEE = 'Every change, per market: section "Brand color changes by market" below.'
 NOTI = json.load(open('data/source/android-notification-icons.json'))['facts']
 MA = json.load(open('data/market-artwork.json'))['markets']   # DEC-32
 NO_LOGO = sorted(m for m, r in MA.items() if not any(x['role'] in ('main-logo', 'lettermark') for x in r['ios_sets']))
@@ -62,10 +99,12 @@ BUGS = {'iOS': [
    'Apps team answer.', 'Add the market logo, or remove the empty space.', 'ICON-04'),
   (M, 'Paywall Log In link fails contrast', f"The link color (paywallLinkColor) is under 4.5:1 on the white paywall in {len(ios_link_fail)} markets: {lst(ios_link_fail)}.",
    'Export.', 'Darken the link color in those markets.', 'CLR-04'),
-  (L_, 'Brand colors copied from the wrong market', 'TLR uses Lowell Sun red #ab4021 (should be #4e5dca); TUDJ uses Vacaville blue #408fcc (should be #32408f); TBE uses #0070b8 (should be #4351af). Android and the migration sheet agree on the right value.',
-   'Export vs Android and the migration sheet.', 'Set the right brand color in those three markets.', 'DSC-02, DSC-03, DSC-04'),
-  (L_, 'Brand colors off by one in a color channel', 'TroncKit stores each channel as a 2-decimal fraction, so many colors come back 1 off (for example #22 becomes #21). Invisible, but the values no longer match the brand.',
-   'Export vs Android and the migration sheet (36 markets).', 'Store colors as hex.', 'DSC-01'),
+  (L_, f'Brand colors that differ from the migration sheet in {len(I_SHEET)} markets', '; '.join(f"{c}: {chg_text([x for x in CHG['ios'][c] if x[3] in ('sheet', 'follows-navbar')])}" for c in I_SHEET) + '. TLR carries Lowell Sun red and TUDJ Vacaville blue (the next market alphabetically). Android and the migration sheet agree on the right value.',
+   'Export vs Android and the migration sheet.', 'Set the right brand color in those markets.', 'DSC-02, DSC-03, DSC-04, DSC-06'),
+  (L_, f'Brand colors off by one in a color channel in {len(I_DRIFT)} markets', f"TroncKit stores each channel as a 2-decimal fraction, so many colors come back 1 off (for example #22 becomes #21): {lst(I_DRIFT)}. Invisible, but the values no longer match the brand. {SEE}",
+   'Export vs Android and the migration sheet.', 'Store colors as hex.', 'DSC-01'),
+  (L_, 'Checkbox and Continue button are pre-colored images', 'The Your News checkbox ships 8 per-market image sets and the Continue button 10 pre-colored PNG copies. Android tints one drawn control for each, so every iOS color change means new images.',
+   'iOS style guide and export; Android export.', 'Draw both and tint them with the market color tokens, like Android (Continue can then use the Primary button).', 'DSC-23, DSC-24'),
   (L_, '"Chevron - Up" image points right', 'The General image set ships "Chevron - Up" drawn pointing right, not up. Expand / collapse also draw Font Awesome chevrons.',
    'iOS style guide (General image set; Font Awesome list).', 'Use SF Symbols chevron.up / chevron.down (Regular) for expand / collapse and delete the image and the Font Awesome chevrons.', 'DSC-36'),
   (L_, 'Unused GIF badge image named as a play button', 'PostKit ships gif-play.png, a "GIF" label on a blue square, though its name says play. Nothing shows it: its only layout (WPDownloadableItemAnimatedVideoView.xib) belongs to an animated-video article embed that has been switched off since April 2025 (DREAMT-3695b). GIFs in articles use the normal image view.',
@@ -85,8 +124,12 @@ BUGS = {'iOS': [
    'Android style guide and Apps team answer.', 'Call FontSizeManager.init() at start-up; wire or remove the Settings entry; scale in sp or a percentage.', 'TYPE-07'),
   (L_, 'NYDN font file name typo', 'StreamModule_Font_Time_And_Blurb points to OpenSansCondensed-Bold.ttff (double f), so the time / blurb line falls back to Roboto.',
    'Apps team answer.', 'Rename to OpenSansCondensed-Bold.ttf. (MC also has two unused strings pointing to OpenSans-Semibold.ttf; delete them.)', 'TYPE-06'),
-  (L_, 'Brand colors that differ from iOS and the migration sheet', 'MC primary button uses Hartford blue #4fa8d1 (should be #539cc4); TEPTG uses green #3e8e75 (should be #32408f); SIT selected tab #149ce5 (should be #ffea00).',
+  (L_, f'Brand colors that differ from iOS and the migration sheet in {len(A_SHEET)} markets', '; '.join(f"{c}: {chg_text([x for x in CHG['android'][c] if x[3] in ('sheet', 'sheet+drift')], 'android')}" for c in A_SHEET) + '. MC\'s button is Hartford\'s blue.',
    'Export vs iOS and the migration sheet.', 'Set the right brand color in those markets.', 'DSC-05, DSC-07, DSC-08'),
+  (L_, f'Brand colors that differ from iOS in {len(A_IOS)} markets', f"Where the migration sheet and the web themes give no value, the design system uses the iOS color (template blue, SCNG orange, black or white bars, tab and bar text colors): {lst(A_IOS)}. BS is decommissioned (Nov 1, 2026) and may need no change. {SEE}",
+   'Export vs iOS; no other source (design-system decision, iOS as default).', 'Use the iOS color in those markets.', 'DSC-09, DSC-10, DSC-11, DSC-12, DSC-13, DSC-14, DSC-16, DSC-17'),
+  (L_, 'Sections menu section name is black', 'The section name in the Sections menu (SectionsMenu_Text) is #000000 in all markets; iOS draws the same text #333333, the color of most iOS list text.',
+   'Both exports (sectionListCellTitleColor / SectionsMenu_Text).', 'Use #333333.', 'DSC-32'),
   (S, 'Notification icon is a white square in 5 markets', f"{lst(NOTI['fullColorOpaque']['markets'])} ship a full-color, fully opaque notification_icon PNG. Android draws the status-bar and notification-header icon from the alpha channel only, so the mark shows as a solid white square.",
    'Android style guide (Notification icon by market, 2026-12-07; Apps team, DREAMT-4753).', 'Ship a white-on-transparent mark for these markets (vector drawable), like the other markets.', 'DREAMT-4753'),
   (S, 'SDUT has no notification icon', 'SDUT has no notification_icon, so pushes fall back to the full-color launcher icon (@mipmap/ic_launcher), which shows as a solid white shape in the status bar.',
@@ -98,6 +141,12 @@ BUGS = {'iOS': [
 ], 'Both apps': [
   (L_, 'Icons are raster images from several sources', 'iOS mixes Font Awesome glyphs, PNG image sets (many copied once per market in a different color) and a few SF Symbols; Android mixes PNGs (copied per market) with a few vector drawables. Neither app has vector masters, so icons blur at some sizes and every color change means new images.',
    'Both style guides (icon inventory: docs/ICON-SOURCES.md).', 'Use the design system icons: SF Symbols on iOS and Material Symbols on Android under the shared names (docs/ICON-REPLACEMENTS.md), Karl\'s vectors for the custom ones, tinted with the color tokens. Remove Font Awesome and the per-market PNG copies.', 'DEC-26, DEC-29'),
+  (L_, 'Brand colors to change to the web theme color', f"Where a market's web theme color is close to what ships, it becomes the brand color so app and web match: {len(WEB_I)} markets on iOS, {len(WEB_A)} on Android ({lst(sorted(set(WEB_I) | set(WEB_A)))}). In {" and ".join(MERGE)} a color that is invisibly different from the confirmed hex takes that hex. {SEE}",
+   'Exports vs the web themes (Cluster Audit).', 'Set those colors in both apps.', 'DSC-18, DEC-37'),
+  (L_, 'Sections menu divider differs', 'iOS sets no divider color (the UIKit default separator); Android uses #f1f1f1.',
+   'Both exports (sectionListSectionSeparatorColor / SectionMenu_Item_Divider).', 'Use one divider color on both apps.', 'DSC-33'),
+  (L_, 'Primary button built differently on each app', 'Same paywall button: iOS 45 pt tall, radius 8, 0.7 pt border, Open Sans Bold 14; Android 60 dp tall, square corners, Roboto Medium 14sp.',
+   'Both exports; Apps team answers.', 'One height, corner radius and label style on both apps (design-system Button spec).', 'DSC-20, BTN-01, BTN-02'),
   (M, 'White text on the primary button fails contrast', f"White on the market action color is under 4.5:1 in {len(label_fail)} markets: {lst(label_fail)}.",
    'Export (both apps ship white on action).', 'Darken action in those markets (suggested values in the design system), or use black text.', 'CLR-04'),
   (M, 'Nav bar title, selected tab and section header fail contrast in some iOS markets', f"Nav title under 4.5:1 in {len(fails('nav'))} ({lst(fails('nav'))}); selected tab under 3:1 in {len(fails('tab'))}; header text under 4.5:1 in {len(fails('header'))}.",
@@ -138,6 +187,15 @@ for app, bugs in BUGS.items():
             if title == t:
                 where.setdefault(r, []).append(f'{app} {n}')
     L.append('')
+
+# Brand color changes by market: the full list behind the brand color items above (one row per market with a change).
+L += ['## Brand color changes by market', '',
+      'Every brand color an app ships that differs from the design-system value (docs/BRAND-COLORS.md), with the reason in brackets. '
+      'The tab bar uses the nav bar color, so it changes with it. Breaking-news red is the separate iOS item above.', '',
+      '| # | Market | iOS | Android |', '|---|---|---|---|']
+for i, c in enumerate(sorted(set(CHG['ios']) | set(CHG['android'])), 1):
+    L.append(f"| {i} | {c} | {chg_text(CHG['ios'].get(c, [])) or '—'} | {chg_text(CHG['android'].get(c, []), 'android') or '—'} |")
+L.append('')
 
 # Proposed improvements (Karl, 2026-12-08): every PROPOSED row of docs/IMPROVEMENTS.md, so the Apps team sees them beside
 # the bugs. Not bugs: changes we suggest. Full reasoning per item stays in docs/IMPROVEMENTS.md.

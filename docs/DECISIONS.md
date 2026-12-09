@@ -567,3 +567,9 @@ Answers from Ameer Moukadam in DREAMT-4753 (2026-12-08); these were MISSING-ASSE
 - **Closed:** CLR-06 and CLR-07 in docs/IMPROVEMENTS.md are DONE: pursued, and nothing beyond the two changes above was done. PROGRESS step 1.2 (merges) is closed.
 - **Files:** `scripts/apply_invisible_merges.py` (new step after apply_new_markets.py), `scripts/find_palette_merges.py` → `docs/PALETTE-MERGES.md`; regenerated brand tokens, Swift, Kotlin, the NYDN and TDCD flavor XML, button and shell data. Figma: Core Brand colors variables TDCD/navbar, TDCD/tabbar, TDCD/action, NYDN/tabactive.
 
+
+## DEC-38 · Discrepancy log closed; its known fixes are in the bug report (2026-12-08)
+
+- **Rule (Karl):** a difference that is already addressed is closed. DSC-21 (subscription option), DSC-22 (article text size steps) and DSC-35 (skip 15 s vs 10 s) are accepted as platform differences: each app has had its own version in its own file since DEC-21. DSC-34 (white-on-white Manage subscription button, iOS) is a bug and done here.
+- **Combined:** every KNOWN row (DSC-01 to DSC-20, DSC-23, DSC-24, DSC-32, DSC-33) and DSC-34 are bug report items, status IN BUG REPORT. New items: iOS "Brand colors that differ from the migration sheet" (adds TSAR, DSC-06), "Checkbox and Continue button are pre-colored images" (DSC-23, DSC-24); Android "Brand colors that differ from iOS" (DSC-09 to 14, 16, 17), "Sections menu section name is black" (DSC-32); both apps "Brand colors to change to the web theme color" (DSC-18, DEC-37), "Sections menu divider differs" (DSC-33), "Primary button built differently on each app" (DSC-20). New section "Brand color changes by market": every brand color either app ships that differs from the design-system value, computed from data/brand-color-resolution.json.
+- **Result:** docs/DISCREPANCIES.md has no open rows and is closed; new iOS/Android differences go straight into the bug report. Bug report 26 → 32 items (11 ADA). Google Doc refreshed.

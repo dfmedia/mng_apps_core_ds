@@ -6,7 +6,7 @@ A Google Doc copy (snapshot, ADA items first) is linked at the top of the three 
 
 Written for the Apps team. Each row is something that ships today and looks wrong: what it is, which markets, how we know, and a suggested fix. Contrast targets: text 4.5:1, icons and large text 3:1 (WCAG AA). The design system documents these values as shipped and does not change the apps; open questions stay in docs/MISSING-ASSETS.md.
 
-**Summary:** 26 items: iOS 12, Android 11, Both apps 3. 11 ADA, 2 high, 4 medium, 9 low.
+**Summary:** 32 items: iOS 13, Android 13, Both apps 6. 11 ADA, 2 high, 4 medium, 15 low.
 
 Priority: **ADA** = an accessibility failure (WCAG 2.1 AA: contrast, text that can't be seen, text size that can't be changed); fix these first (Karl, 2026-12-08) · **High** = can't be read or used · **Medium** = misbehaves · **Low** = data or naming, no visible harm.
 
@@ -21,11 +21,12 @@ Priority: **ADA** = an accessibility failure (WCAG 2.1 AA: contrast, text that c
 | 5 | ADA | TIVDB breaking-news text is black | Black text (#000000) passes on today's #ff0000 (5.25:1) but fails on #cf000e (3.66:1), so it breaks when the red is fixed (item above). | Export (breakingNewsBannerTextColor). | White text, like every other market, together with the red fix. | DSC-19 |
 | 6 | Medium | No main logo or lettermark in 2 markets | TB, TBCP have no Main logo and no Lettermark image set in their asset catalog (every other market has both). They ship only the app icon, the paywall meter logo and black / white logos, so wherever the app shows the main logo or lettermark these markets have nothing to show. | iOS logo delivery (DREAMT-4718, TroncKit f79fe3339), all 78 markets checked (docs/MARKET-ARTWORK.md). | Add Main logo and Lettermark image sets for these markets, like the others (vector where one exists). | DEC-32 |
 | 7 | Medium | Blank logo on the Manage Subscription screen | The 100 pt logo at the top of the Manage Subscription modal (ManageSubscriptionIcon) has no image file, so the area is empty in every market. | Apps team answer. | Add the market logo, or remove the empty space. | ICON-04 |
-| 8 | Low | Brand colors copied from the wrong market | TLR uses Lowell Sun red #ab4021 (should be #4e5dca); TUDJ uses Vacaville blue #408fcc (should be #32408f); TBE uses #0070b8 (should be #4351af). Android and the migration sheet agree on the right value. | Export vs Android and the migration sheet. | Set the right brand color in those three markets. | DSC-02, DSC-03, DSC-04 |
-| 9 | Low | Brand colors off by one in a color channel | TroncKit stores each channel as a 2-decimal fraction, so many colors come back 1 off (for example #22 becomes #21). Invisible, but the values no longer match the brand. | Export vs Android and the migration sheet (36 markets). | Store colors as hex. | DSC-01 |
-| 10 | Low | "Chevron - Up" image points right | The General image set ships "Chevron - Up" drawn pointing right, not up. Expand / collapse also draw Font Awesome chevrons. | iOS style guide (General image set; Font Awesome list). | Use SF Symbols chevron.up / chevron.down (Regular) for expand / collapse and delete the image and the Font Awesome chevrons. | DSC-36 |
-| 11 | Low | Unused GIF badge image named as a play button | PostKit ships gif-play.png, a "GIF" label on a blue square, though its name says play. Nothing shows it: its only layout (WPDownloadableItemAnimatedVideoView.xib) belongs to an animated-video article embed that has been switched off since April 2025 (DREAMT-3695b). GIFs in articles use the normal image view. | Apps team answer (DREAMT-4753, 2026-12-08). | Delete both copies (TroncKit/Resources/Assets.xcassets/PostKit/ and PostKit/Core/Render/PostKit.xcassets/) and the unused layout. | DEC-35 |
-| 12 | Low | Unused code and assets | UIImage(systemName: "saved") in updateTabBasedOnIsPagesuite() (never called; "saved" is not an SF Symbol); the tab-newspaper image set (only referenced by an unused property); the embed-3d image (both PostKit copies) and WPDownloadableItem3DModelView.xib, left over from a 3D-model embed whose code was deleted in December 2019; and the old eNewspaper reader's first-launch tutorial overlay (deleted in December 2023 with the move to PageSuite): its layout files, menu-line and overlay-close in TroncKit, and the ENewspaper/Overlay image set (circle, expand, expand-line, left-line, menu-line, overlay-menu, right-line, tap-articles-to-read, zoom-in-out) in the CT, NYDN, SS, BS, MC, OS, VP, DP and HC catalogs. | Apps team answers (embed-3d and the overlay: DREAMT-4753 and the iOS style guide, 2026-12-08). | Remove them. | DEC-35 |
+| 8 | Low | Brand colors that differ from the migration sheet in 5 markets | TBE: nav bar, button and tab bar #0070b8 → #4351af (migration sheet); TLR: nav bar, button and tab bar #ab4021 → #4e5dca (migration sheet); TSAR: nav bar and tab bar #ffffff → #f5f5f5 (migration sheet); selected tab #004e87 → #00919e (migration sheet); TUDJ: nav bar, button and tab bar #408fcc → #32408f (migration sheet); TWDD: nav bar, button and tab bar #007739 → #007639 (migration sheet). TLR carries Lowell Sun red and TUDJ Vacaville blue (the next market alphabetically). Android and the migration sheet agree on the right value. | Export vs Android and the migration sheet. | Set the right brand color in those markets. | DSC-02, DSC-03, DSC-04, DSC-06 |
+| 9 | Low | Brand colors off by one in a color channel in 17 markets | TroncKit stores each channel as a 2-decimal fraction, so many colors come back 1 off (for example #22 becomes #21): SIT, TB, TBCP, TCHW, TCV, TDC, TEPTG, TFMT, TLTC, TMCH, TR, TRH, TROT, TSS, TTT, TVR, TVTH. Invisible, but the values no longer match the brand. Every change, per market: section "Brand color changes by market" below. | Export vs Android and the migration sheet. | Store colors as hex. | DSC-01 |
+| 10 | Low | Checkbox and Continue button are pre-colored images | The Your News checkbox ships 8 per-market image sets and the Continue button 10 pre-colored PNG copies. Android tints one drawn control for each, so every iOS color change means new images. | iOS style guide and export; Android export. | Draw both and tint them with the market color tokens, like Android (Continue can then use the Primary button). | DSC-23, DSC-24 |
+| 11 | Low | "Chevron - Up" image points right | The General image set ships "Chevron - Up" drawn pointing right, not up. Expand / collapse also draw Font Awesome chevrons. | iOS style guide (General image set; Font Awesome list). | Use SF Symbols chevron.up / chevron.down (Regular) for expand / collapse and delete the image and the Font Awesome chevrons. | DSC-36 |
+| 12 | Low | Unused GIF badge image named as a play button | PostKit ships gif-play.png, a "GIF" label on a blue square, though its name says play. Nothing shows it: its only layout (WPDownloadableItemAnimatedVideoView.xib) belongs to an animated-video article embed that has been switched off since April 2025 (DREAMT-3695b). GIFs in articles use the normal image view. | Apps team answer (DREAMT-4753, 2026-12-08). | Delete both copies (TroncKit/Resources/Assets.xcassets/PostKit/ and PostKit/Core/Render/PostKit.xcassets/) and the unused layout. | DEC-35 |
+| 13 | Low | Unused code and assets | UIImage(systemName: "saved") in updateTabBasedOnIsPagesuite() (never called; "saved" is not an SF Symbol); the tab-newspaper image set (only referenced by an unused property); the embed-3d image (both PostKit copies) and WPDownloadableItem3DModelView.xib, left over from a 3D-model embed whose code was deleted in December 2019; and the old eNewspaper reader's first-launch tutorial overlay (deleted in December 2023 with the move to PageSuite): its layout files, menu-line and overlay-close in TroncKit, and the ENewspaper/Overlay image set (circle, expand, expand-line, left-line, menu-line, overlay-menu, right-line, tap-articles-to-read, zoom-in-out) in the CT, NYDN, SS, BS, MC, OS, VP, DP and HC catalogs. | Apps team answers (embed-3d and the overlay: DREAMT-4753 and the iOS style guide, 2026-12-08). | Remove them. | DEC-35 |
 
 ## Android
 
@@ -41,7 +42,9 @@ Priority: **ADA** = an accessibility failure (WCAG 2.1 AA: contrast, text that c
 | 8 | Medium | Notification icon has a tinted background in 4 markets | TCE, TFMT, TJA, TLTC ship a photo or gradient behind the mark in which every pixel is partly transparent. Android draws the icon from the alpha channel, so the whole square shows as grey haze around the mark (in TFMT and TJA the ducks and wind turbines show). | Android style guide PNGs, alpha measured (docs/NOTIFICATION-ICONS.md, DEC-31). | Remove the background: ship the mark alone, white on transparent (vector drawable). | DEC-31 |
 | 9 | Low | Color keys that no code uses | Paywall_LoginButton_Text (white in OS and SS, #F5F5F5 in TSAR) and Settings_Background (#333333 in about 70 markets) are set per market but never drawn. They make the market palettes look wrong (white link, dark Settings). | Apps team answers (5.11, 3.3). | Remove them from the flavors, or mark them unused. | — |
 | 10 | Low | NYDN font file name typo | StreamModule_Font_Time_And_Blurb points to OpenSansCondensed-Bold.ttff (double f), so the time / blurb line falls back to Roboto. | Apps team answer. | Rename to OpenSansCondensed-Bold.ttf. (MC also has two unused strings pointing to OpenSans-Semibold.ttf; delete them.) | TYPE-06 |
-| 11 | Low | Brand colors that differ from iOS and the migration sheet | MC primary button uses Hartford blue #4fa8d1 (should be #539cc4); TEPTG uses green #3e8e75 (should be #32408f); SIT selected tab #149ce5 (should be #ffea00). | Export vs iOS and the migration sheet. | Set the right brand color in those markets. | DSC-05, DSC-07, DSC-08 |
+| 11 | Low | Brand colors that differ from iOS and the migration sheet in 3 markets | MC: button #4fa8d1 → #539cc4 (migration sheet); SIT: selected tab #149ce5 → #ffea00 (migration sheet); TEPTG: nav bar and button #3e8e75 → #32408f (migration sheet). MC's button is Hartford's blue. | Export vs iOS and the migration sheet. | Set the right brand color in those markets. | DSC-05, DSC-07, DSC-08 |
+| 12 | Low | Brand colors that differ from iOS in 29 markets | Where the migration sheet and the web themes give no value, the design system uses the iOS color (template blue, SCNG orange, black or white bars, tab and bar text colors): BS, DP, MC, OCR, OS, PSN, SGVT, TBAN, TBH, TBHS, TDB, TDF, TDLW, TDP, TDPS, TEBT, TIVDB, TLBPT, TMN, TOP, TPD, TPE, TRDF, TSAR, TSBS, TSPPP, TSV, TT, TWDN. BS is decommissioned (Nov 1, 2026) and may need no change. Every change, per market: section "Brand color changes by market" below. | Export vs iOS; no other source (design-system decision, iOS as default). | Use the iOS color in those markets. | DSC-09, DSC-10, DSC-11, DSC-12, DSC-13, DSC-14, DSC-16, DSC-17 |
+| 13 | Low | Sections menu section name is black | The section name in the Sections menu (SectionsMenu_Text) is #000000 in all markets; iOS draws the same text #333333, the color of most iOS list text. | Both exports (sectionListCellTitleColor / SectionsMenu_Text). | Use #333333. | DSC-32 |
 
 ## Both apps
 
@@ -50,6 +53,86 @@ Priority: **ADA** = an accessibility failure (WCAG 2.1 AA: contrast, text that c
 | 1 | ADA | White text on the primary button fails contrast | White on the market action color is under 4.5:1 in 15 markets: BS, CT, HC, MC, NYDN, OS, SGVT, TDB, TDCD, TDF, TDLW, TDP, TDPS, TEBT, TVR. | Export (both apps ship white on action). | Darken action in those markets (suggested values in the design system), or use black text. | CLR-04 |
 | 2 | ADA | Nav bar title, selected tab and section header fail contrast in some iOS markets | Nav title under 4.5:1 in 6 (TDCD, TDLW, TDPS, TEBT, TUDJ, TVR); selected tab under 3:1 in 34; header text under 4.5:1 in 6. | Export (iOS values; Android mostly the same colors). | Darken those market colors. | CLR-02, CLR-03, CLR-05 |
 | 3 | Low | Icons are raster images from several sources | iOS mixes Font Awesome glyphs, PNG image sets (many copied once per market in a different color) and a few SF Symbols; Android mixes PNGs (copied per market) with a few vector drawables. Neither app has vector masters, so icons blur at some sizes and every color change means new images. | Both style guides (icon inventory: docs/ICON-SOURCES.md). | Use the design system icons: SF Symbols on iOS and Material Symbols on Android under the shared names (docs/ICON-REPLACEMENTS.md), Karl's vectors for the custom ones, tinted with the color tokens. Remove Font Awesome and the per-market PNG copies. | DEC-26, DEC-29 |
+| 4 | Low | Brand colors to change to the web theme color | Where a market's web theme color is close to what ships, it becomes the brand color so app and web match: 26 markets on iOS, 27 on Android (NYDN, OS, PSN, TBH, TCCDR, TCE, TETS, TGT, TJA, TLADN, TLBPT, TLS, TMD, TMI, TMJ, TMS, TNH, TOD, TPE, TPM, TRDF, TRR, TSBS, TSCS, TSEB, TTH, TWDN). In NYDN and TDCD a color that is invisibly different from the confirmed hex takes that hex. Every change, per market: section "Brand color changes by market" below. | Exports vs the web themes (Cluster Audit). | Set those colors in both apps. | DSC-18, DEC-37 |
+| 5 | Low | Sections menu divider differs | iOS sets no divider color (the UIKit default separator); Android uses #f1f1f1. | Both exports (sectionListSectionSeparatorColor / SectionMenu_Item_Divider). | Use one divider color on both apps. | DSC-33 |
+| 6 | Low | Primary button built differently on each app | Same paywall button: iOS 45 pt tall, radius 8, 0.7 pt border, Open Sans Bold 14; Android 60 dp tall, square corners, Roboto Medium 14sp. | Both exports; Apps team answers. | One height, corner radius and label style on both apps (design-system Button spec). | DSC-20, BTN-01, BTN-02 |
+
+## Brand color changes by market
+
+Every brand color an app ships that differs from the design-system value (docs/BRAND-COLORS.md), with the reason in brackets. The tab bar uses the nav bar color, so it changes with it. Breaking-news red is the separate iOS item above.
+
+| # | Market | iOS | Android |
+|---|---|---|---|
+| 1 | BS | — | tab bar #000000 → #ffffff (iOS value); unselected tab #ffffff → #000000 (iOS value) |
+| 2 | DP | — | selected tab #4fa8d1 → #005f7e (iOS value) |
+| 3 | MC | — | button #4fa8d1 → #539cc4 (migration sheet); selected tab #4fa8d1 → #539cc4 (iOS value) |
+| 4 | NYDN | button #4591e0 → #4492e0 (web theme color); selected tab #4591e0 → #4492e0 (source hex, invisible change) | button #4591e0 → #4492e0 (web theme color); selected tab #4591e0 → #4492e0 (source hex, invisible change) |
+| 5 | OCR | — | nav bar, button and tab bar #ac4e0f → #b04f0f (iOS value) |
+| 6 | OS | — | button #00919e → #15919d (web theme color); selected tab #00919e → #15919d (iOS value); nav bar text and unselected tab #000000 → #333333 (iOS value) |
+| 7 | PSN | nav bar and tab bar #b01f36 → #b93611 (web theme color); button #ff6900 → #b93611 (web theme color) | nav bar, button and tab bar #a6371e → #b93611 (web theme color); selected tab #000000 → #ff6900 (iOS value) |
+| 8 | SGVT | — | nav bar and tab bar #b11e35 → #b01f36 (iOS value); button #b11e35 → #ff6900 (iOS value); selected tab #daa520 → #ff6900 (iOS value) |
+| 9 | SIT | nav bar, button and tab bar #0f73a8 → #0f73a9 (migration sheet; iOS rounding); selected tab #ffeb00 → #ffea00 (migration sheet; iOS rounding) | selected tab #149ce5 → #ffea00 (migration sheet) |
+| 10 | TB | nav bar, button and tab bar #4252b0 → #4351af (migration sheet; iOS rounding) | — |
+| 11 | TBAN | — | nav bar, button and tab bar #152c4f → #004e87 (iOS value); selected tab #9fbfef → #000000 (iOS value) |
+| 12 | TBCP | nav bar, button and tab bar #4052b5 → #3f51b5 (migration sheet; iOS rounding) | — |
+| 13 | TBE | nav bar, button and tab bar #0070b8 → #4351af (migration sheet) | — |
+| 14 | TBH | nav bar and tab bar #004e87 → #00538a (web theme color); button #9dd1f5 → #00538a (web theme color) | nav bar, button and tab bar #255e97 → #00538a (web theme color); selected tab #000000 → #9dd1f5 (iOS value) |
+| 15 | TBHS | — | nav bar and tab bar #c00030 → #b01f36 (iOS value); button #c00030 → #b01e35 (iOS value); selected tab #000000 → #004e87 (iOS value) |
+| 16 | TCCDR | nav bar, button and tab bar #36408a → #32408f (web theme color) | nav bar, button and tab bar #353f8a → #32408f (web theme color) |
+| 17 | TCE | nav bar, button and tab bar #004e87 → #32408f (web theme color) | nav bar, button and tab bar #1f4d83 → #32408f (web theme color) |
+| 18 | TCHW | nav bar, button and tab bar #36408a → #353f8a (migration sheet; iOS rounding) | — |
+| 19 | TCV | nav bar, button and tab bar #424a54 → #434953 (migration sheet; iOS rounding) | — |
+| 20 | TDB | — | nav bar and tab bar #2e6c90 → #004e87 (iOS value); button #2e6c90 → #9dd1f5 (iOS value); selected tab #6bd1e6 → #9dd1f5 (iOS value) |
+| 21 | TDC | nav bar, button and tab bar #007538 → #007639 (migration sheet; iOS rounding) | — |
+| 22 | TDCD | nav bar, button and tab bar #5b9bc8 → #539cc4 (source hex, invisible change) | nav bar, button and tab bar #4891b3 → #539cc4 (source hex, invisible change) |
+| 23 | TDF | — | nav bar and tab bar #1b6bad → #004e87 (iOS value); button #1b6bad → #9dd1f5 (iOS value); selected tab #000000 → #9dd1f5 (iOS value) |
+| 24 | TDLW | — | nav bar, button and tab bar #1591b5 → #1591b7 (iOS value) |
+| 25 | TDP | — | button and selected tab #daa520 → #f7a430 (iOS value); unselected tab #ffffff → #999999 (iOS value) |
+| 26 | TDPS | — | nav bar, button and tab bar #c75d14 → #c75c14 (iOS value) |
+| 27 | TEBT | — | nav bar and tab bar #557fba → #5480ba (iOS value); button #557fba → #6bd1e6 (iOS value) |
+| 28 | TEPTG | nav bar, button and tab bar #33408f → #32408f (migration sheet; iOS rounding) | nav bar, button and tab bar #3e8e75 → #32408f (migration sheet) |
+| 29 | TETS | nav bar, button and tab bar #36408a → #32408f (web theme color) | nav bar, button and tab bar #353f8a → #32408f (web theme color) |
+| 30 | TFMT | nav bar, button and tab bar #33408f → #32408f (migration sheet; iOS rounding) | — |
+| 31 | TGT | nav bar, button and tab bar #546e80 → #44687f (web theme color) | nav bar, button and tab bar #536e7f → #44687f (web theme color) |
+| 32 | TIVDB | — | selected tab #807c7c → #000000 (iOS value); nav bar text and unselected tab #ffffff → #cccccc (iOS value) |
+| 33 | TJA | nav bar, button and tab bar #36408a → #32408f (web theme color) | nav bar, button and tab bar #353f8a → #32408f (web theme color) |
+| 34 | TLADN | nav bar, button and tab bar #ab4021 → #b93611 (web theme color) | nav bar, button and tab bar #ab4022 → #b93611 (web theme color) |
+| 35 | TLBPT | nav bar, button and tab bar #004e87 → #32408f (web theme color) | nav bar, button and tab bar #2c47a0 → #32408f (web theme color); selected tab #97b8ed → #000000 (iOS value) |
+| 36 | TLR | nav bar, button and tab bar #ab4021 → #4e5dca (migration sheet) | — |
+| 37 | TLS | nav bar, button and tab bar #ab4021 → #b93611 (web theme color) | nav bar, button and tab bar #ab4022 → #b93611 (web theme color) |
+| 38 | TLTC | nav bar, button and tab bar #007dba → #007cba (migration sheet; iOS rounding) | — |
+| 39 | TMCH | nav bar, button and tab bar #3d6191 → #3c6292 (migration sheet; iOS rounding) | — |
+| 40 | TMD | nav bar, button and tab bar #405278 → #3a527a (web theme color) | nav bar, button and tab bar #3f5177 → #3a527a (web theme color) |
+| 41 | TMI | nav bar, button and tab bar #004e87 → #32408f (web theme color) | nav bar, button and tab bar #1f4d83 → #32408f (web theme color) |
+| 42 | TMJ | nav bar, button and tab bar #bd3b0f → #b93611 (web theme color) | nav bar, button and tab bar #bc3b10 → #b93611 (web theme color) |
+| 43 | TMN | — | selected tab #6bd1e6 → #000000 (iOS value) |
+| 44 | TMS | nav bar, button and tab bar #405278 → #3a527a (web theme color) | nav bar, button and tab bar #3f5177 → #3a527a (web theme color) |
+| 45 | TNH | nav bar, button and tab bar #ab4021 → #b93611 (web theme color) | nav bar, button and tab bar #ab4022 → #b93611 (web theme color) |
+| 46 | TOD | nav bar, button and tab bar #ba2112 → #b93611 (web theme color) | nav bar, button and tab bar #b92111 → #b93611 (web theme color) |
+| 47 | TOP | — | nav bar and tab bar #0b151d → #0b151e (iOS value); button and selected tab #5ab1c3 → #004e87 (iOS value) |
+| 48 | TPD | — | button #999999 → #000000 (iOS value) |
+| 49 | TPE | nav bar and tab bar #b01f36 → #b93611 (web theme color); button #ff6900 → #b93611 (web theme color) | nav bar, button and tab bar #a6371e → #b93611 (web theme color); selected tab #000000 → #ff6900 (iOS value) |
+| 50 | TPM | nav bar, button and tab bar #bd3b0f → #b93611 (web theme color) | nav bar, button and tab bar #bc3b10 → #b93611 (web theme color) |
+| 51 | TR | nav bar, button and tab bar #007dba → #007cba (migration sheet; iOS rounding) | — |
+| 52 | TRDF | nav bar and tab bar #004e87 → #32408f (web theme color); button #9dd1f5 → #32408f (web theme color) | nav bar, button and tab bar #2c47a0 → #32408f (web theme color); selected tab #97b8ed → #9dd1f5 (iOS value) |
+| 53 | TRH | nav bar, button and tab bar #424a54 → #434953 (migration sheet; iOS rounding) | — |
+| 54 | TROT | nav bar, button and tab bar #003b66 → #013a67 (migration sheet; iOS rounding) | — |
+| 55 | TRR | nav bar, button and tab bar #bd3b0f → #b93611 (web theme color) | nav bar, button and tab bar #bc3b10 → #b93611 (web theme color) |
+| 56 | TSAR | nav bar and tab bar #ffffff → #f5f5f5 (migration sheet); selected tab #004e87 → #00919e (migration sheet) | button #00919e → #004e87 (iOS value) |
+| 57 | TSBS | nav bar and tab bar #b01f36 → #b93611 (web theme color); button #ff6900 → #b93611 (web theme color) | nav bar, button and tab bar #a6371e → #b93611 (web theme color); selected tab #000000 → #ff6900 (iOS value) |
+| 58 | TSCS | nav bar, button and tab bar #36408a → #32408f (web theme color) | nav bar, button and tab bar #353f8a → #32408f (web theme color) |
+| 59 | TSEB | nav bar, button and tab bar #bd3b0f → #b93611 (web theme color) | nav bar, button and tab bar #bc3b10 → #b93611 (web theme color) |
+| 60 | TSPPP | — | nav bar, button and tab bar #557fba → #004e87 (iOS value); selected tab #6bd1e6 → #000000 (iOS value) |
+| 61 | TSS | nav bar, button and tab bar #424a54 → #434953 (migration sheet; iOS rounding) | — |
+| 62 | TSV | — | nav bar and tab bar #557fba → #000000 (iOS value); button #557fba → #004e87 (iOS value); selected tab #6bd1e6 → #004e87 (iOS value) |
+| 63 | TT | — | nav bar, button and tab bar #357dad → #004e87 (iOS value); selected tab #0d0d0e → #000000 (iOS value) |
+| 64 | TTH | nav bar, button and tab bar #bd3b0f → #b93611 (web theme color) | nav bar, button and tab bar #bc3b10 → #b93611 (web theme color) |
+| 65 | TTT | nav bar, button and tab bar #424a54 → #434953 (migration sheet; iOS rounding) | — |
+| 66 | TUDJ | nav bar, button and tab bar #408fcc → #32408f (migration sheet) | — |
+| 67 | TVR | nav bar, button and tab bar #408fcc → #408fcb (migration sheet; iOS rounding) | — |
+| 68 | TVTH | nav bar, button and tab bar #8c0a2e → #8d092d (migration sheet; iOS rounding) | — |
+| 69 | TWDD | nav bar, button and tab bar #007739 → #007639 (migration sheet) | — |
+| 70 | TWDN | nav bar and tab bar #b01f36 → #b93611 (web theme color); button #ff6900 → #b93611 (web theme color) | nav bar, button and tab bar #a6371e → #b93611 (web theme color); selected tab #040404 → #ff6900 (iOS value) |
 
 ## Proposed improvements
 
@@ -59,7 +142,7 @@ Priority: **ADA** = an accessibility failure (WCAG 2.1 AA: contrast, text that c
 |---|---|---|---|---|---|---|
 | 1 | ICON-01 | Icons | Consolidate three icon systems (Font Awesome, TroncKit PNGs, SF Symbols) into one semantic icon set | All 77 apps, ~250 icon files | PROPOSED (step 4, retire Font Awesome: APPROVED, DEC-26) | Both apps 3 |
 | 2 | ICON-02 | Icons | Replace per-market recolored icon copies with one tinted icon | ~60 duplicate PNGs | PROPOSED | Both apps 3 |
-| 3 | ICON-03 | Icons | Remove dead `"saved"` SF Symbol reference | 1 call site | PROPOSED | iOS 12 |
+| 3 | ICON-03 | Icons | Remove dead `"saved"` SF Symbol reference | 1 call site | PROPOSED | iOS 13 |
 | 4 | ICON-04 | Icons | iOS Manage Subscription modal: the 100 pt logo (`ManageSubscriptionIcon`) has no image, so the area ships blank | All iOS markets | PROPOSED | iOS 7 |
 | 5 | CLR-02 | Color | Nav bar title contrast | 6 markets | PROPOSED | Both apps 2 |
 | 6 | CLR-03 | Color | Selected tab icon contrast | 34 markets | PROPOSED | Both apps 2 |
